@@ -1,0 +1,44 @@
+<svg viewBox="0 0 760 430" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1f2328">묻고, 기다리고, 이어 가기 — 기다림도 저장되는 상태다</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">질문이 떠 있는 동안 앱은 고장 난 게 아니라 사람 차례를 기다리는 중이다</text>
+
+  <g font-size="13">
+    <rect x="24" y="76" width="200" height="92" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="40" y="102" font-size="14" font-weight="700" fill="#0969da">일하는 중</text>
+    <text x="40" y="124" fill="#1f2328">조사하고 원고를 쓴다</text>
+    <text x="40" y="146" fill="#57606a">상태: running</text>
+
+    <rect x="280" y="76" width="200" height="92" rx="10" fill="#fff8c5" stroke="#9a6700"/>
+    <text x="296" y="102" font-size="14" font-weight="700" fill="#9a6700">사람 차례</text>
+    <text x="296" y="124" fill="#1f2328">질문과 선택지를 저장</text>
+    <text x="296" y="146" fill="#57606a">상태: waiting_for_user</text>
+
+    <rect x="536" y="76" width="200" height="92" rx="10" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="552" y="102" font-size="14" font-weight="700" fill="#1a7f37">답변 제출</text>
+    <text x="552" y="124" fill="#1f2328">답을 저장하고</text>
+    <text x="552" y="146" fill="#1f2328">같은 세션으로 잇는다</text>
+
+    <line x1="224" y1="122" x2="278" y2="122" stroke="#57606a" stroke-width="1.5" marker-end="url(#ar)"/>
+    <line x1="480" y1="122" x2="534" y2="122" stroke="#57606a" stroke-width="1.5" marker-end="url(#ar)"/>
+    <path d="M636,168 L636,198 L124,198 L124,170" fill="none" stroke="#57606a" stroke-width="1.5" marker-end="url(#ar)"/>
+    <text x="296" y="218" fill="#57606a">답을 받으면 다시 일하는 중으로</text>
+
+    <rect x="24" y="240" width="346" height="80" rx="10" fill="#f6f8fa" stroke="#8c959f"/>
+    <text x="40" y="264" font-weight="700" fill="#1f2328">화면을 새로고침하면</text>
+    <text x="40" y="286" fill="#1f2328">서버의 작업은 그대로다</text>
+    <text x="40" y="306" fill="#57606a">저장된 질문을 다시 보여 주기만 하면 된다</text>
+
+    <rect x="390" y="240" width="346" height="80" rx="10" fill="#f6f8fa" stroke="#8c959f"/>
+    <text x="406" y="264" font-weight="700" fill="#1f2328">서버를 껐다 켜면</text>
+    <text x="406" y="286" fill="#1f2328">머릿속에서 기다리던 것은 사라진다</text>
+    <text x="406" y="306" fill="#57606a">저장한 질문·답·단계로 다시 이어야 한다</text>
+
+    <rect x="24" y="340" width="712" height="72" rx="10" fill="#fff8c5" fill-opacity="0.6" stroke="#9a6700"/>
+    <text x="40" y="364" font-weight="700" fill="#9a6700">문지기 두 가지 — 실습에서 확인한 것</text>
+    <text x="40" y="384" fill="#1f2328">같은 답을 두 번 보내도 이어 가기는 한 번만 일어났다</text>
+    <text x="40" y="402" fill="#1f2328">다른 프로젝트의 질문이나 지난 버전의 질문에 보낸 답은 거부되고 기존 상태가 남았다</text>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1f2328">글자는 그림 위에 따로 — 한 장만 고쳐도 나머지는 그대로</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">도화지(그림)와 스티커(글자)를 따로 두면, 스티커만 떼어 다시 붙일 수 있다</text>
+
+  <g font-size="13">
+    <!-- 왼쪽: 두 겹 -->
+    <rect x="44" y="96" width="150" height="188" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="58" y="116" fill="#0969da" font-weight="700">배경 그림</text>
+    <rect x="68" y="124" width="150" height="188" rx="8" fill="#fff8c5" fill-opacity="0.85" stroke="#9a6700"/>
+    <rect x="84" y="146" width="104" height="12" rx="3" fill="#9a6700" fill-opacity="0.55"/>
+    <rect x="84" y="168" width="118" height="8" rx="3" fill="#9a6700" fill-opacity="0.3"/>
+    <rect x="84" y="184" width="92" height="8" rx="3" fill="#9a6700" fill-opacity="0.3"/>
+    <text x="84" y="290" fill="#9a6700" font-weight="700">제목·본문 글자</text>
+    <text x="44" y="340" fill="#57606a">그림 안에는 글자를 넣지 않는다</text>
+    <text x="44" y="360" fill="#57606a">글자는 앱이 1080×1350 위에 얹는다</text>
+
+    <!-- 오른쪽: 7장 -->
+    <text x="290" y="96" font-weight="700" fill="#1f2328">4번 카드 제목만 고쳤을 때</text>
+    <g>
+      <rect x="290" y="112" width="54" height="72" rx="6" fill="#f6f8fa" stroke="#8c959f"/><text x="311" y="154" fill="#57606a">1</text>
+      <rect x="354" y="112" width="54" height="72" rx="6" fill="#f6f8fa" stroke="#8c959f"/><text x="375" y="154" fill="#57606a">2</text>
+      <rect x="418" y="112" width="54" height="72" rx="6" fill="#f6f8fa" stroke="#8c959f"/><text x="439" y="154" fill="#57606a">3</text>
+      <rect x="482" y="112" width="54" height="72" rx="6" fill="#fff8c5" stroke="#9a6700" stroke-width="2"/><text x="503" y="154" fill="#9a6700" font-weight="700">4</text>
+      <rect x="546" y="112" width="54" height="72" rx="6" fill="#f6f8fa" stroke="#8c959f"/><text x="567" y="154" fill="#57606a">5</text>
+      <rect x="610" y="112" width="54" height="72" rx="6" fill="#f6f8fa" stroke="#8c959f"/><text x="631" y="154" fill="#57606a">6</text>
+      <rect x="674" y="112" width="54" height="72" rx="6" fill="#f6f8fa" stroke="#8c959f"/><text x="695" y="154" fill="#57606a">7</text>
+    </g>
+    <text x="290" y="208" fill="#9a6700">4번: 새 버전(v2)이 생기고 예전 기획은 보관됐다</text>
+    <text x="290" y="230" fill="#57606a">나머지 6장: 내용이 완전히 같게 남았다</text>
+
+    <rect x="290" y="252" width="438" height="112" rx="10" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="306" y="276" font-weight="700" fill="#1a7f37">고치면 승인이 풀린다</text>
+    <text x="306" y="298" fill="#1f2328">글자·배치·그림 가운데 하나라도 바뀌면</text>
+    <text x="306" y="318" fill="#1f2328">최종 승인이 저절로 풀리고 내려받기가 숨는다</text>
+    <text x="306" y="342" fill="#57606a">바뀐 것을 다시 보고 다시 승인해야 받을 수 있다</text>
+  </g>
+</svg>
