@@ -1,0 +1,71 @@
+<svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#57606a">주제 하나가 카드뉴스가 되기까지 — 일곱 단계</text>
+  <text x="24" y="50" font-size="12" fill="#57606a">파란 칸은 앱이 혼자 하는 일, 주황 칸은 앱이 멈추고 사람의 선택을 기다리는 곳이다.</text>
+
+  <g font-size="12" text-anchor="middle">
+    <!-- 1줄: 1~4 -->
+    <rect x="24" y="80" width="160" height="96" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="104" y="114" font-size="14" font-weight="700" fill="#0969da">1 주제 입력</text>
+    <text x="104" y="138" fill="#1f2328">"AI 최신소식"</text>
+    <text x="104" y="157" fill="#1f2328">한 줄 입력</text>
+
+    <rect x="208" y="80" width="160" height="96" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="288" y="114" font-size="14" font-weight="700" fill="#0969da">2 넓은 조사</text>
+    <text x="288" y="138" fill="#1f2328">최근 7일 웹 검색</text>
+    <text x="288" y="157" fill="#1f2328">후보 목록·원문 링크</text>
+
+    <rect x="392" y="80" width="160" height="96" rx="10" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+    <text x="472" y="114" font-size="14" font-weight="700" fill="#bc4c00">3 소식 고르기</text>
+    <text x="472" y="138" fill="#1f2328">후보 중 1~3개를</text>
+    <text x="472" y="157" fill="#1f2328">사람이 직접 선택</text>
+
+    <rect x="576" y="80" width="160" height="96" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="656" y="114" font-size="14" font-weight="700" fill="#0969da">4 심층 조사</text>
+    <text x="656" y="138" fill="#1f2328">원문 대조·편집 방향</text>
+    <rect x="598" y="146" width="116" height="20" rx="10" fill="#fff1e5" stroke="#bc4c00" stroke-dasharray="4 3"/>
+    <text x="656" y="160" font-size="11" fill="#bc4c00">필요할 때만 질문</text>
+
+    <line x1="184" y1="128" x2="206" y2="128" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
+    <line x1="368" y1="128" x2="390" y2="128" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
+    <line x1="552" y1="128" x2="574" y2="128" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
+    <line x1="656" y1="176" x2="656" y2="228" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
+
+    <!-- 2줄: 5~7 (오른쪽에서 왼쪽) -->
+    <rect x="576" y="230" width="160" height="96" rx="10" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+    <text x="656" y="264" font-size="14" font-weight="700" fill="#bc4c00">5 기획 승인</text>
+    <text x="656" y="288" fill="#1f2328">카드별 문구·그림 계획</text>
+    <text x="656" y="307" fill="#1f2328">승인 전엔 그림 없음</text>
+
+    <rect x="392" y="230" width="160" height="96" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="472" y="264" font-size="14" font-weight="700" fill="#0969da">6 그림 + 글자</text>
+    <text x="472" y="288" fill="#1f2328">배경 그림은 따로</text>
+    <text x="472" y="307" fill="#1f2328">글자는 앱이 얹는다</text>
+
+    <rect x="208" y="230" width="160" height="96" rx="10" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+    <text x="288" y="264" font-size="14" font-weight="700" fill="#bc4c00">7 검수·내려받기</text>
+    <text x="288" y="288" fill="#1f2328">고칠 카드만 수정</text>
+    <text x="288" y="307" fill="#1f2328">최종 승인 → PNG·ZIP</text>
+
+    <line x1="576" y1="278" x2="554" y2="278" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
+    <line x1="392" y1="278" x2="370" y2="278" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
+
+    <!-- 부분 수정 고리 -->
+    <path d="M288,326 C288,372 472,372 472,330" fill="none" stroke="#bc4c00" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+    <text x="380" y="388" font-size="12" fill="#bc4c00">고친 카드만 다시 그린다</text>
+
+    <!-- 범례 -->
+    <g text-anchor="start" font-size="12">
+      <rect x="24" y="244" width="18" height="14" rx="3" fill="#ddf4ff" stroke="#0969da"/>
+      <text x="50" y="256" fill="#57606a">앱이 하는 일</text>
+      <rect x="24" y="270" width="18" height="14" rx="3" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+      <text x="50" y="282" fill="#57606a">사람이 고르는 곳</text>
+      <text x="24" y="310" fill="#57606a">기다리는 동안은</text>
+      <text x="24" y="328" fill="#57606a">상태만 저장해 둔다</text>
+    </g>
+  </g>
+</svg>
