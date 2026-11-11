@@ -49,6 +49,8 @@
 | 25 | 2026-10-16 | `harness-seven-functions` (과제: `my-harness-experiment`, 작업물 글 없음) |
 | 26 | 2026-10-19 | `single-vs-multi-agent` (작업물 글 없음) |
 | 27 | 2026-10-20 | `openclaw-gateway` (작업물 글 없음) |
+| 28 | 2026-10-21 | `colab-mcp-and-skill` (작업물 글 없음) |
+| 29 | 2026-10-23 | `cardnews-agentic-workflow` (작업물: `cardnews-app`) |
 
 ## 참고 — 원본 정리 노트
 
@@ -62,7 +64,7 @@
 **개발환경** — 터미널 · 셸 · PowerShell
 **웹 / 데이터** — 데이터베이스 · SQL · CRUD (6회차 작업물 글에서 링크)
 **Git** — 저장소
-**에이전트** — PRD · 바이브 코딩 · 스코프 크립 · 최소 권한
+**에이전트** — 스코프 크립 · 최소 권한
 **기타** — 절대 경로 · 배포 · 환경 변수
 
 ### 표기 통일이 필요한 것 — 해결됨
