@@ -1,0 +1,29 @@
+<svg viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1f2328">무엇을 어디에 남기나 — 이번 결과와 다음에도 쓸 규칙</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">가르는 질문: "숫자가 바뀌어도 필요한 문장인가?"</text>
+
+  <g font-size="13">
+    <rect x="24" y="72" width="270" height="232" rx="12" fill="#fff8c5" stroke="#9a6700"/>
+    <text x="42" y="100" font-size="15" font-weight="700" fill="#9a6700">이번 노트북에 남긴다</text>
+    <text x="42" y="122" fill="#57606a">오늘 급식 메뉴 같은 것</text>
+    <text x="42" y="158" fill="#1f2328">· 입력 8, 10, 12</text>
+    <text x="42" y="182" fill="#1f2328">· 평균: 10.0</text>
+    <text x="42" y="206" fill="#1f2328">· 가장 큰 값과 작은 값의 차이: 4</text>
+    <text x="42" y="250" fill="#57606a">Skill에 적어 두면 다른 숫자에도</text>
+    <text x="42" y="270" fill="#57606a">예전 답을 쓸 수 있다</text>
+
+    <rect x="318" y="72" width="418" height="232" rx="12" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="336" y="100" font-size="15" font-weight="700" fill="#0969da">Skill에 남긴다</text>
+    <text x="336" y="122" fill="#57606a">손 씻고 줄 서기 같은 것</text>
+    <text x="336" y="158" fill="#1f2328">· 연결을 요청하기 전에 로그인과 60초를 먼저 알린다</text>
+    <text x="336" y="182" fill="#1f2328">· 실행 전에 런타임이 연결됐는지 확인한다</text>
+    <text x="336" y="206" fill="#1f2328">· 새 셀만 추가하고 기존 셀은 덮어쓰지 않는다</text>
+    <text x="336" y="230" fill="#1f2328">· 결과는 실제 출력으로만 말한다</text>
+    <text x="336" y="254" fill="#1f2328">· 연결 주소는 어디에도 옮겨 적지 않는다</text>
+    <text x="336" y="284" fill="#57606a">※ 초안에서 위의 두 줄(사람 쪽 준비)이 빠져 있었다</text>
+
+    <rect x="24" y="322" width="712" height="58" rx="10" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="40" y="346" font-weight="700" fill="#1a7f37">Skill 문장은 잠금장치가 아니라 부탁이다</text>
+    <text x="40" y="366" fill="#1f2328">적어 둔 규칙을 건너뛴 실행이 실제로 있었다 — 지켰는지는 호출 기록으로 따로 본다</text>
+  </g>
+</svg>

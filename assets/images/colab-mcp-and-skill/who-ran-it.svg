@@ -1,0 +1,57 @@
+<svg viewBox="0 0 760 480" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1f2328">10.0은 누가 계산했나 — 요청이 지나간 길</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">요청은 화살표를 따라가고, 결과는 같은 길을 거꾸로 돌아온다</text>
+
+  <g font-size="13">
+    <!-- 내 컴퓨터 -->
+    <rect x="24" y="70" width="470" height="236" rx="12" fill="none" stroke="#8c959f" stroke-dasharray="6 4"/>
+    <text x="40" y="94" font-weight="700" fill="#57606a">내 컴퓨터 — hostname: 내 PC 이름</text>
+
+    <rect x="40" y="110" width="200" height="84" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="56" y="134" font-size="14" font-weight="700" fill="#0969da">Claude Code (호스트)</text>
+    <text x="56" y="156" fill="#1f2328">모델이 쓴 도구 호출을</text>
+    <text x="56" y="176" fill="#1f2328">서버로 보내고 결과를 받음</text>
+
+    <rect x="274" y="110" width="204" height="84" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="290" y="134" font-size="14" font-weight="700" fill="#0969da">colab-mcp 서버 (WSL)</text>
+    <text x="290" y="156" fill="#1f2328">uvx가 켠 프로그램</text>
+    <text x="290" y="176" fill="#57606a">요청을 나르는 통로</text>
+
+    <rect x="274" y="214" width="204" height="76" rx="10" fill="#f6f8fa" stroke="#8c959f"/>
+    <text x="290" y="238" font-size="14" font-weight="700" fill="#1f2328">크롬의 Colab 탭</text>
+    <text x="290" y="260" fill="#1f2328">localhost로 서버에 붙음</text>
+    <text x="290" y="278" fill="#57606a">연결 허용은 60초 안에</text>
+
+    <text x="56" y="246" fill="#57606a">Claude Code를 끄면</text>
+    <text x="56" y="266" fill="#57606a">서버도 꺼졌다</text>
+
+    <line x1="240" y1="152" x2="272" y2="152" stroke="#57606a" stroke-width="1.5" marker-end="url(#ar)"/>
+    <line x1="376" y1="194" x2="376" y2="212" stroke="#57606a" stroke-width="1.5" marker-end="url(#ar)"/>
+
+    <!-- 모델: 내 컴퓨터 밖 -->
+    <rect x="24" y="326" width="320" height="64" rx="10" fill="#fff8c5" stroke="#9a6700"/>
+    <text x="40" y="350" font-size="14" font-weight="700" fill="#9a6700">모델 — 내 컴퓨터 밖</text>
+    <text x="40" y="372" fill="#1f2328">"셀 추가", "이 셀 실행" 요청을 글로 쓸 뿐</text>
+    <line x1="216" y1="326" x2="216" y2="196" stroke="#9a6700" stroke-width="1.5" marker-end="url(#ar)"/>
+
+    <!-- 구글 쪽 -->
+    <rect x="524" y="70" width="212" height="236" rx="12" fill="none" stroke="#1a7f37" stroke-dasharray="6 4"/>
+    <text x="540" y="94" font-weight="700" fill="#1a7f37">구글 쪽 컴퓨터</text>
+
+    <rect x="540" y="130" width="180" height="140" rx="10" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="556" y="156" font-size="14" font-weight="700" fill="#1a7f37">Colab 런타임</text>
+    <text x="556" y="180" fill="#1f2328">이름: 6f652afea5f5</text>
+    <text x="556" y="204" fill="#1f2328">Python 코드를 실제로</text>
+    <text x="556" y="224" fill="#1f2328">돌리는 곳</text>
+    <text x="556" y="252" font-weight="700" fill="#1a7f37">평균: 10.0 ← 여기서</text>
+
+    <line x1="478" y1="252" x2="538" y2="222" stroke="#57606a" stroke-width="1.5" marker-end="url(#ar)"/>
+
+    <rect x="24" y="408" width="712" height="56" rx="10" fill="#f6f8fa" stroke="#8c959f"/>
+    <text x="40" y="431" font-weight="700" fill="#1f2328">두 이름이 다르다 = Python은 내 컴퓨터에서 돌지 않았다</text>
+    <text x="40" y="451" fill="#57606a">모델은 요청을 쓰고, 내 컴퓨터의 서버는 나르고, 계산은 런타임이 한다</text>
+  </g>
+</svg>
