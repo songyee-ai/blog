@@ -1,0 +1,77 @@
+<svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1f2328">혼동 행렬 (예시) — 가로는 정답, 세로는 예측</text>
+  <text x="24" y="50" font-size="12" fill="#57606a">평가셋 120건 중 네 라우트(라우트마다 30건). 칸의 숫자는 읽는 법을 보이려고 지어낸 예시다</text>
+
+  <!-- axis labels -->
+  <text x="310" y="78" font-size="13" font-weight="700" fill="#0969da" text-anchor="middle">예측한 라우트 →</text>
+  <text x="24" y="104" font-size="13" font-weight="700" fill="#bc4c00">정답 ↓</text>
+
+  <!-- column headers -->
+  <g font-size="13" font-weight="700" text-anchor="middle" fill="#1f2328">
+    <text x="190" y="102">주문</text>
+    <text x="270" y="102">상품</text>
+    <text x="350" y="102">배송</text>
+    <text x="430" y="102">반품</text>
+  </g>
+  <!-- row headers -->
+  <g font-size="13" font-weight="700" fill="#1f2328">
+    <text x="24" y="138">주문</text>
+    <text x="24" y="190">상품</text>
+    <text x="24" y="242">배송</text>
+    <text x="24" y="294">반품</text>
+  </g>
+  <g font-size="11" fill="#57606a">
+    <text x="24" y="158">ORDER_PLACE</text>
+    <text x="24" y="210">PRODUCT_INFO</text>
+    <text x="24" y="262">SHIPPING</text>
+    <text x="24" y="314">RETURN_REFUND</text>
+  </g>
+
+  <!-- cells -->
+  <g stroke="#d0d7de" fill="#f6f8fa">
+    <rect x="150" y="112" width="80" height="52"/><rect x="230" y="112" width="80" height="52"/><rect x="310" y="112" width="80" height="52"/><rect x="390" y="112" width="80" height="52"/>
+    <rect x="150" y="164" width="80" height="52"/><rect x="230" y="164" width="80" height="52"/><rect x="310" y="164" width="80" height="52"/><rect x="390" y="164" width="80" height="52"/>
+    <rect x="150" y="216" width="80" height="52"/><rect x="230" y="216" width="80" height="52"/><rect x="310" y="216" width="80" height="52"/><rect x="390" y="216" width="80" height="52"/>
+    <rect x="150" y="268" width="80" height="52"/><rect x="230" y="268" width="80" height="52"/><rect x="310" y="268" width="80" height="52"/><rect x="390" y="268" width="80" height="52"/>
+  </g>
+  <!-- diagonal: correct -->
+  <g fill="#dafbe1" stroke="#1a7f37">
+    <rect x="150" y="112" width="80" height="52"/>
+    <rect x="230" y="164" width="80" height="52"/>
+    <rect x="310" y="216" width="80" height="52"/>
+    <rect x="390" y="268" width="80" height="52"/>
+  </g>
+  <!-- the big miss -->
+  <rect x="230" y="112" width="80" height="52" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+
+  <g font-size="16" font-weight="700" text-anchor="middle" fill="#1f2328">
+    <text x="190" y="144">14</text><text x="270" y="144" fill="#cf222e">12</text><text x="350" y="144">1</text><text x="430" y="144">3</text>
+    <text x="190" y="196">3</text><text x="270" y="196">26</text><text x="350" y="196">0</text><text x="430" y="196">1</text>
+    <text x="190" y="248">1</text><text x="270" y="248">0</text><text x="350" y="248">27</text><text x="430" y="248">2</text>
+    <text x="190" y="300">0</text><text x="270" y="300">1</text><text x="350" y="300">1</text><text x="430" y="300">28</text>
+  </g>
+
+  <!-- row outline (recall) and column outline (precision) -->
+  <rect x="146" y="108" width="328" height="60" rx="6" fill="none" stroke="#bc4c00" stroke-width="2.5"/>
+  <rect x="146" y="106" width="88" height="218" rx="6" fill="none" stroke="#0969da" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+  <text x="150" y="350" font-size="12" fill="#57606a">초록 대각선 = 맞힌 건수. 대각선 밖은 모두 틀린 건수다</text>
+
+  <!-- right panel -->
+  <rect x="500" y="100" width="248" height="74" rx="10" fill="#fff1e5" stroke="#bc4c00"/>
+  <text x="516" y="124" font-size="14" font-weight="700" fill="#bc4c00">가로로 읽기 = 재현율</text>
+  <text x="516" y="146" font-size="12" fill="#1f2328">실제 주문 문의 30건 중</text>
+  <text x="516" y="164" font-size="12" fill="#1f2328">14건을 찾았다 → 약 0.47</text>
+
+  <rect x="500" y="186" width="248" height="74" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+  <text x="516" y="210" font-size="14" font-weight="700" fill="#0969da">세로로 읽기 = 정밀도</text>
+  <text x="516" y="232" font-size="12" fill="#1f2328">'주문'이라고 보낸 18건 중</text>
+  <text x="516" y="250" font-size="12" fill="#1f2328">14건이 정말 주문 → 약 0.78</text>
+
+  <rect x="500" y="272" width="248" height="74" rx="10" fill="#ffebe9" stroke="#cf222e"/>
+  <text x="516" y="296" font-size="14" font-weight="700" fill="#cf222e">대각선 밖의 큰 칸 = 고칠 곳</text>
+  <text x="516" y="318" font-size="12" fill="#1f2328">주문 문의 12건을 상품 문의로</text>
+  <text x="516" y="336" font-size="12" fill="#1f2328">보냈다 → 두 반의 구분 기준부터</text>
+
+  <text x="24" y="392" font-size="12" fill="#57606a">정확도 하나(이 예시에서는 95/120)로는 '어디서' 틀렸는지 보이지 않는다. 칸을 봐야 고칠 곳이 보인다</text>
+</svg>

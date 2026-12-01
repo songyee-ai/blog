@@ -1,0 +1,72 @@
+<svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+    <marker id="aro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1f2328">전체 그래프 — 답하는 길은 하나, 멈추는 길은 여럿</text>
+  <text x="24" y="50" font-size="12" fill="#57606a">실선은 답변 쪽 길, 주황 점선은 답하지 않고 끝내는 길</text>
+
+  <!-- ASK end (top) -->
+  <rect x="280" y="72" width="140" height="44" rx="10" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="350" y="99" font-size="13" font-weight="700" fill="#1f2328" text-anchor="middle">끝 — 되묻기</text>
+
+  <!-- main row -->
+  <rect x="24" y="168" width="64" height="40" rx="20" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="56" y="193" font-size="12" fill="#1f2328" text-anchor="middle">START</text>
+
+  <rect x="110" y="160" width="130" height="56" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+  <text x="175" y="184" font-size="15" font-weight="700" fill="#0969da" text-anchor="middle">route</text>
+  <text x="175" y="203" font-size="12" fill="#1f2328" text-anchor="middle">분류 + 확신도 판정</text>
+
+  <rect x="300" y="160" width="150" height="56" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+  <text x="375" y="184" font-size="15" font-weight="700" fill="#0969da" text-anchor="middle">answer</text>
+  <text x="375" y="203" font-size="12" fill="#1f2328" text-anchor="middle">도구 조회 + 답 쓰기</text>
+
+  <rect x="520" y="160" width="120" height="56" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+  <text x="580" y="184" font-size="15" font-weight="700" fill="#0969da" text-anchor="middle">guard</text>
+  <text x="580" y="203" font-size="12" fill="#1f2328" text-anchor="middle">숫자 출처 검사</text>
+
+  <rect x="668" y="160" width="76" height="56" rx="10" fill="#dafbe1" stroke="#1a7f37"/>
+  <text x="706" y="184" font-size="13" font-weight="700" fill="#1a7f37" text-anchor="middle">끝</text>
+  <text x="706" y="203" font-size="12" fill="#1f2328" text-anchor="middle">답변</text>
+
+  <!-- escalate -->
+  <rect x="250" y="318" width="250" height="60" rx="10" fill="#fff1e5" stroke="#bc4c00"/>
+  <text x="375" y="343" font-size="15" font-weight="700" fill="#bc4c00" text-anchor="middle">escalate</text>
+  <text x="375" y="364" font-size="12" fill="#1f2328" text-anchor="middle">상담원 연결 또는 범위 밖 안내</text>
+
+  <rect x="570" y="328" width="174" height="40" rx="10" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="657" y="353" font-size="13" font-weight="700" fill="#1f2328" text-anchor="middle">끝 — 넘김 문구</text>
+
+  <!-- main arrows -->
+  <g stroke="#57606a" stroke-width="1.6" fill="none" marker-end="url(#ar)">
+    <line x1="88" y1="188" x2="108" y2="188"/>
+    <line x1="240" y1="188" x2="298" y2="188"/>
+    <line x1="450" y1="188" x2="518" y2="188"/>
+    <line x1="640" y1="188" x2="666" y2="188"/>
+    <line x1="500" y1="348" x2="568" y2="348"/>
+    <!-- retry loop -->
+    <path d="M580,160 C580,124 470,124 432,158"/>
+  </g>
+  <g font-size="12" fill="#57606a">
+    <text x="269" y="180" text-anchor="middle">HANDLE</text>
+    <text x="654" y="152" text-anchor="middle">통과</text>
+    <text x="508" y="120" text-anchor="middle">위반이면 한 번 더 쓰기</text>
+  </g>
+
+  <!-- stop arrows (orange dashed) -->
+  <g stroke="#bc4c00" stroke-width="1.6" fill="none" stroke-dasharray="6 4" marker-end="url(#aro)">
+    <line x1="350" y1="160" x2="350" y2="118"/>
+    <line x1="175" y1="216" x2="285" y2="316"/>
+    <line x1="375" y1="216" x2="375" y2="316"/>
+    <line x1="580" y1="216" x2="470" y2="316"/>
+  </g>
+  <g font-size="12" fill="#bc4c00">
+    <text x="358" y="144">식별자 없음</text>
+    <text x="40" y="262">확신도 0.5 미만이거나</text>
+    <text x="40" y="279">응대 범위 밖(OTHER)</text>
+    <text x="383" y="272">외부 채널 주문</text>
+    <text x="548" y="272">두 번째도 위반</text>
+  </g>
+  <text x="24" y="408" font-size="12" fill="#57606a">조건부 엣지 세 개(after_route · after_answer · after_guard)가 갈림길을 정한다. 기준은 그래프를 짜기 전에 사람이 정했다</text>
+</svg>
