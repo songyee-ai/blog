@@ -1,0 +1,45 @@
+<svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1f2328">같은 칸에 두 값이 동시에 오면 — 리듀서가 있을 때와 없을 때</text>
+  <text x="24" y="50" font-size="12" fill="#57606a">두 노드가 같은 스텝에 checks 칸에 리스트를 돌려준다</text>
+
+  <!-- left: without -->
+  <rect x="24" y="70" width="344" height="270" rx="10" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="44" y="98" font-size="14" font-weight="700" fill="#cf222e">checks: list (리듀서 없음)</text>
+  <g font-size="12">
+    <rect x="44" y="116" width="140" height="40" rx="6" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="114" y="141" text-anchor="middle" fill="#0969da">["용어 점검"]</text>
+    <rect x="208" y="116" width="140" height="40" rx="6" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="278" y="141" text-anchor="middle" fill="#0969da">["예시 점검"]</text>
+  </g>
+  <g stroke="#57606a" stroke-width="1.5" fill="none" marker-end="url(#ar)">
+    <line x1="114" y1="156" x2="186" y2="200"/>
+    <line x1="278" y1="156" x2="206" y2="200"/>
+  </g>
+  <rect x="96" y="204" width="200" height="44" rx="8" fill="#ffebe9" stroke="#cf222e"/>
+  <text x="196" y="223" text-anchor="middle" font-size="12" font-weight="700" fill="#cf222e">덮어쓰기: 둘 중 무엇을?</text>
+  <text x="196" y="240" text-anchor="middle" font-size="12" fill="#cf222e">InvalidUpdateError</text>
+  <text x="44" y="280" font-size="12" fill="#1f2328">하나를 마음대로 고르지 않고</text>
+  <text x="44" y="300" font-size="12" fill="#1f2328">멈춰서 알려 준다</text>
+
+  <!-- right: with -->
+  <rect x="392" y="70" width="344" height="270" rx="10" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="412" y="98" font-size="14" font-weight="700" fill="#1a7f37">Annotated[list, operator.add]</text>
+  <g font-size="12">
+    <rect x="412" y="116" width="140" height="40" rx="6" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="482" y="141" text-anchor="middle" fill="#0969da">["용어 점검"]</text>
+    <rect x="576" y="116" width="140" height="40" rx="6" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="646" y="141" text-anchor="middle" fill="#0969da">["예시 점검"]</text>
+  </g>
+  <g stroke="#57606a" stroke-width="1.5" fill="none" marker-end="url(#ar)">
+    <line x1="482" y1="156" x2="554" y2="200"/>
+    <line x1="646" y1="156" x2="574" y2="200"/>
+  </g>
+  <rect x="434" y="204" width="260" height="44" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+  <text x="564" y="223" text-anchor="middle" font-size="12" font-weight="700" fill="#1a7f37">+ 로 이어 붙이기</text>
+  <text x="564" y="240" text-anchor="middle" font-size="12" fill="#1a7f37">["용어 점검", "예시 점검"]</text>
+  <text x="412" y="280" font-size="12" fill="#1f2328">포스트잇을 고르지 않고 전부 붙인다</text>
+  <text x="412" y="300" font-size="12" fill="#57606a">붙는 순서는 끝난 순서라 매번 같지 않을 수 있다</text>
+</svg>
