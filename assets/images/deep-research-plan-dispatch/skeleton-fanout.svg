@@ -1,0 +1,79 @@
+<svg viewBox="0 0 760 430" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">빈 노드 여섯 개로 먼저 한 바퀴 — 오늘 채운 것은 ①②③</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">그래프 모양은 처음부터 그대로 두고, 노드 속만 하나씩 갈아 끼운다</text>
+
+  <!-- fan-out label -->
+  <text x="355" y="86" font-size="13" font-weight="700" fill="#0969da" text-anchor="middle">③ 조사 — 절 수만큼 복제</text>
+
+  <!-- ① ② -->
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="20" y="158" width="104" height="54" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="72" y="182" fill="#0969da">① 기획</text>
+    <rect x="152" y="158" width="104" height="54" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="204" y="182" fill="#0969da">② 배치</text>
+  </g>
+  <g font-size="12" fill="#57606a" text-anchor="middle">
+    <text x="72" y="201">목차·배정</text>
+    <text x="204" y="201">피하기 목록</text>
+  </g>
+
+  <!-- ③ researchers -->
+  <g font-size="13" text-anchor="middle">
+    <rect x="296" y="98" width="118" height="38" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="355" y="122" fill="#0969da">리서처 A</text>
+    <rect x="296" y="144" width="118" height="38" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="355" y="168" fill="#0969da">리서처 B</text>
+    <rect x="296" y="190" width="118" height="38" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="355" y="214" fill="#0969da">리서처 C</text>
+    <rect x="296" y="236" width="118" height="38" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="355" y="260" fill="#0969da">리서처 D</text>
+  </g>
+
+  <!-- ④ ⑤ ⑥ (empty, day 2) -->
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="458" y="158" width="92" height="54" rx="8" fill="#f6f8fa" stroke="#8c959f" stroke-dasharray="5 4" stroke-width="1.5"/>
+    <text x="504" y="182" fill="#57606a">④ 점검</text>
+    <rect x="574" y="158" width="78" height="54" rx="8" fill="#f6f8fa" stroke="#8c959f" stroke-dasharray="5 4" stroke-width="1.5"/>
+    <text x="613" y="182" fill="#57606a">⑤ 종합</text>
+    <rect x="670" y="158" width="76" height="54" rx="8" fill="#f6f8fa" stroke="#8c959f" stroke-dasharray="5 4" stroke-width="1.5"/>
+    <text x="708" y="182" fill="#57606a">⑥ 평가</text>
+  </g>
+  <g font-size="12" fill="#8c959f" text-anchor="middle">
+    <text x="504" y="201">빈 노드</text>
+    <text x="613" y="201">빈 노드</text>
+    <text x="708" y="201">빈 노드</text>
+  </g>
+
+  <!-- arrows -->
+  <g stroke="#57606a" stroke-width="1.5" fill="none" marker-end="url(#ar)">
+    <line x1="124" y1="185" x2="150" y2="185"/>
+    <line x1="256" y1="185" x2="294" y2="117"/>
+    <line x1="256" y1="185" x2="294" y2="163"/>
+    <line x1="256" y1="185" x2="294" y2="209"/>
+    <line x1="256" y1="185" x2="294" y2="255"/>
+    <line x1="414" y1="117" x2="456" y2="181"/>
+    <line x1="414" y1="163" x2="456" y2="183"/>
+    <line x1="414" y1="209" x2="456" y2="187"/>
+    <line x1="414" y1="255" x2="456" y2="189"/>
+    <line x1="550" y1="185" x2="572" y2="185"/>
+    <line x1="652" y1="185" x2="668" y2="185"/>
+  </g>
+
+  <!-- re-dispatch loop -->
+  <path d="M504,212 L504,318 L204,318 L204,214" fill="none" stroke="#bc4c00" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+  <text x="354" y="340" font-size="13" fill="#bc4c00" text-anchor="middle">부족한 절만 다시 보내는 재위임 길 (2일차에 채움)</text>
+
+  <!-- annotations -->
+  <text x="218" y="296" font-size="12" fill="#57606a">Send 하나 = 절 하나</text>
+  <text x="440" y="296" font-size="12" fill="#57606a" text-anchor="middle">리듀서로 합침</text>
+
+  <!-- legend -->
+  <rect x="24" y="368" width="22" height="16" rx="4" fill="#ddf4ff" stroke="#0969da"/>
+  <text x="54" y="381" font-size="13" fill="#57606a">오늘(1일차) 채운 노드</text>
+  <rect x="230" y="368" width="22" height="16" rx="4" fill="#f6f8fa" stroke="#8c959f" stroke-dasharray="4 3"/>
+  <text x="260" y="381" font-size="13" fill="#57606a">아직 로그만 남기는 빈 노드</text>
+  <text x="24" y="414" font-size="13" fill="#57606a">첫 실행(자료 설명): 절·리서처는 1, 읽은 문서·글자·지표는 0. 그래도 질문이 보고서 자리까지 한 바퀴 돈다.</text>
+</svg>

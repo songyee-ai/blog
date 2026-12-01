@@ -1,0 +1,60 @@
+<svg viewBox="0 0 760 450" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">조사관은 원문을 들고 오지 않는다 — 원고와 '충분/부족'만 올린다</text>
+
+  <!-- coordinator -->
+  <rect x="150" y="50" width="460" height="96" rx="10" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.5"/>
+  <text x="380" y="74" font-size="14" font-weight="700" fill="#bc4c00" text-anchor="middle">코디네이터의 컨텍스트 윈도우</text>
+  <g font-size="13" text-anchor="middle" fill="#1a7f37">
+    <rect x="170" y="94" width="96" height="34" rx="6" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="218" y="116">A 원고</text>
+    <rect x="280" y="94" width="96" height="34" rx="6" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="328" y="116">B 원고</text>
+    <rect x="390" y="94" width="96" height="34" rx="6" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="438" y="116">C 원고</text>
+    <rect x="500" y="94" width="96" height="34" rx="6" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="548" y="116">D 원고</text>
+  </g>
+
+  <!-- arrows up -->
+  <g stroke="#1a7f37" stroke-width="1.5" marker-end="url(#ar)">
+    <line x1="108" y1="232" x2="210" y2="132"/>
+    <line x1="292" y1="232" x2="324" y2="132"/>
+    <line x1="476" y1="232" x2="442" y2="132"/>
+    <line x1="660" y1="232" x2="556" y2="132"/>
+  </g>
+  <rect x="196" y="170" width="368" height="30" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="380" y="190" font-size="13" fill="#1f2328" text-anchor="middle">올라가는 것: 절 원고(인용 포함) + 충분/부족 신고</text>
+
+  <!-- researchers -->
+  <g font-size="13" font-weight="700" text-anchor="middle" fill="#0969da">
+    <rect x="24" y="232" width="168" height="132" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="108" y="254">리서처 A의 창</text>
+    <rect x="208" y="232" width="168" height="132" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="292" y="254">리서처 B의 창</text>
+    <rect x="392" y="232" width="168" height="132" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="476" y="254">리서처 C의 창</text>
+    <rect x="576" y="232" width="168" height="132" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="660" y="254">리서처 D의 창</text>
+  </g>
+  <g fill="#ffffff" stroke="#8c959f">
+    <rect x="40" y="266" width="136" height="22" rx="4"/><rect x="40" y="294" width="136" height="22" rx="4"/><rect x="40" y="322" width="136" height="22" rx="4"/>
+    <rect x="224" y="266" width="136" height="22" rx="4"/><rect x="224" y="294" width="136" height="22" rx="4"/><rect x="224" y="322" width="136" height="22" rx="4"/>
+    <rect x="408" y="266" width="136" height="22" rx="4"/><rect x="408" y="294" width="136" height="22" rx="4"/><rect x="408" y="322" width="136" height="22" rx="4"/>
+    <rect x="592" y="266" width="136" height="22" rx="4"/><rect x="592" y="294" width="136" height="22" rx="4"/><rect x="592" y="322" width="136" height="22" rx="4"/>
+  </g>
+  <g font-size="12" fill="#57606a" text-anchor="middle">
+    <text x="108" y="282">원문 1</text><text x="108" y="310">원문 2</text><text x="108" y="338">원문 3</text>
+    <text x="292" y="282">원문 1</text><text x="292" y="310">원문 2</text><text x="292" y="338">원문 3</text>
+    <text x="476" y="282">원문 1</text><text x="476" y="310">원문 2</text><text x="476" y="338">원문 3</text>
+    <text x="660" y="282">원문 1</text><text x="660" y="310">원문 2</text><text x="660" y="338">원문 3</text>
+  </g>
+  <text x="24" y="384" font-size="12" fill="#57606a">원문은 평균 1만 자가 넘는다. 읽고 간추린 뒤 이 창 안에서 끝난다.</text>
+
+  <!-- 5% bar -->
+  <rect x="24" y="400" width="712" height="16" rx="4" fill="#ddf4ff" stroke="#0969da"/>
+  <rect x="24" y="400" width="36" height="16" rx="4" fill="#bc4c00"/>
+  <text x="24" y="438" font-size="13" fill="#1f2328">팀 전체가 읽은 글자 가운데 코디네이터 몫은 5.0%, 나머지 95.0%는 리서처들의 창 안에서 처리됐다 (자료의 측정)</text>
+</svg>
