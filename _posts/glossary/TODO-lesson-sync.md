@@ -13,7 +13,6 @@
 
 | 용어 | 파일 | 현재 걸어 둔 맥락 링크 |
 | --- | --- | --- |
-| 게이트 | `2026-09-13-term-gate.md` | 7·8회차 |
 | 루트 | `2026-09-13-term-root.md` | 2·3회차 |
 
 ---
@@ -51,6 +50,7 @@
 | 27 | 2026-10-20 | `openclaw-gateway` (작업물 글 없음) |
 | 28 | 2026-10-21 | `colab-mcp-and-skill` (작업물 글 없음) |
 | 29 | 2026-10-23 | `cardnews-agentic-workflow` (작업물: `cardnews-app`) |
+| 30 | 2026-10-27 | `langgraph-five-patterns` (작업물 글 없음) |
 
 ## 참고 — 원본 정리 노트
 
