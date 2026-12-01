@@ -1,0 +1,42 @@
+<svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+  </defs>
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#0969da">웹훅 — 주소를 아는 것이 곧 권한이다</text>
+
+  <!-- me -->
+  <rect x="24" y="60" width="180" height="76" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+  <text x="114" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#0969da">내 프로그램</text>
+  <text x="114" y="114" text-anchor="middle" font-size="12" fill="#0969da">주소는 환경변수에서</text>
+
+  <!-- url -->
+  <rect x="250" y="60" width="270" height="76" rx="8" fill="#fff1e5" stroke="#bc4c00"/>
+  <text x="385" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#bc4c00">웹훅 주소</text>
+  <text x="385" y="114" text-anchor="middle" font-size="12" fill="#bc4c00" font-family="Consolas,'D2Coding',monospace">…/api/webhooks/숫자/긴비밀</text>
+
+  <!-- channel -->
+  <rect x="566" y="60" width="170" height="76" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+  <text x="651" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#1a7f37">Discord 채널</text>
+  <text x="651" y="114" text-anchor="middle" font-size="12" fill="#1a7f37">글이 올라간다</text>
+
+  <g stroke="#57606a" stroke-width="1.5" fill="none" marker-end="url(#ar)">
+    <line x1="206" y1="98" x2="246" y2="98"/>
+    <line x1="522" y1="98" x2="562" y2="98"/>
+  </g>
+  <text x="114" y="164" text-anchor="middle" font-size="12" fill="#57606a">POST + JSON 메시지</text>
+  <text x="651" y="164" text-anchor="middle" font-size="12" fill="#57606a">응답 204 = 성공(본문 없음)</text>
+
+  <!-- stranger -->
+  <rect x="24" y="210" width="180" height="76" rx="8" fill="#ffebe9" stroke="#cf222e"/>
+  <text x="114" y="242" text-anchor="middle" font-size="14" font-weight="700" fill="#cf222e">주소를 본 다른 사람</text>
+  <text x="114" y="264" text-anchor="middle" font-size="12" fill="#cf222e">로그인 없음</text>
+  <path d="M160,208 L330,140" stroke="#cf222e" stroke-width="1.5" fill="none" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+
+  <g font-size="13" fill="#cf222e">
+    <text x="250" y="230">· 아이디·비밀번호 확인이 없어서 같은 채널에 글을 쓸 수 있다</text>
+    <text x="250" y="254">· 새어 나갔으면 웹훅을 지우고 새로 만든다</text>
+    <text x="250" y="278">· 같은 내용을 두 번 보내면 두 번 올라간다(중복 방지 없음)</text>
+  </g>
+  <text x="24" y="330" font-size="13" fill="#57606a">그래서 주소는 코드·노트북에 적지 않고 환경변수나 Secrets로만 넘긴다.</text>
+</svg>

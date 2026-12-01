@@ -1,0 +1,57 @@
+<svg viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#0969da">적어 둔 시각과 실제로 시작한 시각 (한국 시각)</text>
+
+  <!-- timeline 06:00..12:00, 110px per hour, x = 60 + (h-6)*110 -->
+  <line x1="60" y1="140" x2="720" y2="140" stroke="#8c959f" stroke-width="2"/>
+  <g font-size="12" fill="#57606a" text-anchor="middle">
+    <line x1="60" y1="134" x2="60" y2="146" stroke="#8c959f"/><text x="60" y="166">06:00</text>
+    <line x1="170" y1="134" x2="170" y2="146" stroke="#8c959f"/><text x="170" y="166">07:00</text>
+    <line x1="280" y1="134" x2="280" y2="146" stroke="#8c959f"/><text x="280" y="166">08:00</text>
+    <line x1="390" y1="134" x2="390" y2="146" stroke="#8c959f"/><text x="390" y="166">09:00</text>
+    <line x1="500" y1="134" x2="500" y2="146" stroke="#8c959f"/><text x="500" y="166">10:00</text>
+    <line x1="610" y1="134" x2="610" y2="146" stroke="#8c959f"/><text x="610" y="166">11:00</text>
+    <line x1="720" y1="134" x2="720" y2="146" stroke="#8c959f"/><text x="720" y="166">12:00</text>
+  </g>
+
+  <!-- scheduled -->
+  <circle cx="225" cy="140" r="7" fill="#0969da"/>
+  <text x="225" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="#0969da" font-family="Consolas,'D2Coding',monospace">cron: "30 22 * * *"</text>
+  <text x="225" y="86" text-anchor="middle" font-size="12" fill="#0969da">UTC 22:30(전날) = 한국 07:30</text>
+  <line x1="225" y1="94" x2="225" y2="130" stroke="#0969da" stroke-dasharray="3 3"/>
+
+  <!-- actual -->
+  <circle cx="583" cy="140" r="7" fill="#bc4c00"/>
+  <circle cx="623" cy="140" r="7" fill="#bc4c00"/>
+  <text x="603" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#bc4c00">실제 시작</text>
+  <text x="603" y="100" text-anchor="middle" font-size="12" fill="#bc4c00">10:45 · 11:07</text>
+  <text x="603" y="118" text-anchor="middle" font-size="12" fill="#bc4c00">(과제 기록, 이틀)</text>
+
+  <path d="M232,190 L232,198 L576,198 L576,190" stroke="#bc4c00" fill="none"/>
+  <text x="404" y="218" text-anchor="middle" font-size="12" fill="#bc4c00">3시간 넘게 늦음 — 빠지지는 않았다</text>
+
+  <!-- one run -->
+  <text x="24" y="262" font-size="14" font-weight="700" fill="#1a7f37">한 번 실행될 때</text>
+  <g font-size="12" text-anchor="middle">
+    <rect x="24" y="276" width="160" height="64" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="104" y="302" font-weight="700" fill="#0969da">① 신호</text>
+    <text x="104" y="322" fill="#0969da">예약 시각 · 버튼</text>
+    <rect x="208" y="276" width="160" height="64" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="288" y="302" font-weight="700" fill="#0969da">② 빈 환경 준비</text>
+    <text x="288" y="322" fill="#0969da">저장소 내려받기·설치</text>
+    <rect x="392" y="276" width="160" height="64" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="472" y="302" font-weight="700" fill="#1a7f37">③ 실행</text>
+    <text x="472" y="322" fill="#1a7f37">Secrets → 환경변수</text>
+    <rect x="576" y="276" width="160" height="64" rx="8" fill="#fff1e5" stroke="#bc4c00"/>
+    <text x="656" y="302" font-weight="700" fill="#bc4c00">④ 환경 삭제</text>
+    <text x="656" y="322" fill="#bc4c00">안에서 만든 파일도</text>
+  </g>
+  <g stroke="#57606a" stroke-width="1.5" fill="none" marker-end="url(#ar)">
+    <line x1="186" y1="308" x2="204" y2="308"/>
+    <line x1="370" y1="308" x2="388" y2="308"/>
+    <line x1="554" y1="308" x2="572" y2="308"/>
+  </g>
+  <text x="24" y="374" font-size="13" fill="#57606a">끝난 뒤 남는 것은 Actions 실행 기록과 밖으로 보낸 결과(메시지, 저장소에 커밋한 파일)뿐이다.</text>
+</svg>
