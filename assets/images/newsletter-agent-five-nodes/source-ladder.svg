@@ -1,0 +1,45 @@
+<svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="20" y="28" font-size="15" font-weight="700" fill="#1f2328">자료를 가져오는 다섯 칸 사다리</text>
+  <text x="20" y="50" font-size="12" fill="#57606a">위 칸이 가능하면 아래로 내려가지 않는다 — 초록 칸이 수업에서 고른 칸</text>
+
+  <!-- side arrow -->
+  <line x1="44" y1="78" x2="44" y2="392" stroke="#57606a" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="58" y="86" font-size="12" fill="#1a7f37" font-weight="700">안전</text>
+  <text x="58" y="392" font-size="12" fill="#cf222e" font-weight="700">위험</text>
+
+  <g font-size="14">
+    <!-- 1 -->
+    <rect x="100" y="70" width="640" height="56" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+    <text x="120" y="95" font-weight="700" fill="#1f2328">① 공식 API</text>
+    <text x="120" y="115" font-size="12" fill="#57606a">"이렇게 가져가세요"라고 약속한 통로</text>
+    <text x="720" y="95" font-size="12" fill="#57606a" text-anchor="end">형식이 바뀌면 공지가 온다</text>
+    <text x="720" y="115" font-size="12" fill="#57606a" text-anchor="end">뉴스 쪽엔 열린 곳이 드물다</text>
+    <!-- 2 chosen -->
+    <rect x="100" y="134" width="640" height="56" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+    <text x="120" y="159" font-weight="700" fill="#1a7f37">② RSS · Atom 피드</text>
+    <text x="120" y="179" font-size="12" fill="#1a7f37">발행자가 "새 글 목록"을 스스로 공개한 파일</text>
+    <text x="720" y="159" font-size="12" fill="#1a7f37" text-anchor="end">인증 없음, 형식이 오래 안정적</text>
+    <text x="720" y="179" font-size="12" fill="#1a7f37" text-anchor="end">제목·짧은 요약뿐 → 본문은 따로</text>
+    <!-- 3 -->
+    <rect x="100" y="198" width="640" height="56" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+    <text x="120" y="223" font-weight="700" fill="#1f2328">③ 공개 데이터셋 · 아카이브</text>
+    <text x="120" y="243" font-size="12" fill="#57606a">누군가 모아 둔 묶음을 내려받기</text>
+    <text x="720" y="223" font-size="12" fill="#57606a" text-anchor="end">과거 분석엔 편하다</text>
+    <text x="720" y="243" font-size="12" fill="#57606a" text-anchor="end">갱신이 느려 '오늘 아침'엔 못 쓴다</text>
+    <!-- 4 -->
+    <rect x="100" y="262" width="640" height="56" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+    <text x="120" y="287" font-weight="700" fill="#1f2328">④ 서드파티 집계 서비스</text>
+    <text x="120" y="307" font-size="12" fill="#57606a">대신 모아 주는 유료 API</text>
+    <text x="720" y="287" font-size="12" fill="#57606a" text-anchor="end">거르는 기준을 내가 못 정한다</text>
+    <text x="720" y="307" font-size="12" fill="#57606a" text-anchor="end">그 회사가 접으면 같이 멈춘다</text>
+    <!-- 5 -->
+    <rect x="100" y="326" width="640" height="56" rx="8" fill="#ffebe9" stroke="#cf222e"/>
+    <text x="120" y="351" font-weight="700" fill="#cf222e">⑤ 직접 스크래핑</text>
+    <text x="120" y="371" font-size="12" fill="#cf222e">화면(HTML)을 사람 대신 읽어 오기</text>
+    <text x="720" y="351" font-size="12" fill="#cf222e" text-anchor="end">화면이 바뀌면 조용히 깨진다</text>
+    <text x="720" y="371" font-size="12" fill="#cf222e" text-anchor="end">robots.txt·약관 확인, 유지비 큼</text>
+  </g>
+</svg>

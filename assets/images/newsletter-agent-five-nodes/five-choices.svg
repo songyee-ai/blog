@@ -1,0 +1,66 @@
+<svg viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="20" y="28" font-size="15" font-weight="700" fill="#1f2328">다섯 노드, 노드마다 하나씩 고른 것</text>
+  <text x="20" y="50" font-size="12" fill="#57606a">파랑 = 정할 질문, 초록 = 고른 방법, 주황 = 대신 치른 값</text>
+
+  <!-- node boxes -->
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="20" y="72" width="128" height="44" rx="10" fill="#f6f8fa" stroke="#57606a"/><text x="84" y="92" fill="#1f2328">① 수집</text><text x="84" y="109" font-size="11" font-weight="400" fill="#57606a">collect</text>
+    <rect x="168" y="72" width="128" height="44" rx="10" fill="#f6f8fa" stroke="#57606a"/><text x="232" y="92" fill="#1f2328">② 선별</text><text x="232" y="109" font-size="11" font-weight="400" fill="#57606a">select</text>
+    <rect x="316" y="72" width="128" height="44" rx="10" fill="#f6f8fa" stroke="#57606a"/><text x="380" y="92" fill="#1f2328">③ 요약</text><text x="380" y="109" font-size="11" font-weight="400" fill="#57606a">report</text>
+    <rect x="464" y="72" width="128" height="44" rx="10" fill="#f6f8fa" stroke="#57606a"/><text x="528" y="92" fill="#1f2328">④ 검수</text><text x="528" y="109" font-size="11" font-weight="400" fill="#57606a">verify</text>
+    <rect x="612" y="72" width="128" height="44" rx="10" fill="#f6f8fa" stroke="#57606a"/><text x="676" y="92" fill="#1f2328">⑤ 발행</text><text x="676" y="109" font-size="11" font-weight="400" fill="#57606a">publish</text>
+  </g>
+  <g stroke="#57606a" stroke-width="1.5" fill="none" marker-end="url(#ar)">
+    <line x1="148" y1="94" x2="166" y2="94"/>
+    <line x1="296" y1="94" x2="314" y2="94"/>
+    <line x1="444" y1="94" x2="462" y2="94"/>
+    <line x1="592" y1="94" x2="610" y2="94"/>
+  </g>
+
+  <!-- question row -->
+  <g font-size="13" text-anchor="middle" fill="#0969da">
+    <rect x="20" y="132" width="128" height="62" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="84" y="159">어디서</text><text x="84" y="178">가져오나</text>
+    <rect x="168" y="132" width="128" height="62" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="232" y="159">100건에서</text><text x="232" y="178">5건을 어떻게</text>
+    <rect x="316" y="132" width="128" height="62" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="380" y="159">요약을 어떤</text><text x="380" y="178">모양으로 받나</text>
+    <rect x="464" y="132" width="128" height="62" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="528" y="159">원문을</text><text x="528" y="178">벗어났나</text>
+    <rect x="612" y="132" width="128" height="62" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="676" y="159">어디로</text><text x="676" y="178">보내나</text>
+  </g>
+
+  <!-- chosen row -->
+  <g font-size="13" font-weight="700" text-anchor="middle" fill="#1a7f37">
+    <rect x="20" y="210" width="128" height="62" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="84" y="237">RSS 피드</text><text x="84" y="256" font-weight="400">+ 본문 추출</text>
+    <rect x="168" y="210" width="128" height="62" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="232" y="237">예선 → 본선</text><text x="232" y="256" font-weight="400">상대평가</text>
+    <rect x="316" y="210" width="128" height="62" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="380" y="237">세 칸으로</text><text x="380" y="256" font-weight="400">구조화된 출력</text>
+    <rect x="464" y="210" width="128" height="62" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="528" y="237">LLM을 따로 불러</text><text x="528" y="256" font-weight="400">원문과 대조</text>
+    <rect x="612" y="210" width="128" height="62" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="676" y="237">Discord</text><text x="676" y="256" font-weight="400">웹훅</text>
+  </g>
+
+  <!-- cost row -->
+  <g font-size="12" text-anchor="middle" fill="#9a6700">
+    <rect x="20" y="288" width="128" height="62" rx="8" fill="#fff8c5" stroke="#bf8700"/>
+    <text x="84" y="314">요약이 짧아</text><text x="84" y="332">본문은 따로</text>
+    <rect x="168" y="288" width="128" height="62" rx="8" fill="#fff8c5" stroke="#bf8700"/>
+    <text x="232" y="314">묶음끼리는</text><text x="232" y="332">비교하지 못함</text>
+    <rect x="316" y="288" width="128" height="62" rx="8" fill="#fff8c5" stroke="#bf8700"/>
+    <text x="380" y="314">칸이 늘면</text><text x="380" y="332">토큰·시간도</text>
+    <rect x="464" y="288" width="128" height="62" rx="8" fill="#fff8c5" stroke="#bf8700"/>
+    <text x="528" y="314">호출이 늘고</text><text x="528" y="332">검수도 틀릴 수</text>
+    <rect x="612" y="288" width="128" height="62" rx="8" fill="#fff8c5" stroke="#bf8700"/>
+    <text x="676" y="314">구독자 관리·</text><text x="676" y="332">열람 통계 없음</text>
+  </g>
+
+  <text x="20" y="382" font-size="12" fill="#57606a">처음엔 다섯 칸 모두 빈 노드(로그 한 줄만 남김)로 잇고, 섹션마다 한 칸씩 진짜 코드로 바꿨다.</text>
+</svg>

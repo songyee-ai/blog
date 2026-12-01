@@ -51,6 +51,9 @@
 | 28 | 2026-10-21 | `colab-mcp-and-skill` (작업물 글 없음) |
 | 29 | 2026-10-23 | `cardnews-agentic-workflow` (작업물: `cardnews-app`) |
 | 30 | 2026-10-27 | `langgraph-five-patterns` (작업물 글 없음) |
+| 31 | 2026-10-28 | `newsletter-agent-five-nodes` (작업물: `ai-shortform-brief`) |
+| 32 | 2026-10-30 | `route-ground-guard` (작업물: `goodhome-labor-router`) |
+| 33 | 2026-11-04 | `deep-research-plan-dispatch` (작업물 글 없음) |
 
 ## 참고 — 원본 정리 노트
 
