@@ -1,0 +1,52 @@
+<svg viewBox="0 0 760 380" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">펼치고(팬아웃) 모은다(팬인)</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">같은 일꾼을 몫마다 하나씩 띄워 동시에 돌리고, 끝난 결과를 한 칸에 모은다</text>
+
+  <!-- zones -->
+  <rect x="160" y="70" width="190" height="248" rx="10" fill="#ddf4ff" fill-opacity="0.45" stroke="#0969da" stroke-dasharray="5 4"/>
+  <text x="255" y="92" font-size="14" font-weight="700" fill="#0969da" text-anchor="middle">팬아웃</text>
+  <rect x="420" y="70" width="190" height="248" rx="10" fill="#dafbe1" fill-opacity="0.45" stroke="#1a7f37" stroke-dasharray="5 4"/>
+  <text x="515" y="92" font-size="14" font-weight="700" fill="#1a7f37" text-anchor="middle">팬인</text>
+
+  <!-- source -->
+  <rect x="24" y="166" width="112" height="50" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+  <text x="80" y="188" font-size="14" font-weight="700" fill="#1f2328" text-anchor="middle">나누는 칸</text>
+  <text x="80" y="206" font-size="12" fill="#57606a" text-anchor="middle">몫 목록을 만든다</text>
+
+  <!-- workers -->
+  <g font-size="13" text-anchor="middle" fill="#0969da">
+    <rect x="296" y="108" width="140" height="36" rx="8" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="366" y="131">일꾼 · 몫 1만 받음</text>
+    <rect x="296" y="156" width="140" height="36" rx="8" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="366" y="179">일꾼 · 몫 2만 받음</text>
+    <rect x="296" y="204" width="140" height="36" rx="8" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="366" y="227">일꾼 · 몫 3만 받음</text>
+    <rect x="296" y="252" width="140" height="36" rx="8" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="366" y="275">일꾼 · 몫 4만 받음</text>
+  </g>
+
+  <!-- merge -->
+  <rect x="624" y="160" width="120" height="62" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+  <text x="684" y="184" font-size="14" font-weight="700" fill="#1f2328" text-anchor="middle">합치는 칸</text>
+  <text x="684" y="204" font-size="12" fill="#57606a" text-anchor="middle">모인 결과를 읽는다</text>
+
+  <g stroke="#57606a" stroke-width="1.5" fill="none" marker-end="url(#ar)">
+    <line x1="136" y1="191" x2="294" y2="126"/>
+    <line x1="136" y1="191" x2="294" y2="174"/>
+    <line x1="136" y1="191" x2="294" y2="222"/>
+    <line x1="136" y1="191" x2="294" y2="270"/>
+    <line x1="436" y1="126" x2="622" y2="186"/>
+    <line x1="436" y1="174" x2="622" y2="189"/>
+    <line x1="436" y1="222" x2="622" y2="193"/>
+    <line x1="436" y1="270" x2="622" y2="196"/>
+  </g>
+  <rect x="470" y="270" width="128" height="40" rx="6" fill="#ffffff" stroke="#1a7f37"/>
+  <text x="534" y="287" font-size="12" fill="#1a7f37" text-anchor="middle">리듀서가 한 칸에</text>
+  <text x="534" y="303" font-size="12" fill="#1a7f37" text-anchor="middle">이어 붙인다</text>
+
+  <text x="24" y="336" font-size="13" fill="#57606a">갈래 수를 코드에 적어 두면 고정된 팬아웃(30회차 병렬화의 세 갈래),</text>
+  <text x="24" y="358" font-size="13" fill="#57606a">실행 중에 정하면 Send로 띄우는 팬아웃(31회차 기사 수만큼, 33회차 절 수만큼)이다.</text>
+</svg>
