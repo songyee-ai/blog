@@ -1,0 +1,77 @@
+<svg viewBox="0 0 760 470" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1f2328">설계 — 칸을 고르고, 그 칸의 근거만 읽고, 코드로 검사한다</text>
+
+  <!-- flow strip -->
+  <g font-size="13" text-anchor="middle">
+    <rect x="24" y="48" width="104" height="48" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="76" y="70" font-weight="700" fill="#0969da">classify</text><text x="76" y="88" font-size="11" fill="#1f2328">칸 + 확신도</text>
+    <rect x="148" y="48" width="104" height="48" rx="10" fill="#f6f8fa" stroke="#8c959f"/>
+    <text x="200" y="70" font-weight="700" fill="#1f2328">gate</text><text x="200" y="88" font-size="11" fill="#1f2328">코드가 넘김 판단</text>
+    <rect x="272" y="48" width="104" height="48" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="324" y="70" font-weight="700" fill="#0969da">retrieve</text><text x="324" y="88" font-size="11" fill="#1f2328">고른 칸만 조회</text>
+    <rect x="396" y="48" width="104" height="48" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="448" y="70" font-weight="700" fill="#0969da">answer</text><text x="448" y="88" font-size="11" fill="#1f2328">근거 id 붙여 답</text>
+    <rect x="520" y="48" width="104" height="48" rx="10" fill="#f6f8fa" stroke="#8c959f"/>
+    <text x="572" y="70" font-weight="700" fill="#1f2328">verify</text><text x="572" y="88" font-size="11" fill="#1f2328">모델 없이 검사</text>
+    <rect x="644" y="48" width="104" height="48" rx="10" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="696" y="70" font-weight="700" fill="#1a7f37">finalize</text><text x="696" y="88" font-size="11" fill="#1f2328">답 또는 넘김 문구</text>
+  </g>
+  <g stroke="#57606a" stroke-width="1.5" marker-end="url(#ar)">
+    <line x1="128" y1="72" x2="146" y2="72"/><line x1="252" y1="72" x2="270" y2="72"/><line x1="376" y1="72" x2="394" y2="72"/><line x1="500" y1="72" x2="518" y2="72"/><line x1="624" y1="72" x2="642" y2="72"/>
+  </g>
+  <path d="M572,96 C572,124 448,124 448,100" fill="none" stroke="#bc4c00" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ar)"/>
+  <text x="510" y="136" font-size="11" fill="#bc4c00" text-anchor="middle">실패 → 한 번 다시 쓰기</text>
+  <path d="M200,96 L200,126" fill="none" stroke="#bc4c00" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ar)"/>
+  <text x="208" y="122" font-size="11" fill="#bc4c00">범위 밖·0.5 미만 → handoff</text>
+
+  <text x="24" y="172" font-size="14" font-weight="700" fill="#1f2328">칸 다섯 + 범위 밖 — 칸마다 사규(주 근거)와 법령(보조 근거)을 따로 묶었다</text>
+
+  <!-- cards row 1 -->
+  <g font-size="12" fill="#1f2328">
+    <rect x="24" y="186" width="232" height="120" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="40" y="210" font-size="14" font-weight="700" fill="#0969da">근무·휴가·휴직</text>
+    <text x="40" y="230" fill="#57606a">lookup_work</text>
+    <text x="40" y="252">취업규칙 근무시간·휴일휴가·모성보호</text>
+    <text x="40" y="272">법령 22개 조</text>
+    <text x="40" y="292">조각 52개 · 19,413자</text>
+
+    <rect x="264" y="186" width="232" height="120" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="280" y="210" font-size="14" font-weight="700" fill="#0969da">급여·수당·퇴직금</text>
+    <text x="280" y="230" fill="#57606a">lookup_pay</text>
+    <text x="280" y="252">취업규칙 임금·퇴직급여 장</text>
+    <text x="280" y="272">법령 21개 조 + 2026 최저임금</text>
+    <text x="280" y="292">조각 46개 · 11,540자</text>
+
+    <rect x="504" y="186" width="232" height="120" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="520" y="210" font-size="14" font-weight="700" fill="#0969da">복리후생</text>
+    <text x="520" y="230" fill="#57606a">lookup_welfare</text>
+    <text x="520" y="252">복리후생규정 제1~12조</text>
+    <text x="520" y="272">법령 2개 조 (회사 고유 숫자 위주)</text>
+    <text x="520" y="292">조각 16개 · 4,285자</text>
+
+    <rect x="24" y="318" width="232" height="120" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="40" y="342" font-size="14" font-weight="700" fill="#0969da">입사·계약·퇴사</text>
+    <text x="40" y="362" fill="#57606a">lookup_contract</text>
+    <text x="40" y="384">취업규칙 채용·퇴직해고·징계 장</text>
+    <text x="40" y="404">법령 20개 조</text>
+    <text x="40" y="424">조각 47개 · 8,935자</text>
+
+    <rect x="264" y="318" width="232" height="120" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="280" y="342" font-size="14" font-weight="700" fill="#0969da">괴롭힘·고충</text>
+    <text x="280" y="362" fill="#57606a">lookup_harassment</text>
+    <text x="280" y="384">취업규칙 제10장 예방·고충처리</text>
+    <text x="280" y="404">법령 9개 조</text>
+    <text x="280" y="424">조각 21개 · 5,812자</text>
+
+    <rect x="504" y="318" width="232" height="120" rx="10" fill="#fff1e5" stroke="#bc4c00"/>
+    <text x="520" y="342" font-size="14" font-weight="700" fill="#bc4c00">범위 밖</text>
+    <text x="520" y="362" fill="#57606a">조회 없이 handoff</text>
+    <text x="520" y="384">연말정산·4대보험·실업급여</text>
+    <text x="520" y="404">소송 대리·매장 업무</text>
+    <text x="520" y="424">근거 0 → 담당 창구 안내</text>
+  </g>
+  <text x="24" y="460" font-size="12" fill="#57606a">다섯 칸을 모두 합치면 약 50,000자. 칸 하나만 넣으면 그 9~40% 분량이다</text>
+</svg>
