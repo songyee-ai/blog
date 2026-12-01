@@ -1,0 +1,66 @@
+<svg viewBox="0 0 760 520" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="20" y="28" font-size="15" font-weight="700" fill="#1f2328">AI 숏폼 아침 브리핑 — 다섯 노드와 두 칸</text>
+  <text x="20" y="50" font-size="12" fill="#57606a">파랑 = LLM이 판단, 초록 = 코드가 막는 규칙, 회색 = 노드</text>
+
+  <!-- node column -->
+  <g font-size="14" font-weight="700" text-anchor="middle" fill="#1f2328">
+    <rect x="20" y="72" width="150" height="46" rx="10" fill="#f6f8fa" stroke="#57606a"/><text x="95" y="100">① collect</text>
+    <rect x="20" y="160" width="150" height="46" rx="10" fill="#f6f8fa" stroke="#57606a"/><text x="95" y="188">② select</text>
+    <rect x="20" y="276" width="150" height="46" rx="10" fill="#f6f8fa" stroke="#57606a"/><text x="95" y="297">③ report</text><text x="95" y="314" font-size="11" font-weight="400" fill="#57606a">항목마다 Send</text>
+    <rect x="20" y="356" width="150" height="46" rx="10" fill="#f6f8fa" stroke="#57606a"/><text x="95" y="384">④ verify</text>
+    <rect x="20" y="440" width="150" height="46" rx="10" fill="#f6f8fa" stroke="#57606a"/><text x="95" y="468">⑤ publish</text>
+  </g>
+  <g stroke="#57606a" stroke-width="1.5" fill="none" marker-end="url(#ar)">
+    <line x1="95" y1="118" x2="95" y2="157"/>
+    <line x1="95" y1="206" x2="95" y2="273"/>
+    <line x1="95" y1="322" x2="95" y2="353"/>
+    <line x1="95" y1="402" x2="95" y2="437"/>
+  </g>
+
+  <!-- collect detail -->
+  <g font-size="12">
+    <rect x="200" y="66" width="540" height="58" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="216" y="88" fill="#1a7f37" font-weight="700">영상: YouTube Data API 검색어 9개 · 7일 · 제목에 한글 · 이미 보낸 영상 제외</text>
+    <text x="216" y="110" fill="#1a7f37">기사: RSS 5곳 + Hacker News 검색 API · 실패한 소스는 이름만 남기고 계속</text>
+  </g>
+
+  <!-- select detail: two cards -->
+  <g font-size="12">
+    <rect x="200" y="140" width="262" height="120" rx="8" fill="#ffffff" fill-opacity="0.6" stroke="#8c959f"/>
+    <text x="216" y="161" font-size="13" font-weight="700" fill="#1f2328">기사 칸 · 제작 도구 소식 3건</text>
+    <rect x="212" y="170" width="238" height="24" rx="5" fill="#dafbe1" stroke="#1a7f37"/><text x="222" y="187" fill="#1a7f37">소스를 번갈아 섞어 12건씩 묶기</text>
+    <rect x="212" y="198" width="238" height="24" rx="5" fill="#ddf4ff" stroke="#0969da"/><text x="222" y="215" fill="#0969da">예선 4건씩 → 본선 순위·사건 이름</text>
+    <rect x="212" y="226" width="238" height="26" rx="5" fill="#dafbe1" stroke="#1a7f37"/><text x="222" y="244" fill="#1a7f37">같은 사건·소스 상한·본문 600자</text>
+
+    <rect x="478" y="140" width="262" height="120" rx="8" fill="#ffffff" fill-opacity="0.6" stroke="#8c959f"/>
+    <text x="494" y="161" font-size="13" font-weight="700" fill="#1f2328">영상 칸 · 요즘 뜨는 AI 숏폼 2편</text>
+    <rect x="490" y="170" width="238" height="24" rx="5" fill="#dafbe1" stroke="#1a7f37"/><text x="500" y="187" fill="#1a7f37">조회수 상위 20 + 도구 검색어 10</text>
+    <rect x="490" y="198" width="238" height="24" rx="5" fill="#ddf4ff" stroke="#0969da"/><text x="500" y="215" fill="#0969da">AI로 만들었나 · 갈래 (이유 먼저)</text>
+    <rect x="490" y="226" width="238" height="26" rx="5" fill="#dafbe1" stroke="#1a7f37"/><text x="500" y="244" fill="#1a7f37">밈 낱말 규칙 · 자리 · 채널당 1편</text>
+  </g>
+  <line x1="170" y1="183" x2="196" y2="183" stroke="#57606a" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <!-- report detail -->
+  <g font-size="12">
+    <rect x="200" y="272" width="540" height="54" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="216" y="293" fill="#0969da">headline·summary는 근거(기사 본문, 영상 제목·설명)만 · why = 오늘 해 볼 행동 하나</text>
+    <text x="216" y="314" fill="#1a7f37">한글이 60% 미만이면 한 번 다시 쓰고, 그래도 아니면 뺀다</text>
+  </g>
+
+  <!-- verify detail with loop -->
+  <g font-size="12">
+    <rect x="200" y="350" width="540" height="58" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="216" y="372" fill="#0969da">별도 호출로 근거와 대조 — 요약 + why 속 사실 주장(무료·가격·기능·숫자)</text>
+    <text x="216" y="394" fill="#9a6700">탈락 → 문제를 알려 주고 한 번 다시 쓰기 → 또 탈락이면 빼고 기록</text>
+  </g>
+
+  <!-- publish detail -->
+  <g font-size="12">
+    <rect x="200" y="434" width="540" height="58" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="216" y="456" fill="#1a7f37">Telegram 한 통 · 기본은 미리보기만, --send일 때만 전송 · 0건이면 "오늘은 조용합니다"</text>
+    <text x="216" y="478" fill="#1a7f37">store/metrics.jsonl에 실행마다 한 줄, sent.jsonl에 보낸 주소</text>
+  </g>
+</svg>
