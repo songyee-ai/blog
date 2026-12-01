@@ -1,0 +1,51 @@
+<svg viewBox="0 0 760 402" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">escalate 칸으로 들어오는 세 길 (32회차 최종 그래프)</text>
+
+  <!-- sources -->
+  <rect x="20" y="56" width="220" height="70" rx="10" fill="#fff1e5" stroke="#bc4c00"/>
+  <text x="36" y="84" font-size="14" font-weight="700" fill="#bc4c00">① 분류 확신도 미달</text>
+  <text x="36" y="108" font-size="13" fill="#1f2328">판정 칸: 확신도 &lt; 0.5</text>
+
+  <rect x="20" y="146" width="220" height="70" rx="10" fill="#fff1e5" stroke="#bc4c00"/>
+  <text x="36" y="174" font-size="14" font-weight="700" fill="#bc4c00">② 가드레일 두 번 위반</text>
+  <text x="36" y="198" font-size="13" fill="#1f2328">다시 써도 출처 없는 숫자</text>
+
+  <rect x="20" y="236" width="220" height="70" rx="10" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="36" y="264" font-size="14" font-weight="700" fill="#57606a">③ 범위 밖 판정</text>
+  <text x="36" y="288" font-size="13" fill="#1f2328">OTHER · 외부 채널 주문</text>
+
+  <!-- escalate node -->
+  <rect x="300" y="56" width="150" height="250" rx="12" fill="none" stroke="#1f2328" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="375" y="176" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2328">escalate</text>
+  <text x="375" y="198" font-size="13" text-anchor="middle" fill="#57606a">칸</text>
+
+  <!-- outputs -->
+  <rect x="510" y="76" width="230" height="110" rx="10" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+  <text x="526" y="104" font-size="14" font-weight="700" fill="#bc4c00">상담원에게 이관</text>
+  <text x="526" y="128" font-size="13" fill="#1f2328">"정확한 확인을 위해</text>
+  <text x="526" y="148" font-size="13" fill="#1f2328">상담원에게 연결해 드리겠습니다"</text>
+  <text x="526" y="172" font-size="13" fill="#57606a">사유·맥락을 함께 넘긴다</text>
+
+  <rect x="510" y="226" width="230" height="80" rx="10" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="526" y="254" font-size="14" font-weight="700" fill="#57606a">안내하고 끝</text>
+  <text x="526" y="278" font-size="13" fill="#1f2328">"주문하신 사이트의 고객센터로</text>
+  <text x="526" y="296" font-size="13" fill="#1f2328">문의해 주세요"</text>
+
+  <!-- paths through escalate -->
+  <g stroke="#bc4c00" stroke-width="2" fill="none">
+    <path d="M240,91 L300,91 C360,91 400,120 450,126"/>
+    <path d="M240,181 L300,181 C360,181 400,140 450,136"/>
+    <line x1="450" y1="131" x2="506" y2="131" marker-end="url(#ao)"/>
+  </g>
+  <g stroke="#57606a" stroke-width="2" fill="none" stroke-dasharray="5 4">
+    <path d="M240,271 L506,266" marker-end="url(#ag)"/>
+  </g>
+
+  <text x="24" y="342" font-size="13" fill="#1f2328">칸 이름은 하나지만 상담원에게 넘어가는 건 ①②뿐이다.</text>
+  <text x="24" y="364" font-size="13" fill="#1f2328">③은 이 쇼핑몰이 처리하는 일이 아니라서, 코드는 고객센터 문의 안내로 끝냈다.</text>
+  <text x="24" y="388" font-size="13" fill="#57606a">이 밖에 매뉴얼이 정한 이관 사유(강한 불만 등)가 보이면 모델이 이관 도구를 직접 부를 수도 있다.</text>
+</svg>

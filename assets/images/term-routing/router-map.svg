@@ -1,0 +1,58 @@
+<svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">문의 한 건이 여섯 갈래 중 하나로 가는 길 (32회차 모두몰 라우터)</text>
+
+  <!-- input -->
+  <rect x="20" y="160" width="120" height="70" rx="10" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="80" y="190" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2328">고객 문의</text>
+  <text x="80" y="212" font-size="13" text-anchor="middle" fill="#57606a">한 문장</text>
+
+  <!-- classify -->
+  <rect x="170" y="145" width="140" height="100" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+  <text x="240" y="176" font-size="14" font-weight="700" text-anchor="middle" fill="#0969da">분류 칸</text>
+  <text x="240" y="198" font-size="13" text-anchor="middle" fill="#0969da">classify</text>
+  <text x="240" y="222" font-size="13" text-anchor="middle" fill="#0969da">라우트 + 확신도</text>
+
+  <!-- gate -->
+  <rect x="340" y="155" width="130" height="80" rx="10" fill="#fff1e5" stroke="#bc4c00"/>
+  <text x="405" y="186" font-size="14" font-weight="700" text-anchor="middle" fill="#bc4c00">판정 칸</text>
+  <text x="405" y="210" font-size="13" text-anchor="middle" fill="#bc4c00">gate</text>
+
+  <g stroke="#57606a" stroke-width="1.5" fill="none" marker-end="url(#ar)">
+    <line x1="140" y1="195" x2="166" y2="195"/>
+    <line x1="310" y1="195" x2="336" y2="195"/>
+    <line x1="470" y1="195" x2="526" y2="72"/>
+    <line x1="470" y1="195" x2="526" y2="122"/>
+    <line x1="470" y1="195" x2="526" y2="172"/>
+    <line x1="470" y1="195" x2="526" y2="222"/>
+    <line x1="470" y1="195" x2="526" y2="272"/>
+    <line x1="470" y1="195" x2="526" y2="322"/>
+  </g>
+
+  <!-- routes -->
+  <g font-size="13">
+    <rect x="530" y="52" width="210" height="40" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="546" y="77" fill="#0969da"><tspan font-weight="700">주문</tspan>  ORDER_PLACE</text>
+    <rect x="530" y="102" width="210" height="40" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="546" y="127" fill="#0969da"><tspan font-weight="700">상품</tspan>  PRODUCT_INFO</text>
+    <rect x="530" y="152" width="210" height="40" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="546" y="177" fill="#0969da"><tspan font-weight="700">배송</tspan>  SHIPPING</text>
+    <rect x="530" y="202" width="210" height="40" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="546" y="227" fill="#0969da"><tspan font-weight="700">반품</tspan>  RETURN_REFUND</text>
+    <rect x="530" y="252" width="210" height="40" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+    <text x="546" y="277" fill="#57606a"><tspan font-weight="700">범위 밖 안내</tspan>  ← OTHER</text>
+    <rect x="530" y="302" width="210" height="40" rx="8" fill="#fff1e5" stroke="#bc4c00"/>
+    <text x="546" y="327" fill="#bc4c00"><tspan font-weight="700">상담원 이관</tspan>  ← 확신도 0.5 미만</text>
+  </g>
+  <text x="635" y="362" font-size="13" text-anchor="middle" fill="#57606a">파란 네 칸은 매뉴얼의 상담 유형 그대로</text>
+
+  <!-- notes -->
+  <rect x="20" y="268" width="450" height="128" rx="10" fill="none" stroke="#8c959f" stroke-dasharray="5 4"/>
+  <text x="38" y="294" font-size="14" font-weight="700" fill="#1f2328">분류 칸은 갈아 끼울 수 있다</text>
+  <text x="38" y="320" font-size="13" fill="#57606a">규칙 라우터 — 낱말이 있으면 그 길로 ('환불' → 반품)</text>
+  <text x="38" y="344" font-size="13" fill="#57606a">LLM 라우터 — 고객이 원하는 결과를 읽고</text>
+  <text x="38" y="364" font-size="13" fill="#57606a">  라우트·확신도·근거 한 문장을 함께 낸다</text>
+  <text x="38" y="386" font-size="13" fill="#57606a">판정 칸과 평가셋은 그대로 두고 비교한다</text>
+</svg>

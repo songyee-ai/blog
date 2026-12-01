@@ -1,0 +1,64 @@
+<svg viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">혼동 행렬 읽기 — 행은 정답, 열은 예측</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">숫자는 읽는 법을 보이기 위한 예시다</text>
+
+  <!-- column headers -->
+  <text x="305" y="80" font-size="13" font-weight="700" text-anchor="middle" fill="#57606a">예측 →</text>
+  <g font-size="14" font-weight="700" text-anchor="middle" fill="#1f2328">
+    <text x="215" y="104">주문</text>
+    <text x="305" y="104">상품</text>
+    <text x="395" y="104">배송</text>
+  </g>
+  <!-- row headers -->
+  <text x="60" y="190" font-size="13" font-weight="700" text-anchor="middle" fill="#57606a">정답 ↓</text>
+  <g font-size="14" font-weight="700" text-anchor="end" fill="#1f2328">
+    <text x="156" y="146">주문</text>
+    <text x="156" y="202">상품</text>
+    <text x="156" y="258">배송</text>
+  </g>
+
+  <!-- grid cells -->
+  <g font-size="18" font-weight="700" text-anchor="middle">
+    <rect x="170" y="114" width="90" height="56" fill="#dafbe1" stroke="#8c959f"/>
+    <text x="215" y="148" fill="#1a7f37">6</text>
+    <rect x="260" y="114" width="90" height="56" fill="#fff1e5" stroke="#8c959f"/>
+    <text x="305" y="148" fill="#bc4c00">4</text>
+    <rect x="350" y="114" width="90" height="56" fill="none" stroke="#8c959f"/>
+    <text x="395" y="148" fill="#57606a">0</text>
+
+    <rect x="170" y="170" width="90" height="56" fill="none" stroke="#8c959f"/>
+    <text x="215" y="204" fill="#57606a">1</text>
+    <rect x="260" y="170" width="90" height="56" fill="#dafbe1" stroke="#8c959f"/>
+    <text x="305" y="204" fill="#1a7f37">8</text>
+    <rect x="350" y="170" width="90" height="56" fill="none" stroke="#8c959f"/>
+    <text x="395" y="204" fill="#57606a">1</text>
+
+    <rect x="170" y="226" width="90" height="56" fill="none" stroke="#8c959f"/>
+    <text x="215" y="260" fill="#57606a">0</text>
+    <rect x="260" y="226" width="90" height="56" fill="none" stroke="#8c959f"/>
+    <text x="305" y="260" fill="#57606a">1</text>
+    <rect x="350" y="226" width="90" height="56" fill="#dafbe1" stroke="#8c959f"/>
+    <text x="395" y="260" fill="#1a7f37">9</text>
+  </g>
+  <rect x="260" y="114" width="90" height="56" fill="none" stroke="#bc4c00" stroke-width="3"/>
+
+  <!-- row highlight (recall) -->
+  <rect x="164" y="108" width="282" height="68" rx="6" fill="none" stroke="#0969da" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- column highlight (precision) -->
+  <rect x="164" y="108" width="102" height="180" rx="6" fill="none" stroke="#0969da" stroke-width="2" stroke-dasharray="2 4"/>
+
+  <!-- annotations -->
+  <rect x="476" y="100" width="264" height="84" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+  <text x="492" y="126" font-size="14" font-weight="700" fill="#0969da">가로로 읽기 → 재현율</text>
+  <text x="492" y="150" font-size="13" fill="#1f2328">실제 주문 10건 중 6건을 찾았다</text>
+  <text x="492" y="172" font-size="13" fill="#1f2328">주문 재현율 = 6 ÷ 10 = 0.6</text>
+
+  <rect x="476" y="198" width="264" height="84" rx="10" fill="#fff1e5" stroke="#bc4c00"/>
+  <text x="492" y="224" font-size="14" font-weight="700" fill="#bc4c00">주황 칸 4 = 착각한 곳</text>
+  <text x="492" y="248" font-size="13" fill="#1f2328">실제로는 주문인데 상품으로 보냈다</text>
+  <text x="492" y="270" font-size="13" fill="#1f2328">→ 두 유형을 가르는 기준을 손본다</text>
+
+  <rect x="24" y="306" width="716" height="74" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+  <text x="40" y="332" font-size="14" font-weight="700" fill="#0969da">세로로 읽기 → 정밀도</text>
+  <text x="40" y="358" font-size="13" fill="#1f2328">'주문'이라고 예측한 7건(6 + 1 + 0) 중 6건이 맞았다 → 주문 정밀도 = 6 ÷ 7 ≈ 0.86.  초록 대각선은 맞힌 건수다</text>
+</svg>

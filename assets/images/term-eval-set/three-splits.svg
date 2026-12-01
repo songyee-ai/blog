@@ -1,0 +1,46 @@
+<svg viewBox="0 0 760 372" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">정답표 193건을 쓰임새대로 먼저 나눈다 (32회차)</text>
+
+  <rect x="230" y="46" width="300" height="44" rx="10" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="380" y="74" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2328">정답표 193건 (문의 번호 + 정답 라우트)</text>
+
+  <g stroke="#57606a" stroke-width="1.5" fill="none" marker-end="url(#ar)">
+    <line x1="300" y1="90" x2="130" y2="126"/>
+    <line x1="380" y1="90" x2="380" y2="126"/>
+    <line x1="460" y1="90" x2="630" y2="126"/>
+  </g>
+
+  <!-- fewshot -->
+  <rect x="20" y="130" width="210" height="150" rx="10" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="36" y="158" font-size="15" font-weight="700" fill="#57606a">fewshot 40건</text>
+  <text x="36" y="184" font-size="13" fill="#1f2328">예시용</text>
+  <text x="36" y="206" font-size="13" fill="#1f2328">프롬프트에 보여 줄 수 있다</text>
+  <text x="36" y="228" font-size="13" fill="#1f2328">(이번 수업에서는 안 씀)</text>
+
+  <!-- eval -->
+  <rect x="270" y="130" width="220" height="150" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+  <text x="286" y="158" font-size="15" font-weight="700" fill="#0969da">eval 120건 = 평가셋</text>
+  <text x="286" y="184" font-size="13" fill="#1f2328">점수를 잴 때만 꺼낸다</text>
+  <text x="286" y="206" font-size="13" fill="#1f2328">주문·상품·배송·반품 30건씩</text>
+  <text x="286" y="228" font-size="13" fill="#1f2328">규칙 라우터도 LLM 라우터도</text>
+  <text x="286" y="250" font-size="13" fill="#1f2328">이 120건으로만 비교</text>
+
+  <!-- outscope -->
+  <rect x="530" y="130" width="210" height="150" rx="10" fill="#dafbe1" stroke="#1a7f37"/>
+  <text x="546" y="158" font-size="15" font-weight="700" fill="#1a7f37">outscope 33건</text>
+  <text x="546" y="184" font-size="13" fill="#1f2328">정답이 모두 OTHER</text>
+  <text x="546" y="206" font-size="13" fill="#1f2328">범위 밖 문의를 다루는지</text>
+  <text x="546" y="228" font-size="13" fill="#1f2328">따로 잰다</text>
+
+  <!-- leakage warning -->
+  <rect x="20" y="298" width="470" height="60" rx="10" fill="#fff1e5" stroke="#bc4c00"/>
+  <text x="36" y="322" font-size="14" font-weight="700" fill="#bc4c00">예시용 문제가 평가용에 섞이면 = 데이터 누수</text>
+  <text x="36" y="344" font-size="13" fill="#1f2328">답을 본 문제로 시험 친 셈. 두 갈래의 문의 번호가 겹치는지 검사한다</text>
+  <g stroke="#bc4c00" stroke-width="1.5" fill="none" stroke-dasharray="4 3">
+    <line x1="125" y1="280" x2="125" y2="298"/>
+    <line x1="380" y1="280" x2="380" y2="298"/>
+  </g>
+</svg>
