@@ -1,0 +1,69 @@
+<svg viewBox="0 0 760 470" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">행성 탐사 딥리서처 — 흐름과 실험 설계</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">위: 질문 하나가 지나가는 길 · 아래: 그 길을 어떻게 재었나</text>
+
+  <!-- corpus -->
+  <rect x="16" y="70" width="728" height="40" rx="10" fill="#dafbe1" fill-opacity="0.6" stroke="#1a7f37" stroke-width="1.4"/>
+  <text x="32" y="95" font-size="13" fill="#1f2328"><tspan font-weight="700" fill="#1a7f37">코퍼스</tspan>  NASA·ESA 공식 문서 97건 · 3,060,757자 · 문서 사이 링크 86개 · 질문 10건(그중 2건은 한 문서면 답이 나오는 질문)</text>
+
+  <!-- flow boxes -->
+  <g fill="#ddf4ff" stroke="#0969da" stroke-width="1.5">
+    <rect x="16" y="132" width="132" height="124" rx="10"/>
+    <rect x="178" y="132" width="150" height="124" rx="10"/>
+    <rect x="358" y="132" width="132" height="124" rx="10"/>
+    <rect x="520" y="132" width="110" height="124" rx="10"/>
+  </g>
+  <rect x="654" y="132" width="90" height="124" rx="10" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.5"/>
+  <g font-size="14" font-weight="700" fill="#0969da">
+    <text x="30" y="156">① plan</text>
+    <text x="192" y="156">② researcher × N</text>
+    <text x="372" y="156">③ inspect</text>
+    <text x="534" y="156">④ synthesize</text>
+  </g>
+  <text x="666" y="156" font-size="14" font-weight="700" fill="#bc4c00">⑤ 측정</text>
+  <g font-size="12" fill="#1f2328">
+    <text x="30" y="180">문서 앞 250자</text>
+    <text x="30" y="197">카드만 보고 목차</text>
+    <text x="30" y="214">역할 · 시작 문서</text>
+    <text x="30" y="231">배정 → 코드가 검사</text>
+
+    <text x="192" y="180">절마다 동시에 파견</text>
+    <text x="192" y="197">남의 구역을 함께 받음</text>
+    <text x="192" y="214">회당 2건 읽고 원고</text>
+    <text x="192" y="231">+ 부족 신고(참/거짓)</text>
+
+    <text x="372" y="180">부족 신고한 절만</text>
+    <text x="372" y="197">다시 파견, 상한 1회</text>
+    <text x="372" y="214">새 원고가 나빠지면</text>
+    <text x="372" y="231">이전 원고를 지킴</text>
+
+    <text x="534" y="180">원고만 받아</text>
+    <text x="534" y="197">머리말·맺음말</text>
+    <text x="534" y="214">원문은 받지 않음</text>
+
+    <text x="666" y="180">신호 5종</text>
+    <text x="666" y="197">경보 7종</text>
+    <text x="666" y="214">나란히 읽기</text>
+  </g>
+  <g stroke="#57606a" stroke-width="1.5" marker-end="url(#a)">
+    <line x1="148" y1="194" x2="174" y2="194"/>
+    <line x1="328" y1="194" x2="354" y2="194"/>
+    <line x1="490" y1="194" x2="516" y2="194"/>
+    <line x1="630" y1="194" x2="650" y2="194"/>
+  </g>
+  <path d="M424 256 C424 290 253 290 253 260" fill="none" stroke="#0969da" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="270" y="296" font-size="12" fill="#0969da">부족한 절만 한 번 더</text>
+
+  <!-- experiment -->
+  <rect x="16" y="318" width="728" height="134" rx="12" fill="#fff1e5" fill-opacity="0.5" stroke="#bc4c00" stroke-width="1.4"/>
+  <text x="32" y="344" font-size="14" font-weight="700" fill="#bc4c00">정식 비교 36회 = 질문 3 × 조건 6 × 반복 2</text>
+  <g font-size="13" fill="#1f2328">
+    <text x="32" y="370">질문: P01 한 건으로 답 · P04 두 행성 비교 · P08 세 임무를 잇는 계보</text>
+    <text x="32" y="394">조건: 기본형 · 역할 끔 · 시작 자료 끔 · 구역 공유 끔 · 재조사 끔 · 단일 대조군</text>
+    <text x="32" y="418">공통 읽기 상한 12건 = 최대 3절 × 회당 2건 × (처음 + 재조사 1회). 단일 대조군도 12건</text>
+    <text x="32" y="440" fill="#57606a">모든 조건이 같은 CLI로 부른 LLM · 같은 97건 · 같은 읽기·원고 도구를 쓴다</text>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+<svg viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">스위치를 끄자 숫자가 크게 움직인 두 곳</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">정식 비교 두 반복의 평균 · 괄호는 두 반복의 최소~최대 · 순위가 아니라 장치가 일했는지 보는 신호</text>
+
+  <!-- panel A -->
+  <rect x="16" y="66" width="356" height="316" rx="12" fill="#ddf4ff" fill-opacity="0.45" stroke="#0969da" stroke-width="1.4"/>
+  <text x="34" y="94" font-size="15" font-weight="700" fill="#0969da">P08 · 구역 공유를 끄면</text>
+  <text x="34" y="116" font-size="13" fill="#1f2328">같은 문서를 겹쳐 읽은 비율</text>
+  <line x1="60" y1="330" x2="340" y2="330" stroke="#57606a" stroke-width="1"/>
+  <!-- scale 0..1 => 0..200px -->
+  <rect x="100" y="312" width="70" height="18" fill="#0969da" fill-opacity="0.8"/>
+  <rect x="220" y="206" width="70" height="124" fill="#bc4c00" fill-opacity="0.85"/>
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <text x="135" y="264" fill="#0969da">0.09</text>
+    <text x="255" y="176" fill="#bc4c00">0.62</text>
+  </g>
+  <g font-size="12" text-anchor="middle" fill="#57606a">
+    <text x="135" y="282">(0~0.17)</text>
+    <text x="255" y="196">(0.56~0.67)</text>
+  </g>
+  <g font-size="13" text-anchor="middle" fill="#1f2328">
+    <text x="135" y="350">기본형</text>
+    <text x="255" y="350">구역 공유 끔</text>
+  </g>
+  <text x="34" y="372" font-size="12" fill="#57606a">P01·P04는 절이 1~2개라 차이가 없었다</text>
+
+  <!-- panel B -->
+  <rect x="388" y="66" width="356" height="316" rx="12" fill="#fff1e5" fill-opacity="0.45" stroke="#bc4c00" stroke-width="1.4"/>
+  <text x="406" y="94" font-size="15" font-weight="700" fill="#bc4c00">P04 · 시작 자료를 빼면</text>
+  <text x="406" y="116" font-size="13" fill="#1f2328">읽은 문서 수와 처음 부족 신고한 절 수</text>
+  <line x1="420" y1="330" x2="730" y2="330" stroke="#57606a" stroke-width="1"/>
+  <!-- docs: 1 doc = 16px -->
+  <rect x="440" y="266" width="44" height="64" fill="#0969da" fill-opacity="0.8"/>
+  <rect x="494" y="202" width="44" height="128" fill="#bc4c00" fill-opacity="0.85"/>
+  <!-- insufficient: 1 section = 40px -->
+  <rect x="600" y="328" width="44" height="2" fill="#0969da" fill-opacity="0.8"/>
+  <rect x="654" y="250" width="44" height="80" fill="#bc4c00" fill-opacity="0.85"/>
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <text x="462" y="256" fill="#0969da">4</text>
+    <text x="516" y="192" fill="#bc4c00">8</text>
+    <text x="622" y="318" fill="#0969da">0</text>
+    <text x="676" y="240" fill="#bc4c00">2</text>
+  </g>
+  <g font-size="13" text-anchor="middle" fill="#1f2328">
+    <text x="489" y="350">읽은 문서</text>
+    <text x="649" y="350">부족 신고 절</text>
+  </g>
+  <g font-size="12" fill="#1f2328">
+    <rect x="406" y="132" width="12" height="12" fill="#0969da" fill-opacity="0.8"/><text x="424" y="143">기본형</text>
+    <rect x="480" y="132" width="12" height="12" fill="#bc4c00" fill-opacity="0.85"/><text x="498" y="143">시작 자료 끔</text>
+  </g>
+  <text x="406" y="372" font-size="12" fill="#57606a">절 제목이 넓어져 질문 밖 임무까지 비교하려 했다</text>
+</svg>
