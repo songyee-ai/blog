@@ -1,0 +1,42 @@
+<svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">자기신고 — 일한 쪽이 결과와 함께 스스로 적어 올린다</text>
+
+  <!-- researcher -->
+  <rect x="24" y="52" width="210" height="124" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+  <text x="129" y="78" font-size="15" font-weight="700" fill="#0969da" text-anchor="middle">리서처</text>
+  <text x="40" y="104" font-size="13" fill="#1f2328">본문: 절 원고 + «인용»</text>
+  <text x="40" y="128" font-size="13" fill="#1f2328">충분: true / false</text>
+  <text x="40" y="152" font-size="13" fill="#1f2328">부족: "무엇이 비었나"</text>
+
+  <line x1="234" y1="114" x2="276" y2="114" stroke="#0969da" stroke-width="1.5" marker-end="url(#ab)"/>
+
+  <!-- review -->
+  <rect x="280" y="76" width="176" height="76" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5"/>
+  <text x="368" y="102" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">④ 점검</text>
+  <text x="368" y="124" font-size="13" fill="#1f2328" text-anchor="middle">신고만 모은다</text>
+  <text x="368" y="142" font-size="12" fill="#57606a" text-anchor="middle">(LLM 호출 없음)</text>
+
+  <!-- outcomes -->
+  <path d="M456,98 L500,78 L516,78" fill="none" stroke="#1a7f37" stroke-width="1.5" marker-end="url(#ag)"/>
+  <text x="472" y="74" font-size="12" fill="#1a7f37">충분</text>
+  <rect x="520" y="56" width="216" height="44" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+  <text x="628" y="84" font-size="14" font-weight="700" fill="#1a7f37" text-anchor="middle">⑤ 종합으로</text>
+
+  <path d="M456,130 L500,150 L516,150" fill="none" stroke="#bc4c00" stroke-width="1.5" marker-end="url(#ao)"/>
+  <text x="472" y="170" font-size="12" fill="#bc4c00">부족</text>
+  <rect x="520" y="122" width="216" height="56" rx="10" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.5"/>
+  <text x="628" y="145" font-size="14" font-weight="700" fill="#bc4c00" text-anchor="middle">다시 보냄 (재위임)</text>
+  <text x="628" y="166" font-size="12" fill="#1f2328" text-anchor="middle">부족 문장을 지시에 붙인다</text>
+
+  <!-- caution -->
+  <rect x="24" y="200" width="712" height="114" rx="10" fill="#fff1e5" stroke="#bc4c00" stroke-dasharray="6 4"/>
+  <text x="40" y="226" font-size="14" font-weight="700" fill="#bc4c00">주의 — 자기 일에 후하기 쉽다 (34회차 자료)</text>
+  <text x="40" y="252" font-size="13" fill="#1f2328">· 질문당 재위임된 절은 평균 0.4개 — 손을 거의 들지 않았다</text>
+  <text x="40" y="276" font-size="13" fill="#1f2328">· 근거가 아니라 형식(문장 수)을 부족 사유로 적은 사례가 있었다</text>
+  <text x="40" y="300" font-size="13" fill="#1f2328">· '충분'인데 실제로 모자란 절은 나중 지표(읽고 안 쓴 문서·편중)로만 보인다</text>
+</svg>

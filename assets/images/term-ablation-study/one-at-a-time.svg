@@ -1,0 +1,59 @@
+<svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">소거 실험 — 다 갖춘 기준에서 하나만 끈다</text>
+
+  <!-- row labels -->
+  <g font-size="14" font-weight="700" fill="#1f2328">
+    <text x="24" y="85">기준</text>
+    <text x="24" y="137">A만 끔</text>
+    <text x="24" y="189">B만 끔</text>
+    <text x="24" y="241">C만 끔</text>
+  </g>
+
+  <!-- on chips style -->
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <!-- row 1 -->
+    <rect x="130" y="60" width="90" height="40" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/><text x="175" y="85" fill="#0969da">A 켬</text>
+    <rect x="232" y="60" width="90" height="40" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/><text x="277" y="85" fill="#0969da">B 켬</text>
+    <rect x="334" y="60" width="90" height="40" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/><text x="379" y="85" fill="#0969da">C 켬</text>
+    <!-- row 2 -->
+    <rect x="130" y="112" width="90" height="40" rx="8" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="5 4"/><text x="175" y="137" fill="#57606a">A 끔</text>
+    <rect x="232" y="112" width="90" height="40" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/><text x="277" y="137" fill="#0969da">B 켬</text>
+    <rect x="334" y="112" width="90" height="40" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/><text x="379" y="137" fill="#0969da">C 켬</text>
+    <!-- row 3 -->
+    <rect x="130" y="164" width="90" height="40" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/><text x="175" y="189" fill="#0969da">A 켬</text>
+    <rect x="232" y="164" width="90" height="40" rx="8" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="5 4"/><text x="277" y="189" fill="#57606a">B 끔</text>
+    <rect x="334" y="164" width="90" height="40" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/><text x="379" y="189" fill="#0969da">C 켬</text>
+    <!-- row 4 -->
+    <rect x="130" y="216" width="90" height="40" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/><text x="175" y="241" fill="#0969da">A 켬</text>
+    <rect x="232" y="216" width="90" height="40" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/><text x="277" y="241" fill="#0969da">B 켬</text>
+    <rect x="334" y="216" width="90" height="40" rx="8" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="5 4"/><text x="379" y="241" fill="#57606a">C 끔</text>
+  </g>
+
+  <!-- arrows to yardstick -->
+  <g stroke="#1a7f37" stroke-width="1.5" marker-end="url(#ar)">
+    <line x1="432" y1="80" x2="536" y2="80"/>
+    <line x1="432" y1="132" x2="536" y2="132"/>
+    <line x1="432" y1="184" x2="536" y2="184"/>
+    <line x1="432" y1="236" x2="536" y2="236"/>
+  </g>
+  <rect x="540" y="60" width="196" height="196" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+  <text x="638" y="104" font-size="15" font-weight="700" fill="#1a7f37" text-anchor="middle">같은 잣대</text>
+  <text x="638" y="134" font-size="13" fill="#1f2328" text-anchor="middle">같은 질문</text>
+  <text x="638" y="156" font-size="13" fill="#1f2328" text-anchor="middle">같은 평가 함수</text>
+  <text x="638" y="196" font-size="13" fill="#1f2328" text-anchor="middle">기준과의 차이</text>
+  <text x="638" y="216" font-size="13" font-weight="700" fill="#1a7f37" text-anchor="middle">= 뺀 장치의 몫</text>
+
+  <!-- bad example -->
+  <line x1="24" y1="278" x2="736" y2="278" stroke="#d0d7de"/>
+  <text x="24" y="317" font-size="14" font-weight="700" fill="#bc4c00">A·B 함께 끔</text>
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="130" y="292" width="90" height="40" rx="8" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.5" stroke-dasharray="5 4"/><text x="175" y="317" fill="#bc4c00">A 끔</text>
+    <rect x="232" y="292" width="90" height="40" rx="8" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.5" stroke-dasharray="5 4"/><text x="277" y="317" fill="#bc4c00">B 끔</text>
+    <rect x="334" y="292" width="90" height="40" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/><text x="379" y="317" fill="#0969da">C 켬</text>
+  </g>
+  <text x="448" y="310" font-size="13" fill="#bc4c00">✕ 나빠져도 A 탓인지 B 탓인지</text>
+  <text x="448" y="328" font-size="13" fill="#bc4c00">   가를 수 없다</text>
+</svg>

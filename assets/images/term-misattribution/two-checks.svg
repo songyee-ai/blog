@@ -1,0 +1,46 @@
+<svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">인용 하나에 던지는 두 질문 — 오귀속은 둘째 질문에서만 걸린다</text>
+
+  <!-- header -->
+  <g font-size="13" font-weight="700" fill="#57606a" text-anchor="middle">
+    <text x="114" y="72">경우</text>
+    <text x="306" y="64">① 인용한 문서를</text>
+    <text x="306" y="82">실제로 읽었나</text>
+    <text x="498" y="64">② 그 문서가 이 문장을</text>
+    <text x="498" y="82">뒷받침하나</text>
+    <text x="668" y="72">코드로 잡히나</text>
+  </g>
+  <line x1="24" y1="96" x2="736" y2="96" stroke="#d0d7de"/>
+
+  <!-- row normal -->
+  <rect x="24" y="106" width="180" height="56" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+  <text x="114" y="139" font-size="15" font-weight="700" fill="#1a7f37" text-anchor="middle">정상 인용</text>
+  <g font-size="14" fill="#1f2328" text-anchor="middle">
+    <text x="306" y="139">예</text>
+    <text x="498" y="139">예</text>
+    <text x="668" y="139" fill="#57606a">(문제 없음)</text>
+  </g>
+
+  <!-- row fake -->
+  <rect x="24" y="172" width="180" height="56" rx="10" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.5"/>
+  <text x="114" y="205" font-size="15" font-weight="700" fill="#bc4c00" text-anchor="middle">허위 인용</text>
+  <g font-size="14" fill="#1f2328" text-anchor="middle">
+    <text x="306" y="205" font-weight="700" fill="#bc4c00">아니오</text>
+    <text x="498" y="205" fill="#57606a">(읽지도 않음)</text>
+  </g>
+  <text x="668" y="197" font-size="14" font-weight="700" fill="#1a7f37" text-anchor="middle">잡힌다</text>
+  <text x="668" y="215" font-size="12" fill="#57606a" text-anchor="middle">인용 목록 − 읽은 목록</text>
+
+  <!-- row misattribution -->
+  <rect x="24" y="238" width="180" height="56" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+  <text x="114" y="271" font-size="15" font-weight="700" fill="#0969da" text-anchor="middle">오귀속</text>
+  <g font-size="14" fill="#1f2328" text-anchor="middle">
+    <text x="306" y="271">예</text>
+    <text x="498" y="271" font-weight="700" fill="#0969da">아니오</text>
+  </g>
+  <text x="668" y="263" font-size="14" font-weight="700" fill="#bc4c00" text-anchor="middle">안 잡힌다</text>
+  <text x="668" y="281" font-size="12" fill="#57606a" text-anchor="middle">사람이 원문과 대조</text>
+  <rect x="216" y="238" width="520" height="56" rx="10" fill="none" stroke="#0969da" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+  <text x="24" y="324" font-size="13" fill="#1f2328">예: «운요호 사건»을 읽은 것은 맞지만, 그 인용이 갑신정변을 설명하는 문장에 붙은 경우 (34회차 자료)</text>
+</svg>
