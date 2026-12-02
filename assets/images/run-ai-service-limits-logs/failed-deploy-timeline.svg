@@ -1,0 +1,54 @@
+<svg viewBox="0 0 760 470" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">실패한 배포를 시간순으로 다시 세우기 — 결과는 끝에, 원인은 앞에</text>
+  <text x="24" y="52" font-size="13" fill="#57606a">자료의 연습 순서(LLM_PROVIDER=unknown)를 옮긴 그림. 내가 실행한 기록이 아니라서 시각은 비워 둔다</text>
+
+  <!-- time axis -->
+  <line x1="60" y1="84" x2="60" y2="420" stroke="#8c959f" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="44" y="440" font-size="13" fill="#57606a">시간</text>
+
+  <!-- event 1 -->
+  <circle cx="60" cy="110" r="7" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+  <rect x="84" y="84" width="440" height="52" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="100" y="106" font-size="13" font-weight="700" fill="#57606a">① 리비전 탭</text>
+  <text x="100" y="126" font-size="13" fill="#1f2328">새 리비전이 생기고 상태가 실패로 표시된다</text>
+
+  <!-- event 2: cause -->
+  <circle cx="60" cy="182" r="8" fill="#cf222e"/>
+  <rect x="84" y="152" width="440" height="60" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+  <text x="100" y="176" font-size="13" font-weight="700" fill="#cf222e">② 컨테이너 로그 · 심각도 ERROR</text>
+  <text x="100" y="198" font-size="13" fill="#1f2328">앱이 켜지자마자 LLM_PROVIDER 값이 잘못됐다는 오류를 남기고 꺼진다</text>
+
+  <!-- event 3 -->
+  <circle cx="60" cy="254" r="7" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+  <rect x="84" y="228" width="440" height="52" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="100" y="250" font-size="13" font-weight="700" fill="#57606a">③ 시스템 로그 (영어로 남는다)</text>
+  <text x="100" y="270" font-size="13" fill="#1f2328">플랫폼이 시작 실패를 적는다. 예: Container called exit(1).</text>
+
+  <!-- event 4: result -->
+  <circle cx="60" cy="322" r="8" fill="#0969da"/>
+  <rect x="84" y="296" width="440" height="52" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+  <text x="100" y="318" font-size="13" font-weight="700" fill="#0969da">④ 터미널</text>
+  <text x="100" y="338" font-size="13" fill="#1f2328">배포 명령이 마지막에 결과만 출력한다</text>
+
+  <!-- side: request log -->
+  <rect x="548" y="84" width="188" height="264" rx="8" fill="#dafbe1" fill-opacity="0.5" stroke="#1a7f37" stroke-dasharray="6 4"/>
+  <text x="564" y="108" font-size="13" font-weight="700" fill="#1a7f37">그동안 요청 로그</text>
+  <text x="564" y="132" font-size="13" fill="#1f2328">실패한 리비전은</text>
+  <text x="564" y="152" font-size="13" fill="#1f2328">트래픽을 받지 않는다.</text>
+  <text x="564" y="180" font-size="13" fill="#1f2328">같은 시각의 대화</text>
+  <text x="564" y="200" font-size="13" fill="#1f2328">요청은 이전 리비전이</text>
+  <text x="564" y="220" font-size="13" fill="#1f2328">처리한다.</text>
+  <text x="564" y="248" font-size="13" fill="#1f2328">리비전 칸을 보면</text>
+  <text x="564" y="268" font-size="13" fill="#1f2328">어느 쪽이 답했는지</text>
+  <text x="564" y="288" font-size="13" fill="#1f2328">구분된다</text>
+
+  <!-- bottom note -->
+  <rect x="84" y="372" width="652" height="52" rx="8" fill="#fff8c5" stroke="#9a6700"/>
+  <text x="100" y="394" font-size="13" fill="#1f2328">터미널(④)만 보면 "배포가 안 된다"는 결과만 안다. 원인 줄은 그보다 앞선 ②에 있다.</text>
+  <text x="100" y="414" font-size="13" fill="#1f2328">기록에는 터미널 메시지, 근거가 된 로그 줄(리비전·시각), 원인, 조치를 함께 적는다</text>
+</svg>

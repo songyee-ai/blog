@@ -1,0 +1,47 @@
+<svg viewBox="0 0 760 462" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">상한 네 가지 — 무엇을 막고, 무엇을 못 막나</text>
+  <text x="24" y="52" font-size="13" fill="#57606a">숫자는 자료의 예시 설정(최대 인스턴스 2, 동시성 80, 답 하나 8초)으로 계산한 값이다</text>
+
+  <!-- header -->
+  <text x="36" y="88" font-size="14" font-weight="700" fill="#57606a">설정</text>
+  <text x="270" y="88" font-size="14" font-weight="700" fill="#1a7f37">막는 것</text>
+  <text x="510" y="88" font-size="14" font-weight="700" fill="#cf222e">막지 못하는 것</text>
+
+  <!-- row 1 -->
+  <rect x="24" y="100" width="712" height="76" rx="8" fill="#ddf4ff" fill-opacity="0.45" stroke="#0969da"/>
+  <text x="36" y="128" font-size="14" font-weight="700" fill="#0969da">Cloud Run 최대 인스턴스</text>
+  <text x="36" y="150" font-size="13" fill="#57606a">2개 × 동시성 80</text>
+  <text x="270" y="128" font-size="13" fill="#1f2328">한 번에 처리하는 양</text>
+  <text x="270" y="150" font-size="13" fill="#1f2328">(동시에 160건까지)</text>
+  <text x="510" y="128" font-size="13" fill="#1f2328">시간이 흐르며 쌓이는 호출 수</text>
+  <text x="510" y="150" font-size="13" fill="#1f2328">시간당 7만 건 넘게,</text>
+  <text x="510" y="168" font-size="13" fill="#1f2328">예시 단가로 100달러 넘게</text>
+
+  <!-- row 2 -->
+  <rect x="24" y="188" width="712" height="64" rx="8" fill="#dafbe1" fill-opacity="0.45" stroke="#1a7f37"/>
+  <text x="36" y="216" font-size="14" font-weight="700" fill="#1a7f37">LLM 제공사 월 사용 한도</text>
+  <text x="36" y="238" font-size="13" fill="#57606a">제공사 계정에 건다</text>
+  <text x="270" y="216" font-size="13" fill="#1f2328">한 달 LLM API 비용 총액</text>
+  <text x="510" y="216" font-size="13" fill="#1f2328">Cloud Run 쪽 요금</text>
+  <text x="510" y="238" font-size="13" fill="#1f2328">차단이 늦으면 그사이 쓴 만큼</text>
+
+  <!-- row 3 -->
+  <rect x="24" y="264" width="712" height="64" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="36" y="292" font-size="14" font-weight="700" fill="#57606a">Google Cloud 예산 알림</text>
+  <text x="36" y="314" font-size="13" fill="#57606a">Budgets &amp; caps 화면</text>
+  <text x="270" y="292" font-size="13" fill="#1f2328">없음</text>
+  <text x="270" y="314" font-size="13" fill="#1f2328">(메일로 알려 주기만 한다)</text>
+  <text x="510" y="292" font-size="13" fill="#1f2328">지출 자체</text>
+
+  <!-- row 4 -->
+  <rect x="24" y="340" width="712" height="86" rx="8" fill="#fff1e5" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="36" y="368" font-size="14" font-weight="700" fill="#bc4c00">지출 한도 예산</text>
+  <text x="36" y="390" font-size="13" fill="#57606a">2026년 10월부터 생김</text>
+  <text x="270" y="368" font-size="13" fill="#1f2328">고른 제품 하나(예: Cloud Run)의</text>
+  <text x="270" y="390" font-size="13" fill="#1f2328">지출. 넘으면 그 프로젝트의</text>
+  <text x="270" y="408" font-size="13" fill="#1f2328">Cloud Run 서비스가 모두 멈춘다</text>
+  <text x="510" y="368" font-size="13" fill="#1f2328">바로 멈추지 않는다.</text>
+  <text x="510" y="390" font-size="13" fill="#1f2328">그사이 비용은 그대로 청구</text>
+
+  <text x="24" y="452" font-size="13" fill="#57606a">위 세 줄은 자료의 정리 표, 맨 아래 줄은 자료 본문에서 옮겨 내가 덧붙였다</text>
+</svg>
