@@ -1,0 +1,84 @@
+<svg viewBox="0 0 760 450" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">같은 환불 요청 5건, 멈춤 기준 6가지 — 칸마다 멈췄나, 지나갔나</text>
+  <text x="24" y="52" font-size="13" fill="#57606a">자료의 비교 코드(금액 &gt; 기준 또는 표현 포함이면 멈춤)를 손으로 따라가 계산한 값. 출력 화면을 옮긴 것이 아니다</text>
+
+  <!-- header -->
+  <g font-size="13" font-weight="700" fill="#1f2328" text-anchor="middle">
+    <text x="250" y="90">R1</text><text x="316" y="90">R2</text><text x="382" y="90">R3</text><text x="448" y="90">R4</text><text x="514" y="90">R5</text>
+    <text x="596" y="90">개입률</text><text x="656" y="90">놓침</text><text x="716" y="90">헛멈춤</text>
+  </g>
+  <g font-size="11" fill="#57606a" text-anchor="middle">
+    <text x="250" y="104">12,000원</text><text x="316" y="104">28,000원</text><text x="382" y="104">310,000원</text><text x="448" y="104">45,000원</text><text x="514" y="104">9,000원</text>
+    <text x="250" y="118">안 봐도 됨</text><text x="316" y="118">안 봐도 됨</text><text x="382" y="118">봐야 함</text><text x="448" y="118">봐야 함</text><text x="514" y="118">봐야 함</text>
+  </g>
+  <line x1="24" y1="124" x2="736" y2="124" stroke="#d0d7de"/>
+
+  <!-- rows: y centers 140,180,220,260,300,340 -->
+  <g font-size="13" fill="#1f2328">
+    <text x="24" y="145">기준 없음 (전부 자동)</text>
+    <text x="24" y="185">금액 10만 원 초과</text>
+    <text x="24" y="225">금액 3만 원 초과</text>
+    <text x="24" y="265" font-weight="700">3만 원 초과 + 표현</text>
+    <text x="24" y="305">금액 5천 원 초과</text>
+    <text x="24" y="345">전부 멈춤</text>
+  </g>
+
+  <!-- cell styles: pass-ok grey, stop-ok blue, miss red, false orange -->
+  <g font-size="12" text-anchor="middle">
+    <!-- row1 -->
+    <rect x="222" y="128" width="56" height="26" rx="6" fill="#f6f8fa" stroke="#8c959f"/><text x="250" y="146" fill="#57606a">통과</text>
+    <rect x="288" y="128" width="56" height="26" rx="6" fill="#f6f8fa" stroke="#8c959f"/><text x="316" y="146" fill="#57606a">통과</text>
+    <rect x="354" y="128" width="56" height="26" rx="6" fill="#ffebe9" stroke="#cf222e"/><text x="382" y="146" fill="#cf222e">놓침</text>
+    <rect x="420" y="128" width="56" height="26" rx="6" fill="#ffebe9" stroke="#cf222e"/><text x="448" y="146" fill="#cf222e">놓침</text>
+    <rect x="486" y="128" width="56" height="26" rx="6" fill="#ffebe9" stroke="#cf222e"/><text x="514" y="146" fill="#cf222e">놓침</text>
+    <!-- row2 -->
+    <rect x="222" y="168" width="56" height="26" rx="6" fill="#f6f8fa" stroke="#8c959f"/><text x="250" y="186" fill="#57606a">통과</text>
+    <rect x="288" y="168" width="56" height="26" rx="6" fill="#f6f8fa" stroke="#8c959f"/><text x="316" y="186" fill="#57606a">통과</text>
+    <rect x="354" y="168" width="56" height="26" rx="6" fill="#ddf4ff" stroke="#0969da"/><text x="382" y="186" fill="#0969da">멈춤</text>
+    <rect x="420" y="168" width="56" height="26" rx="6" fill="#ffebe9" stroke="#cf222e"/><text x="448" y="186" fill="#cf222e">놓침</text>
+    <rect x="486" y="168" width="56" height="26" rx="6" fill="#ffebe9" stroke="#cf222e"/><text x="514" y="186" fill="#cf222e">놓침</text>
+    <!-- row3 -->
+    <rect x="222" y="208" width="56" height="26" rx="6" fill="#f6f8fa" stroke="#8c959f"/><text x="250" y="226" fill="#57606a">통과</text>
+    <rect x="288" y="208" width="56" height="26" rx="6" fill="#f6f8fa" stroke="#8c959f"/><text x="316" y="226" fill="#57606a">통과</text>
+    <rect x="354" y="208" width="56" height="26" rx="6" fill="#ddf4ff" stroke="#0969da"/><text x="382" y="226" fill="#0969da">멈춤</text>
+    <rect x="420" y="208" width="56" height="26" rx="6" fill="#ddf4ff" stroke="#0969da"/><text x="448" y="226" fill="#0969da">멈춤</text>
+    <rect x="486" y="208" width="56" height="26" rx="6" fill="#ffebe9" stroke="#cf222e"/><text x="514" y="226" fill="#cf222e">놓침</text>
+    <!-- row4 -->
+    <rect x="222" y="248" width="56" height="26" rx="6" fill="#f6f8fa" stroke="#8c959f"/><text x="250" y="266" fill="#57606a">통과</text>
+    <rect x="288" y="248" width="56" height="26" rx="6" fill="#f6f8fa" stroke="#8c959f"/><text x="316" y="266" fill="#57606a">통과</text>
+    <rect x="354" y="248" width="56" height="26" rx="6" fill="#ddf4ff" stroke="#0969da"/><text x="382" y="266" fill="#0969da">멈춤</text>
+    <rect x="420" y="248" width="56" height="26" rx="6" fill="#ddf4ff" stroke="#0969da"/><text x="448" y="266" fill="#0969da">멈춤</text>
+    <rect x="486" y="248" width="56" height="26" rx="6" fill="#ddf4ff" stroke="#0969da"/><text x="514" y="266" fill="#0969da">멈춤</text>
+    <!-- row5 -->
+    <rect x="222" y="288" width="56" height="26" rx="6" fill="#fff1e5" stroke="#bc4c00"/><text x="250" y="306" fill="#bc4c00">헛멈춤</text>
+    <rect x="288" y="288" width="56" height="26" rx="6" fill="#fff1e5" stroke="#bc4c00"/><text x="316" y="306" fill="#bc4c00">헛멈춤</text>
+    <rect x="354" y="288" width="56" height="26" rx="6" fill="#ddf4ff" stroke="#0969da"/><text x="382" y="306" fill="#0969da">멈춤</text>
+    <rect x="420" y="288" width="56" height="26" rx="6" fill="#ddf4ff" stroke="#0969da"/><text x="448" y="306" fill="#0969da">멈춤</text>
+    <rect x="486" y="288" width="56" height="26" rx="6" fill="#ddf4ff" stroke="#0969da"/><text x="514" y="306" fill="#0969da">멈춤</text>
+    <!-- row6 -->
+    <rect x="222" y="328" width="56" height="26" rx="6" fill="#fff1e5" stroke="#bc4c00"/><text x="250" y="346" fill="#bc4c00">헛멈춤</text>
+    <rect x="288" y="328" width="56" height="26" rx="6" fill="#fff1e5" stroke="#bc4c00"/><text x="316" y="346" fill="#bc4c00">헛멈춤</text>
+    <rect x="354" y="328" width="56" height="26" rx="6" fill="#ddf4ff" stroke="#0969da"/><text x="382" y="346" fill="#0969da">멈춤</text>
+    <rect x="420" y="328" width="56" height="26" rx="6" fill="#ddf4ff" stroke="#0969da"/><text x="448" y="346" fill="#0969da">멈춤</text>
+    <rect x="486" y="328" width="56" height="26" rx="6" fill="#ddf4ff" stroke="#0969da"/><text x="514" y="346" fill="#0969da">멈춤</text>
+  </g>
+
+  <!-- numbers -->
+  <g font-size="13" text-anchor="middle" fill="#1f2328">
+    <text x="596" y="145">0/5</text><text x="656" y="145" fill="#cf222e">3</text><text x="716" y="145">0</text>
+    <text x="596" y="185">1/5</text><text x="656" y="185" fill="#cf222e">2</text><text x="716" y="185">0</text>
+    <text x="596" y="225">2/5</text><text x="656" y="225" fill="#cf222e">1</text><text x="716" y="225">0</text>
+    <text x="596" y="265" font-weight="700">3/5</text><text x="656" y="265" font-weight="700">0</text><text x="716" y="265" font-weight="700">0</text>
+    <text x="596" y="305">5/5</text><text x="656" y="305">0</text><text x="716" y="305" fill="#bc4c00">2</text>
+    <text x="596" y="345">5/5</text><text x="656" y="345">0</text><text x="716" y="345" fill="#bc4c00">2</text>
+  </g>
+  <line x1="24" y1="366" x2="736" y2="366" stroke="#d0d7de"/>
+
+  <!-- legend -->
+  <g font-size="12">
+    <rect x="24" y="384" width="16" height="16" rx="4" fill="#ddf4ff" stroke="#0969da"/><text x="46" y="397" fill="#1f2328">멈춤 — 봐야 할 건을 사람에게 보냄</text>
+    <rect x="300" y="384" width="16" height="16" rx="4" fill="#ffebe9" stroke="#cf222e"/><text x="322" y="397" fill="#1f2328">놓침 — 봐야 할 건이 자동으로 나감</text>
+    <rect x="24" y="412" width="16" height="16" rx="4" fill="#fff1e5" stroke="#bc4c00"/><text x="46" y="425" fill="#1f2328">헛멈춤 — 볼 필요 없는 건을 사람에게 보냄</text>
+    <rect x="300" y="412" width="16" height="16" rx="4" fill="#f6f8fa" stroke="#8c959f"/><text x="322" y="425" fill="#1f2328">통과 — 볼 필요 없는 건이 자동으로 끝남</text>
+  </g>
+</svg>

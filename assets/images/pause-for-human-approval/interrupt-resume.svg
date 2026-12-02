@@ -1,0 +1,52 @@
+<svg viewBox="0 0 760 516" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">같은 thread_id로 두 번 부른다 — 멈출 때 한 번, 이어 갈 때 한 번</text>
+  <text x="24" y="52" font-size="13" fill="#57606a">자료의 환불 예제(요청 R3, 310,000원)를 코드로 따라간 흐름. 체크포인트 값은 자료의 결과 해석과 같다</text>
+
+  <!-- row 1 -->
+  <text x="24" y="96" font-size="14" font-weight="700" fill="#0969da">① app.invoke({"req": R3}, config)</text>
+  <rect x="24" y="112" width="96" height="48" rx="24" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="72" y="141" font-size="14" text-anchor="middle" fill="#1f2328">START</text>
+  <line x1="122" y1="136" x2="168" y2="136" stroke="#57606a" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="172" y="108" width="170" height="56" rx="8" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+  <text x="257" y="132" font-size="14" font-weight="700" text-anchor="middle" fill="#bc4c00">review</text>
+  <text x="257" y="152" font-size="13" text-anchor="middle" fill="#bc4c00">interrupt(…) → 멈춤</text>
+  <line x1="344" y1="136" x2="390" y2="136" stroke="#57606a" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ar)"/>
+  <rect x="394" y="100" width="342" height="74" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+  <text x="410" y="122" font-size="13" font-weight="700" fill="#0969da">체크포인터에 남은 것</text>
+  <text x="410" y="143" font-size="13" fill="#1f2328">저장된 값: req 하나 · 다음 단계: ('review',)</text>
+  <text x="410" y="163" font-size="13" fill="#1f2328">쌓인 체크포인트 2개 · 돈은 아직 안 나감</text>
+
+  <!-- wait band -->
+  <rect x="24" y="196" width="712" height="44" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-dasharray="6 4"/>
+  <text x="380" y="223" font-size="14" text-anchor="middle" fill="#57606a">담당자가 화면을 보고 답할 때까지 기다린다 (몇 분일 수도, 다음 날일 수도)</text>
+
+  <!-- row 2 -->
+  <text x="24" y="276" font-size="14" font-weight="700" fill="#0969da">② app.invoke(Command(resume="approve"), config)</text>
+  <rect x="24" y="308" width="170" height="56" rx="8" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+  <text x="109" y="332" font-size="14" font-weight="700" text-anchor="middle" fill="#bc4c00">review</text>
+  <text x="109" y="352" font-size="13" text-anchor="middle" fill="#bc4c00">첫 줄부터 다시 실행</text>
+  <line x1="196" y1="324" x2="262" y2="312" stroke="#57606a" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="196" y1="350" x2="262" y2="366" stroke="#57606a" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="206" y="306" font-size="12" fill="#1a7f37">approve</text>
+  <text x="206" y="382" font-size="12" fill="#57606a">그 밖</text>
+  <rect x="266" y="292" width="150" height="40" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+  <text x="341" y="317" font-size="13" text-anchor="middle" fill="#1a7f37">execute · 310,000원</text>
+  <rect x="266" y="346" width="150" height="40" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="341" y="371" font-size="13" text-anchor="middle" fill="#1f2328">drop · 0원</text>
+  <line x1="418" y1="336" x2="452" y2="336" stroke="#57606a" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="456" y="300" width="280" height="74" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+  <text x="472" y="322" font-size="13" font-weight="700" fill="#0969da">끝난 뒤</text>
+  <text x="472" y="343" font-size="13" fill="#1f2328">값: req, decision, paid · 다음: ()</text>
+  <text x="472" y="363" font-size="13" fill="#1f2328">쌓인 체크포인트 4개</text>
+
+  <!-- warning -->
+  <rect x="24" y="410" width="712" height="86" rx="8" fill="#ffebe9" stroke="#cf222e"/>
+  <text x="40" y="436" font-size="14" font-weight="700" fill="#cf222e">주의 — 체크포인트에는 "review"라는 단계 이름만 적힌다</text>
+  <text x="40" y="460" font-size="13" fill="#1f2328">그래서 ②에서 review가 처음부터 다시 돈다. interrupt 앞에 "검토 중입니다" 문자를 보내는 줄이 있으면</text>
+  <text x="40" y="482" font-size="13" fill="#1f2328">고객은 같은 문자를 두 번 받는다. 바깥으로 나가는 일은 멈추는 단계 밖, 따로 둔 단계에서 한다</text>
+</svg>
