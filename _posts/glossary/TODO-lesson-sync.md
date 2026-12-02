@@ -54,6 +54,9 @@
 | 31 | 2026-10-28 | `newsletter-agent-five-nodes` (작업물: `ai-shortform-brief`) |
 | 32 | 2026-10-30 | `route-ground-guard` (작업물: `goodhome-labor-router`) |
 | 33 | 2026-11-04 | `deep-research-plan-dispatch` (작업물 글 없음) |
+| 34 | 2026-11-05 | `deep-research-review-ablation` (작업물 글 없음) |
+| 35 | 2026-11-06 | `deep-researcher-switch-off` (작업물: `my-deep-researcher`) |
+| 36 | 2026-11-09 | `pause-for-human-approval` (작업물: `smart-product-publisher`) |
 
 ## 참고 — 원본 정리 노트
 

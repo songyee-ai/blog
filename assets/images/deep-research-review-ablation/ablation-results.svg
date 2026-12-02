@@ -1,0 +1,50 @@
+<svg viewBox="0 0 760 470" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">기준에서 하나만 끄고 같은 잣대로 다시 쟀다 (자료의 결과, 방향만)</text>
+
+  <!-- header -->
+  <g font-size="13" font-weight="700" fill="#57606a">
+    <text x="36" y="66">끈 장치</text>
+    <text x="208" y="66">무엇이 변했나</text>
+    <text x="584" y="66">판정</text>
+  </g>
+  <line x1="24" y1="78" x2="736" y2="78" stroke="#d0d7de"/>
+
+  <!-- row 1 -->
+  <rect x="24" y="88" width="160" height="92" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+  <text x="104" y="139" font-size="15" font-weight="700" fill="#0969da" text-anchor="middle">배정·구역 끔</text>
+  <g font-size="13" fill="#1f2328">
+    <text x="208" y="112">중복률 크게 ↑ (자료: '약 두 배', '2~3배')</text>
+    <text x="208" y="136">편중 ↑ · 읽은 문서 ↓ · LLM 호출 ↑</text>
+    <text x="208" y="160" fill="#57606a">두 질문으로 다섯 번, 모두 같은 경향</text>
+  </g>
+  <rect x="572" y="104" width="164" height="60" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+  <text x="654" y="139" font-size="15" font-weight="700" fill="#1a7f37" text-anchor="middle">효과 확실</text>
+
+  <!-- row 2 -->
+  <rect x="24" y="192" width="160" height="92" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+  <text x="104" y="243" font-size="15" font-weight="700" fill="#0969da" text-anchor="middle">역할 끔</text>
+  <g font-size="13" fill="#1f2328">
+    <text x="208" y="220">1894년 질문: 기준과 거의 같음 (세 번)</text>
+    <text x="208" y="244">김옥균 질문: 눈에 띄게 나빠짐</text>
+    <text x="208" y="268" fill="#57606a">인물을 따라가는 질문에서만 역할이 일했다</text>
+  </g>
+  <rect x="572" y="208" width="164" height="60" rx="10" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.5"/>
+  <text x="654" y="243" font-size="15" font-weight="700" fill="#bc4c00" text-anchor="middle">질문에 따라 다름</text>
+
+  <!-- row 3 -->
+  <rect x="24" y="296" width="160" height="92" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+  <text x="104" y="347" font-size="15" font-weight="700" fill="#0969da" text-anchor="middle">재위임 끔</text>
+  <g font-size="13" fill="#1f2328">
+    <text x="208" y="322">1894년 질문 세 번 모두 근거율이 더 높음</text>
+    <text x="208" y="346">자료가 짚은 원인: 두 번째 원고가 덮어씀</text>
+    <text x="208" y="370" fill="#57606a">재위임 뒤 인용 0곳인 원고가 여러 번 나옴</text>
+  </g>
+  <rect x="572" y="312" width="164" height="60" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5"/>
+  <text x="654" y="338" font-size="14" font-weight="700" fill="#1f2328" text-anchor="middle">이 표본에선</text>
+  <text x="654" y="358" font-size="14" font-weight="700" fill="#1f2328" text-anchor="middle">끄는 편이 나음</text>
+
+  <!-- note -->
+  <rect x="24" y="404" width="712" height="54" rx="8" fill="#fff1e5" stroke="#bc4c00" stroke-dasharray="5 4"/>
+  <text x="40" y="426" font-size="13" fill="#1f2328">주의 — 섹션 1의 질문 8개 비교에서는 재위임을 켠 쪽이 근거율·편중 모두 나았다.</text>
+  <text x="40" y="446" font-size="13" fill="#1f2328">표본(질문 8개 / 1894년 질문 세 번)이 달라 어느 쪽으로도 단정하지 않는다.</text>
+</svg>

@@ -297,4 +297,4 @@ g.add_conditional_edges("dispatch", fanout, ["researcher", "review"])
 - 실습 데이터 저장소 — `88chacha/deepresearch-agent-data` (corpus.json, 결과자료.json)
 - 앞 회차: [30회차 — 길은 내가 그린다]({{ site.baseurl }}/2026/10/27/langgraph-five-patterns/), [31회차 — 골라 놓고 이유를 적는다]({{ site.baseurl }}/2026/10/28/newsletter-agent-five-nodes/)
 
-> 다음 시간에는 2일차로 ④ 점검·⑤ 종합·⑥ 평가를 채우고, 기능을 하나씩 꺼 보는 절제 실험으로 오늘 내린 결정이 실제로 효과가 있었는지 확인한다.
+> 다음 시간에는 2일차로 ④ 점검·⑤ 종합·⑥ 평가를 채우고, 기능을 하나씩 꺼 보는 소거 실험으로 오늘 내린 결정이 실제로 효과가 있었는지 확인한다.

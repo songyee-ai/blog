@@ -1,0 +1,59 @@
+<svg viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#bc4c00"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">재위임 루프 — 멈춤 조건 두 개, 하나만 걸려도 멈춘다</text>
+
+  <!-- top row -->
+  <rect x="24" y="70" width="130" height="56" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+  <text x="89" y="103" font-size="15" font-weight="700" fill="#0969da" text-anchor="middle">② 배치</text>
+
+  <rect x="196" y="56" width="184" height="84" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+  <text x="288" y="80" font-size="15" font-weight="700" fill="#0969da" text-anchor="middle">③ 리서처</text>
+  <text x="288" y="102" font-size="13" fill="#1f2328" text-anchor="middle">절 원고 + 인용</text>
+  <text x="288" y="124" font-size="13" fill="#bc4c00" text-anchor="middle">충분: false · 부족: "…"</text>
+
+  <rect x="420" y="56" width="170" height="84" rx="10" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.5"/>
+  <text x="505" y="86" font-size="15" font-weight="700" fill="#bc4c00" text-anchor="middle">④ 점검</text>
+  <text x="505" y="110" font-size="13" fill="#1f2328" text-anchor="middle">신고를 모으기만 한다</text>
+  <text x="505" y="128" font-size="12" fill="#57606a" text-anchor="middle">(LLM 호출 없음)</text>
+
+  <rect x="630" y="70" width="106" height="56" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+  <text x="683" y="103" font-size="15" font-weight="700" fill="#1a7f37" text-anchor="middle">⑤ 종합</text>
+
+  <line x1="154" y1="98" x2="194" y2="98" stroke="#0969da" stroke-width="1.5" marker-end="url(#ab)"/>
+  <line x1="380" y1="98" x2="418" y2="98" stroke="#0969da" stroke-width="1.5" marker-end="url(#ab)"/>
+
+  <!-- conditions -->
+  <line x1="505" y1="140" x2="505" y2="166" stroke="#bc4c00" stroke-width="1.5" marker-end="url(#ao)"/>
+  <rect x="420" y="168" width="316" height="96" rx="10" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.5"/>
+  <text x="436" y="192" font-size="14" font-weight="700" fill="#bc4c00">멈춤 조건</text>
+  <text x="436" y="216" font-size="13" fill="#1f2328">① 내용 — 모든 절이 '충분'인가</text>
+  <text x="436" y="238" font-size="13" fill="#1f2328">② 횟수 — 라운드 ≥ 최대바퀴(2)인가</text>
+  <text x="436" y="256" font-size="12" fill="#57606a">최대바퀴 2 → 재위임은 최대 한 번</text>
+
+  <line x1="683" y1="168" x2="683" y2="128" stroke="#1a7f37" stroke-width="1.5" marker-end="url(#ag)"/>
+  <text x="692" y="154" font-size="12" fill="#1a7f37">하나라도 예</text>
+
+  <!-- loop back -->
+  <path d="M420,236 L380,236 L380,282 L89,282 L89,128" fill="none" stroke="#bc4c00" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#ao)"/>
+  <text x="234" y="300" font-size="12" fill="#bc4c00" text-anchor="middle">둘 다 아니오 → 부족한 절만 다시 파견</text>
+  <rect x="112" y="160" width="252" height="96" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="128" y="182" font-size="13" font-weight="700" fill="#1f2328">재위임 지시에 덧붙는 말</text>
+  <text x="128" y="204" font-size="13" fill="#1f2328">"지난번에 «…»를 읽었지만</text>
+  <text x="128" y="224" font-size="13" fill="#1f2328"> ○○이 모자랐다.</text>
+  <text x="128" y="244" font-size="13" fill="#1f2328"> 아직 안 본 문서를 찾아라"</text>
+
+  <!-- stop reasons -->
+  <text x="24" y="336" font-size="14" font-weight="700" fill="#1f2328">멈춘 이유는 State의 종료 칸에 남긴다</text>
+  <g font-size="13" fill="#1f2328">
+    <rect x="24" y="348" width="224" height="34" rx="6" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="136" y="370" text-anchor="middle">빈 칸 없음 — 충분해서 멈춤</text>
+    <rect x="264" y="348" width="236" height="34" rx="6" fill="#fff1e5" stroke="#bc4c00"/>
+    <text x="382" y="370" text-anchor="middle">라운드 소진 — 횟수를 다 씀</text>
+    <rect x="516" y="348" width="220" height="34" rx="6" fill="#f6f8fa" stroke="#8c959f"/>
+    <text x="626" y="370" text-anchor="middle">루프 없음 — 재위임을 끔</text>
+  </g>
+</svg>
