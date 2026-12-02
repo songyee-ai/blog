@@ -1,0 +1,66 @@
+<svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">배포 명령 하나가 차례로 하는 다섯 가지 일</text>
+  <rect x="24" y="46" width="712" height="34" rx="6" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="40" y="68" font-size="14" font-family="Consolas,'Courier New',monospace" fill="#1f2328">gcloud run deploy hello --source . --region us-central1</text>
+
+  <!-- step boxes -->
+  <g font-size="13">
+    <rect x="24" y="104" width="132" height="128" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="40" y="128" font-size="15" font-weight="700" fill="#0969da">1 빌드</text>
+    <text x="40" y="152" fill="#57606a">Cloud Build</text>
+    <text x="40" y="182" fill="#1f2328">앱과 라이브러리를</text>
+    <text x="40" y="202" fill="#1f2328">한 묶음으로</text>
+
+    <rect x="169" y="104" width="132" height="128" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="185" y="128" font-size="15" font-weight="700" fill="#0969da">2 이미지</text>
+    <text x="185" y="152" fill="#57606a">Artifact Registry</text>
+    <text x="185" y="182" fill="#1f2328">만든 묶음을</text>
+    <text x="185" y="202" fill="#1f2328">창고에 보관</text>
+
+    <rect x="314" y="104" width="132" height="128" rx="10" fill="#fff1e5" stroke="#bc4c00"/>
+    <text x="330" y="128" font-size="15" font-weight="700" fill="#bc4c00">3 리비전</text>
+    <text x="330" y="152" fill="#57606a">Cloud Run</text>
+    <text x="330" y="182" fill="#1f2328">이미지 + 설정을</text>
+    <text x="330" y="202" fill="#1f2328">한 벌로 기록</text>
+
+    <rect x="459" y="104" width="132" height="128" rx="10" fill="#fff1e5" stroke="#bc4c00"/>
+    <text x="475" y="128" font-size="15" font-weight="700" fill="#bc4c00">4 인스턴스</text>
+    <text x="475" y="152" fill="#57606a">Cloud Run</text>
+    <text x="475" y="182" fill="#1f2328">지금 요청을</text>
+    <text x="475" y="202" fill="#1f2328">받는 컨테이너</text>
+
+    <rect x="604" y="104" width="132" height="128" rx="10" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="620" y="128" font-size="15" font-weight="700" fill="#1a7f37">5 주소</text>
+    <text x="620" y="152" fill="#57606a">Cloud Run</text>
+    <text x="620" y="182" fill="#1f2328">누구나 여는</text>
+    <text x="620" y="202" fill="#1f2328">서비스 URL</text>
+  </g>
+
+  <!-- arrows -->
+  <g stroke="#57606a" stroke-width="2" fill="#57606a">
+    <line x1="156" y1="168" x2="166" y2="168"/><path d="M169 168 l-6 -4 v8 z"/>
+    <line x1="301" y1="168" x2="311" y2="168"/><path d="M314 168 l-6 -4 v8 z"/>
+    <line x1="446" y1="168" x2="456" y2="168"/><path d="M459 168 l-6 -4 v8 z"/>
+    <line x1="591" y1="168" x2="601" y2="168"/><path d="M604 168 l-6 -4 v8 z"/>
+  </g>
+
+  <!-- console row -->
+  <text x="24" y="266" font-size="14" font-weight="700" fill="#1f2328">콘솔에서 남은 기록을 찾는 곳</text>
+  <g font-size="13" fill="#57606a">
+    <text x="24" y="292">빌드 기록(History)</text>
+    <text x="169" y="292">저장소 cloud-run-</text>
+    <text x="169" y="310">source-deploy</text>
+    <text x="314" y="292">업데이트 기록 탭</text>
+    <text x="314" y="310">(목록 제목은 "버전")</text>
+    <text x="459" y="292">측정항목의</text>
+    <text x="459" y="310">인스턴스 수 그래프</text>
+    <text x="604" y="292">로그 탭에 쌓이는</text>
+    <text x="604" y="310">GET 200 /health</text>
+  </g>
+
+  <!-- my record -->
+  <rect x="24" y="334" width="712" height="70" rx="8" fill="none" stroke="#8c959f" stroke-dasharray="5 4"/>
+  <text x="40" y="356" font-size="13" fill="#57606a">12/1 hello 배포 때 터미널에 지나간 줄 (내 실습 기록)</text>
+  <text x="40" y="378" font-size="13" font-family="Consolas,'Courier New',monospace" fill="#1f2328">Creating Container Repository → Validating → Uploading sources</text>
+  <text x="40" y="396" font-size="13" font-family="Consolas,'Courier New',monospace" fill="#1f2328">→ Building Container → Creating Revision → Routing traffic → Setting IAM Policy</text>
+</svg>

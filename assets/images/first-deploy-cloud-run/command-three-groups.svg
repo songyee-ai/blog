@@ -1,0 +1,59 @@
+<svg viewBox="0 0 760 470" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">명령을 실행하기 전에 세 묶음으로 나눈다</text>
+  <text x="24" y="52" font-size="13" fill="#57606a">물을 것 네 가지: 무엇을 새로 만드나 · 바꾸나 · 지우나 · 바깥에 공개하나</text>
+
+  <!-- column 1 -->
+  <rect x="24" y="70" width="224" height="250" rx="10" fill="#ffebe9" stroke="#cf222e"/>
+  <text x="40" y="98" font-size="15" font-weight="700" fill="#cf222e">✕ 실행하지 않는다</text>
+  <g font-size="13" fill="#1f2328">
+    <text x="40" y="130">· 서비스 계정 키 파일 만들기</text>
+    <text x="40" y="156">· Editor·Owner 같은</text>
+    <text x="52" y="174">넓은 역할 주기</text>
+    <text x="40" y="200">· 프로젝트 삭제</text>
+  </g>
+  <text x="40" y="270" font-size="13" fill="#57606a">오류를 빨리 없애 주는</text>
+  <text x="40" y="288" font-size="13" fill="#57606a">지름길처럼 보여서 위험하다</text>
+
+  <!-- column 2 -->
+  <rect x="268" y="70" width="224" height="250" rx="10" fill="#fff1e5" stroke="#bc4c00"/>
+  <text x="284" y="98" font-size="15" font-weight="700" fill="#bc4c00">? 대상을 보고 판단한다</text>
+  <g font-size="13" fill="#1f2328">
+    <text x="284" y="130">· 서비스 삭제</text>
+    <text x="296" y="148" fill="#57606a">이름과 리전이 맞나</text>
+    <text x="284" y="174">· 권한 주기</text>
+    <text x="296" y="192" fill="#57606a">역할이 좁은가, 대상이</text>
+    <text x="296" y="210" fill="#57606a">프로젝트 전체인가 하나인가</text>
+    <text x="284" y="236">· 로그인 없이 호출 허용</text>
+    <text x="296" y="254" fill="#57606a">요청마다 돈이 드는</text>
+    <text x="296" y="272" fill="#57606a">서비스인가</text>
+  </g>
+
+  <!-- column 3 -->
+  <rect x="512" y="70" width="224" height="250" rx="10" fill="#dafbe1" stroke="#1a7f37"/>
+  <text x="528" y="98" font-size="15" font-weight="700" fill="#1a7f37">✓ 실행한다</text>
+  <g font-size="13" fill="#1f2328">
+    <text x="528" y="130">· 아무것도 바꾸지 않는</text>
+    <text x="540" y="148">조회 명령</text>
+    <text x="540" y="166" fill="#57606a">gcloud config list 등</text>
+    <text x="528" y="192">· 정해 둔 이름·리전으로</text>
+    <text x="540" y="210">하는 배포</text>
+    <text x="528" y="236">· 설정 하나만 바꾸기</text>
+  </g>
+
+  <!-- mapping row -->
+  <text x="24" y="356" font-size="14" font-weight="700" fill="#1f2328">템플릿의 .claude/settings.json에서는 (12/1에 읽어 본 것)</text>
+  <rect x="24" y="370" width="224" height="80" rx="8" fill="none" stroke="#cf222e"/>
+  <text x="40" y="396" font-size="14" font-weight="700" fill="#cf222e">deny — 막음</text>
+  <text x="40" y="420" font-size="13" fill="#1f2328">키 만들기, 프로젝트 삭제,</text>
+  <text x="40" y="438" font-size="13" fill="#1f2328">강제 푸시</text>
+
+  <rect x="268" y="370" width="224" height="80" rx="8" fill="none" stroke="#bc4c00"/>
+  <text x="284" y="396" font-size="14" font-weight="700" fill="#bc4c00">ask — 물어봄</text>
+  <text x="284" y="420" font-size="13" fill="#1f2328">배포, 설정 변경, 삭제,</text>
+  <text x="284" y="438" font-size="13" fill="#1f2328">권한 주기, 푸시 등</text>
+
+  <rect x="512" y="370" width="224" height="80" rx="8" fill="none" stroke="#1a7f37"/>
+  <text x="528" y="396" font-size="14" font-weight="700" fill="#1a7f37">목록에 없음</text>
+  <text x="528" y="420" font-size="13" fill="#1f2328">나머지 조회 명령은</text>
+  <text x="528" y="438" font-size="13" fill="#1f2328">평소처럼 실행</text>
+</svg>
