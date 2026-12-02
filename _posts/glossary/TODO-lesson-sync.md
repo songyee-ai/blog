@@ -57,6 +57,9 @@
 | 34 | 2026-11-05 | `deep-research-review-ablation` (작업물 글 없음) |
 | 35 | 2026-11-06 | `deep-researcher-switch-off` (작업물: `my-deep-researcher`) |
 | 36 | 2026-11-09 | `pause-for-human-approval` (작업물: `smart-product-publisher`) |
+| 37 | 2026-11-27 | `delivery-channel-and-fallback` (작업물 글 없음) |
+| 38 | 2026-11-30 | `first-deploy-cloud-run` (작업물 글 없음) |
+| 39 | 2026-12-01 | `run-ai-service-limits-logs` (작업물 글 없음) |
 
 ## 참고 — 원본 정리 노트
 
@@ -70,8 +73,8 @@
 **개발환경** — 터미널 · 셸 · PowerShell
 **웹 / 데이터** — 데이터베이스 · SQL · CRUD (6회차 작업물 글에서 링크)
 **Git** — 저장소
-**에이전트** — 스코프 크립 · 최소 권한
-**기타** — 절대 경로 · 배포 · 환경 변수
+**에이전트** — 스코프 크립
+**기타** — 절대 경로 · 배포
 
 ### 표기 통일이 필요한 것 — 해결됨
 

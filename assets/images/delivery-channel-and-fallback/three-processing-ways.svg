@@ -1,0 +1,48 @@
+<svg viewBox="0 0 760 430" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">동기 · 비동기 · 스케줄 실행 — 사용자는 그동안 무엇을 하나</text>
+  <text x="24" y="52" font-size="13" fill="#57606a">왼쪽에서 오른쪽으로 시간이 흐른다. 접수 번호와 시각은 설명을 위한 예</text>
+
+  <text x="24" y="96" font-size="15" font-weight="700" fill="#0969da">동기 처리</text>
+  <text x="24" y="116" font-size="12" fill="#57606a">붕어빵</text>
+  <rect x="150" y="80" width="56" height="30" rx="6" fill="#ddf4ff" stroke="#0969da"/>
+  <text x="178" y="100" font-size="13" text-anchor="middle" fill="#0969da">요청</text>
+  <rect x="214" y="80" width="380" height="30" rx="6" fill="#fff8c5" stroke="#9a6700"/>
+  <text x="404" y="100" font-size="13" text-anchor="middle" fill="#9a6700">사용자는 화면 앞에서 계속 기다린다</text>
+  <rect x="602" y="80" width="134" height="30" rx="6" fill="#dafbe1" stroke="#1a7f37"/>
+  <text x="669" y="100" font-size="13" text-anchor="middle" fill="#1a7f37">결과</text>
+  <text x="214" y="132" font-size="12" fill="#cf222e">오래 걸리면 그 사이 연결이 끊겨 결과를 잃을 수 있다</text>
+
+  <line x1="24" y1="152" x2="736" y2="152" stroke="#d0d7de"/>
+
+  <text x="24" y="196" font-size="15" font-weight="700" fill="#0969da">비동기 처리</text>
+  <text x="24" y="216" font-size="12" fill="#57606a">사진 인화</text>
+  <rect x="150" y="180" width="56" height="30" rx="6" fill="#ddf4ff" stroke="#0969da"/>
+  <text x="178" y="200" font-size="13" text-anchor="middle" fill="#0969da">요청</text>
+  <rect x="214" y="180" width="120" height="30" rx="6" fill="#dafbe1" stroke="#1a7f37"/>
+  <text x="274" y="200" font-size="13" text-anchor="middle" fill="#1a7f37">접수 번호 #12</text>
+  <text x="346" y="200" font-size="13" fill="#57606a">사용자는 자리를 떠난다</text>
+  <rect x="214" y="222" width="380" height="30" rx="6" fill="#f6f8fa" stroke="#8c959f" stroke-dasharray="4 3"/>
+  <text x="404" y="242" font-size="13" text-anchor="middle" fill="#57606a">뒤에서: 작업 큐에 쌓임 → 워커가 꺼내 처리</text>
+  <rect x="602" y="222" width="134" height="30" rx="6" fill="#dafbe1" stroke="#1a7f37"/>
+  <text x="669" y="242" font-size="13" text-anchor="middle" fill="#1a7f37">완료 알림</text>
+  <text x="214" y="274" font-size="12" fill="#57606a">함께 정할 것: 처리 상태 표시, 알림을 받을 채널(메신저, 메일)</text>
+
+  <line x1="24" y1="294" x2="736" y2="294" stroke="#d0d7de"/>
+
+  <text x="24" y="338" font-size="15" font-weight="700" fill="#0969da">스케줄 실행</text>
+  <text x="24" y="358" font-size="12" fill="#57606a">우유 배달</text>
+  <text x="150" y="340" font-size="12" fill="#57606a">요청 없음</text>
+  <g font-size="13" text-anchor="middle">
+    <rect x="214" y="320" width="120" height="30" rx="6" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="274" y="340" fill="#1a7f37">월 9:00 실행</text>
+    <rect x="394" y="320" width="120" height="30" rx="6" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="454" y="340" fill="#1a7f37">월 9:00 실행</text>
+    <rect x="574" y="320" width="120" height="30" rx="6" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="634" y="340" fill="#1a7f37">월 9:00 실행</text>
+  </g>
+  <text x="364" y="340" font-size="12" text-anchor="middle" fill="#57606a">1주</text>
+  <text x="544" y="340" font-size="12" text-anchor="middle" fill="#57606a">1주</text>
+  <text x="214" y="376" font-size="12" fill="#57606a">정해진 시각마다 돌고 결과를 놓아 둔다 (예: 매주 같은 형식의 주간 보고 초안)</text>
+
+  <text x="24" y="412" font-size="13" fill="#1f2328">고르는 기준: 처리에 걸리는 시간 + 사용자가 결과를 언제 필요로 하나</text>
+</svg>
