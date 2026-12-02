@@ -1,0 +1,47 @@
+<svg viewBox="0 0 760 380" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">단계마다 기록하고, 이름표(thread_id)별로 따로 쌓는다</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">36회차 자료의 R3 예 — 값은 자료의 해석 문단 기준</text>
+
+  <!-- lane -->
+  <rect x="16" y="66" width="728" height="244" rx="10" fill="#ddf4ff" fill-opacity="0.35" stroke="#0969da" stroke-dasharray="5 4"/>
+  <text x="32" y="90" font-size="14" font-weight="700" fill="#0969da">thread_id = "R3-확인"</text>
+
+  <g font-size="13" text-anchor="middle">
+    <rect x="40" y="108" width="96" height="40" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+    <text x="88" y="133" fill="#1f2328">시작</text>
+    <rect x="196" y="108" width="140" height="40" rx="8" fill="#fff8c5" stroke="#bc4c00" stroke-width="1.5"/>
+    <text x="266" y="133" fill="#bc4c00" font-weight="700">review · 멈춤</text>
+    <rect x="420" y="108" width="120" height="40" rx="8" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="480" y="133" fill="#0969da" font-weight="700">execute</text>
+    <rect x="620" y="108" width="96" height="40" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+    <text x="668" y="133" fill="#1f2328">끝</text>
+  </g>
+  <g stroke="#57606a" stroke-width="1.5" fill="none" marker-end="url(#ar)">
+    <line x1="136" y1="128" x2="194" y2="128"/>
+    <line x1="336" y1="128" x2="418" y2="128"/>
+    <line x1="540" y1="128" x2="618" y2="128"/>
+  </g>
+  <text x="377" y="120" font-size="12" fill="#1a7f37" text-anchor="middle">사람의 답</text>
+
+  <!-- snapshots -->
+  <rect x="40" y="168" width="318" height="124" rx="8" fill="#ffffff" stroke="#bc4c00" stroke-width="1.5"/>
+  <text x="56" y="192" font-size="14" font-weight="700" fill="#bc4c00">멈춘 직후의 기록</text>
+  <text x="56" y="216" font-size="13" fill="#1f2328">저장된 값: req</text>
+  <text x="56" y="238" font-size="13" fill="#1f2328">다음 단계: ('review',)</text>
+  <text x="56" y="260" font-size="13" fill="#1f2328">쌓인 체크포인트: 2개</text>
+  <text x="56" y="281" font-size="12" fill="#57606a">다음 단계가 남아 있다 → 대기 중</text>
+
+  <rect x="398" y="168" width="318" height="124" rx="8" fill="#ffffff" stroke="#1a7f37" stroke-width="1.5"/>
+  <text x="414" y="192" font-size="14" font-weight="700" fill="#1a7f37">재개해서 끝난 뒤의 기록</text>
+  <text x="414" y="216" font-size="13" fill="#1f2328">저장된 값: req, decision, paid</text>
+  <text x="414" y="238" font-size="13" fill="#1f2328">다음 단계: () — 빈 값</text>
+  <text x="414" y="260" font-size="13" fill="#1f2328">쌓인 체크포인트: 4개</text>
+  <text x="414" y="281" font-size="12" fill="#57606a">다음 단계가 비었다 → 끝난 건</text>
+
+  <!-- other thread -->
+  <rect x="16" y="322" width="728" height="40" rx="10" fill="#f6f8fa" fill-opacity="0.6" stroke="#8c959f" stroke-dasharray="5 4"/>
+  <text x="32" y="347" font-size="13" fill="#57606a">thread_id = "R4" — 다른 이름표의 기록은 따로 쌓여 R3과 섞이지 않는다</text>
+</svg>

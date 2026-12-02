@@ -1,0 +1,48 @@
+<svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">기준이 빡빡해질수록 사람에게 가는 건은 늘고, 놓침은 준다</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">환불 요청 5건 · 사람이 봐야 할 건은 R3·R4·R5 · 값은 36회차 자료 코드로 따져 본 것</text>
+
+  <!-- header -->
+  <g font-size="13" font-weight="700">
+    <text x="32" y="84" fill="#57606a">멈춤 기준</text>
+    <text x="330" y="84" fill="#0969da">사람에게 간 건 (개입률)</text>
+    <text x="566" y="84" fill="#bc4c00">놓침</text>
+    <text x="654" y="84" fill="#8250df">헛멈춤</text>
+  </g>
+  <line x1="24" y1="94" x2="736" y2="94" stroke="#8c959f"/>
+
+  <rect x="24" y="238" width="712" height="40" rx="6" fill="#dafbe1" fill-opacity="0.5" stroke="#1a7f37" stroke-dasharray="4 3"/>
+  <!-- rows: y centers 120,166,212,258,304,350 -->
+  <g font-size="13" fill="#1f2328">
+    <text x="32" y="125">기준 없음 (전부 자동)</text>
+    <text x="32" y="171">금액 10만 원 초과</text>
+    <text x="32" y="217">금액 3만 원 초과</text>
+    <text x="32" y="263">3만 원 초과 + 표현</text>
+    <text x="32" y="309">금액 5천 원 초과</text>
+    <text x="32" y="355">전부 멈춤</text>
+  </g>
+
+  <!-- squares: 5 per row starting x=330 step 30, size 20 -->
+  <g stroke="#0969da" stroke-width="1.2">
+    <g fill="none"><rect x="330" y="110" width="20" height="20" rx="3"/><rect x="360" y="110" width="20" height="20" rx="3"/><rect x="390" y="110" width="20" height="20" rx="3"/><rect x="420" y="110" width="20" height="20" rx="3"/><rect x="450" y="110" width="20" height="20" rx="3"/></g>
+    <rect x="330" y="156" width="20" height="20" rx="3" fill="#0969da"/><g fill="none"><rect x="360" y="156" width="20" height="20" rx="3"/><rect x="390" y="156" width="20" height="20" rx="3"/><rect x="420" y="156" width="20" height="20" rx="3"/><rect x="450" y="156" width="20" height="20" rx="3"/></g>
+    <g fill="#0969da"><rect x="330" y="202" width="20" height="20" rx="3"/><rect x="360" y="202" width="20" height="20" rx="3"/></g><g fill="none"><rect x="390" y="202" width="20" height="20" rx="3"/><rect x="420" y="202" width="20" height="20" rx="3"/><rect x="450" y="202" width="20" height="20" rx="3"/></g>
+    <g fill="#0969da"><rect x="330" y="248" width="20" height="20" rx="3"/><rect x="360" y="248" width="20" height="20" rx="3"/><rect x="390" y="248" width="20" height="20" rx="3"/></g><g fill="none"><rect x="420" y="248" width="20" height="20" rx="3"/><rect x="450" y="248" width="20" height="20" rx="3"/></g>
+    <g fill="#0969da"><rect x="330" y="294" width="20" height="20" rx="3"/><rect x="360" y="294" width="20" height="20" rx="3"/><rect x="390" y="294" width="20" height="20" rx="3"/><rect x="420" y="294" width="20" height="20" rx="3"/><rect x="450" y="294" width="20" height="20" rx="3"/></g>
+    <g fill="#0969da"><rect x="330" y="340" width="20" height="20" rx="3"/><rect x="360" y="340" width="20" height="20" rx="3"/><rect x="390" y="340" width="20" height="20" rx="3"/><rect x="420" y="340" width="20" height="20" rx="3"/><rect x="450" y="340" width="20" height="20" rx="3"/></g>
+  </g>
+  <g font-size="13" fill="#0969da">
+    <text x="484" y="125">0/5</text><text x="484" y="171">1/5</text><text x="484" y="217">2/5</text>
+    <text x="484" y="263">3/5</text><text x="484" y="309">5/5</text><text x="484" y="355">5/5</text>
+  </g>
+  <g font-size="14" font-weight="700" fill="#bc4c00">
+    <text x="566" y="125">3건</text><text x="566" y="171">2건</text><text x="566" y="217">1건</text>
+    <text x="566" y="263">0건</text><text x="566" y="309">0건</text><text x="566" y="355">0건</text>
+  </g>
+  <g font-size="14" font-weight="700" fill="#8250df">
+    <text x="654" y="125">0건</text><text x="654" y="171">0건</text><text x="654" y="217">0건</text>
+    <text x="654" y="263">0건</text><text x="654" y="309">2건</text><text x="654" y="355">2건</text>
+  </g>
+  <line x1="24" y1="374" x2="736" y2="374" stroke="#8c959f"/>
+  <text x="24" y="398" font-size="13" fill="#57606a">초록 줄만 놓침과 헛멈춤이 둘 다 0이다. 금액에 "마음에 안", "단순 변심" 표현 조건을 더했다. 5건짜리 예제라서 가능했다.</text>
+</svg>

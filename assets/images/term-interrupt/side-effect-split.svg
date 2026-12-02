@@ -1,0 +1,38 @@
+<svg viewBox="0 0 760 390" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">멈춘 단계는 처음부터 다시 돈다</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">재개하면 interrupt가 있던 단계를 첫 줄부터 다시 실행한다. 그 안의 알림도 다시 나간다</text>
+
+  <!-- bad -->
+  <rect x="16" y="66" width="356" height="306" rx="10" fill="#fff8c5" fill-opacity="0.45" stroke="#bc4c00" stroke-dasharray="5 4"/>
+  <text x="32" y="92" font-size="14" font-weight="700" fill="#bc4c00">나쁜 짜임 — 한 단계에 둘 다</text>
+  <rect x="40" y="110" width="308" height="120" rx="8" fill="#ffffff" stroke="#bc4c00" stroke-width="1.5"/>
+  <text x="56" y="134" font-size="14" font-weight="700" fill="#1f2328">review 단계</text>
+  <text x="56" y="162" font-size="13" fill="#bc4c00">1. "검토 중입니다" 문자 보내기</text>
+  <text x="56" y="188" font-size="13" fill="#1f2328">2. interrupt(...) — 여기서 멈춤</text>
+  <text x="56" y="214" font-size="13" fill="#57606a">3. 답을 decision에 넣기</text>
+  <text x="32" y="262" font-size="13" fill="#1f2328">멈출 때: 1 실행 → 2에서 멈춤</text>
+  <text x="32" y="286" font-size="13" fill="#1f2328">재개할 때: review를 첫 줄부터 → 1 또 실행</text>
+  <rect x="32" y="304" width="324" height="48" rx="8" fill="#ffffff" stroke="#bc4c00" stroke-width="1.5"/>
+  <text x="194" y="334" font-size="14" font-weight="700" fill="#bc4c00" text-anchor="middle">고객이 같은 문자를 두 번 받는다</text>
+
+  <!-- good -->
+  <rect x="388" y="66" width="356" height="306" rx="10" fill="#dafbe1" fill-opacity="0.45" stroke="#1a7f37" stroke-dasharray="5 4"/>
+  <text x="404" y="92" font-size="14" font-weight="700" fill="#1a7f37">좋은 짜임 — 알림을 앞 단계로 뺀다</text>
+  <rect x="412" y="110" width="140" height="120" rx="8" fill="#ffffff" stroke="#1a7f37" stroke-width="1.5"/>
+  <text x="482" y="134" font-size="14" font-weight="700" fill="#1f2328" text-anchor="middle">notify 단계</text>
+  <text x="482" y="164" font-size="13" fill="#1a7f37" text-anchor="middle">문자 보내기</text>
+  <text x="482" y="192" font-size="12" fill="#57606a" text-anchor="middle">끝나면 기록이</text>
+  <text x="482" y="210" font-size="12" fill="#57606a" text-anchor="middle">남는다</text>
+  <line x1="552" y1="170" x2="580" y2="170" stroke="#57606a" stroke-width="1.5" marker-end="url(#ar)"/>
+  <rect x="582" y="110" width="140" height="120" rx="8" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+  <text x="652" y="134" font-size="14" font-weight="700" fill="#1f2328" text-anchor="middle">review 단계</text>
+  <text x="652" y="164" font-size="13" fill="#0969da" text-anchor="middle">interrupt(...)</text>
+  <text x="652" y="192" font-size="12" fill="#57606a" text-anchor="middle">묻기만 한다</text>
+  <text x="404" y="262" font-size="13" fill="#1f2328">멈출 때: notify 끝 → review에서 멈춤</text>
+  <text x="404" y="286" font-size="13" fill="#1f2328">재개할 때: review만 다시 실행</text>
+  <rect x="404" y="304" width="324" height="48" rx="8" fill="#ffffff" stroke="#1a7f37" stroke-width="1.5"/>
+  <text x="566" y="334" font-size="14" font-weight="700" fill="#1a7f37" text-anchor="middle">문자는 한 번만 나간다</text>
+</svg>
