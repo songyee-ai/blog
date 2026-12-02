@@ -1,0 +1,44 @@
+<svg viewBox="0 0 760 380" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">끝나는 시각은 같고, 첫 글자가 보이는 시각이 다르다</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">사용자 화면에 무엇이 보이는지를 시간 순서로 그렸다</text>
+
+  <!-- time axis -->
+  <line x1="160" y1="78" x2="720" y2="78" stroke="#57606a" stroke-width="1.5" marker-end="url(#ar)"/>
+  <text x="160" y="70" font-size="12" fill="#57606a" text-anchor="middle">보냄</text>
+  <text x="600" y="70" font-size="12" fill="#57606a" text-anchor="middle">답 전체가 보임</text>
+  <line x1="600" y1="86" x2="600" y2="250" stroke="#57606a" stroke-dasharray="4 4"/>
+
+  <!-- row 1 -->
+  <text x="24" y="122" font-size="14" font-weight="700" fill="#bc4c00">한꺼번에</text>
+  <text x="24" y="142" font-size="12" fill="#57606a">다 만든 뒤 보냄</text>
+  <rect x="160" y="100" width="440" height="48" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="380" y="129" font-size="13" fill="#57606a" text-anchor="middle">빈 화면으로 기다린다</text>
+  <rect x="600" y="100" width="120" height="48" rx="8" fill="#fff8c5" stroke="#bc4c00" stroke-width="1.5"/>
+  <text x="660" y="129" font-size="13" fill="#bc4c00" font-weight="700" text-anchor="middle">답 전체</text>
+
+  <!-- row 2 -->
+  <text x="24" y="196" font-size="14" font-weight="700" fill="#0969da">스트리밍</text>
+  <text x="24" y="216" font-size="12" fill="#57606a">만들어지는 대로 보냄</text>
+  <g font-size="13" fill="#0969da" text-anchor="middle">
+    <rect x="172" y="174" width="80" height="48" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="212" y="203">내일</text>
+    <rect x="260" y="174" width="80" height="48" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="300" y="203">서울은</text>
+    <rect x="348" y="174" width="80" height="48" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="388" y="203">맑다가</text>
+    <rect x="436" y="174" width="80" height="48" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="476" y="203">오후에</text>
+    <rect x="524" y="174" width="72" height="48" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+    <text x="560" y="203">비</text>
+  </g>
+  <text x="212" y="242" font-size="12" fill="#0969da" text-anchor="middle">첫 글자</text>
+
+  <!-- after -->
+  <rect x="24" y="270" width="712" height="88" rx="10" fill="#dafbe1" fill-opacity="0.5" stroke="#1a7f37" stroke-width="1.2"/>
+  <text x="40" y="296" font-size="14" font-weight="700" fill="#1a7f37">답을 다 보낸 뒤에도 요청은 남아 있다 (39회차 실습 서비스)</text>
+  <text x="40" y="320" font-size="13" fill="#1f2328">기억 정리까지 끝나야 서버가 스트림 종료 신호를 보낸다</text>
+  <text x="40" y="342" font-size="13" fill="#1f2328">이 신호가 오지 않으면 화면이 "응답이 끝까지 오지 않았어요" 안내를 붙인다</text>
+</svg>

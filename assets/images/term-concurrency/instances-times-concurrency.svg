@@ -1,0 +1,190 @@
+<svg viewBox="0 0 760 410" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">최대 인스턴스 × 동시성 = 한 순간에 처리하는 요청 수</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">39회차 설정: 최대 인스턴스 2, 동시성 80 (Cloud Run 기본값)</text>
+
+  <!-- instance A -->
+  <rect x="40" y="72" width="300" height="160" rx="10" fill="#ddf4ff" fill-opacity="0.5" stroke="#0969da" stroke-width="1.5"/>
+  <text x="56" y="98" font-size="14" font-weight="700" fill="#0969da">인스턴스 1</text>
+  <text x="324" y="98" font-size="13" fill="#0969da" text-anchor="end">동시성 80</text>
+  <g fill="#0969da" fill-opacity="0.6">
+    <circle cx="69.4" cy="118.5" r="4"/>
+    <circle cx="96.2" cy="118.5" r="4"/>
+    <circle cx="123" cy="118.5" r="4"/>
+    <circle cx="149.8" cy="118.5" r="4"/>
+    <circle cx="176.6" cy="118.5" r="4"/>
+    <circle cx="203.4" cy="118.5" r="4"/>
+    <circle cx="230.2" cy="118.5" r="4"/>
+    <circle cx="257" cy="118.5" r="4"/>
+    <circle cx="283.8" cy="118.5" r="4"/>
+    <circle cx="310.6" cy="118.5" r="4"/>
+    <circle cx="69.4" cy="131.5" r="4"/>
+    <circle cx="96.2" cy="131.5" r="4"/>
+    <circle cx="123" cy="131.5" r="4"/>
+    <circle cx="149.8" cy="131.5" r="4"/>
+    <circle cx="176.6" cy="131.5" r="4"/>
+    <circle cx="203.4" cy="131.5" r="4"/>
+    <circle cx="230.2" cy="131.5" r="4"/>
+    <circle cx="257" cy="131.5" r="4"/>
+    <circle cx="283.8" cy="131.5" r="4"/>
+    <circle cx="310.6" cy="131.5" r="4"/>
+    <circle cx="69.4" cy="144.5" r="4"/>
+    <circle cx="96.2" cy="144.5" r="4"/>
+    <circle cx="123" cy="144.5" r="4"/>
+    <circle cx="149.8" cy="144.5" r="4"/>
+    <circle cx="176.6" cy="144.5" r="4"/>
+    <circle cx="203.4" cy="144.5" r="4"/>
+    <circle cx="230.2" cy="144.5" r="4"/>
+    <circle cx="257" cy="144.5" r="4"/>
+    <circle cx="283.8" cy="144.5" r="4"/>
+    <circle cx="310.6" cy="144.5" r="4"/>
+    <circle cx="69.4" cy="157.5" r="4"/>
+    <circle cx="96.2" cy="157.5" r="4"/>
+    <circle cx="123" cy="157.5" r="4"/>
+    <circle cx="149.8" cy="157.5" r="4"/>
+    <circle cx="176.6" cy="157.5" r="4"/>
+    <circle cx="203.4" cy="157.5" r="4"/>
+    <circle cx="230.2" cy="157.5" r="4"/>
+    <circle cx="257" cy="157.5" r="4"/>
+    <circle cx="283.8" cy="157.5" r="4"/>
+    <circle cx="310.6" cy="157.5" r="4"/>
+    <circle cx="69.4" cy="170.5" r="4"/>
+    <circle cx="96.2" cy="170.5" r="4"/>
+    <circle cx="123" cy="170.5" r="4"/>
+    <circle cx="149.8" cy="170.5" r="4"/>
+    <circle cx="176.6" cy="170.5" r="4"/>
+    <circle cx="203.4" cy="170.5" r="4"/>
+    <circle cx="230.2" cy="170.5" r="4"/>
+    <circle cx="257" cy="170.5" r="4"/>
+    <circle cx="283.8" cy="170.5" r="4"/>
+    <circle cx="310.6" cy="170.5" r="4"/>
+    <circle cx="69.4" cy="183.5" r="4"/>
+    <circle cx="96.2" cy="183.5" r="4"/>
+    <circle cx="123" cy="183.5" r="4"/>
+    <circle cx="149.8" cy="183.5" r="4"/>
+    <circle cx="176.6" cy="183.5" r="4"/>
+    <circle cx="203.4" cy="183.5" r="4"/>
+    <circle cx="230.2" cy="183.5" r="4"/>
+    <circle cx="257" cy="183.5" r="4"/>
+    <circle cx="283.8" cy="183.5" r="4"/>
+    <circle cx="310.6" cy="183.5" r="4"/>
+    <circle cx="69.4" cy="196.5" r="4"/>
+    <circle cx="96.2" cy="196.5" r="4"/>
+    <circle cx="123" cy="196.5" r="4"/>
+    <circle cx="149.8" cy="196.5" r="4"/>
+    <circle cx="176.6" cy="196.5" r="4"/>
+    <circle cx="203.4" cy="196.5" r="4"/>
+    <circle cx="230.2" cy="196.5" r="4"/>
+    <circle cx="257" cy="196.5" r="4"/>
+    <circle cx="283.8" cy="196.5" r="4"/>
+    <circle cx="310.6" cy="196.5" r="4"/>
+    <circle cx="69.4" cy="209.5" r="4"/>
+    <circle cx="96.2" cy="209.5" r="4"/>
+    <circle cx="123" cy="209.5" r="4"/>
+    <circle cx="149.8" cy="209.5" r="4"/>
+    <circle cx="176.6" cy="209.5" r="4"/>
+    <circle cx="203.4" cy="209.5" r="4"/>
+    <circle cx="230.2" cy="209.5" r="4"/>
+    <circle cx="257" cy="209.5" r="4"/>
+    <circle cx="283.8" cy="209.5" r="4"/>
+    <circle cx="310.6" cy="209.5" r="4"/>
+  </g>
+  <!-- instance B -->
+  <rect x="420" y="72" width="300" height="160" rx="10" fill="#ddf4ff" fill-opacity="0.5" stroke="#0969da" stroke-width="1.5"/>
+  <text x="436" y="98" font-size="14" font-weight="700" fill="#0969da">인스턴스 2</text>
+  <text x="704" y="98" font-size="13" fill="#0969da" text-anchor="end">동시성 80</text>
+  <g fill="#0969da" fill-opacity="0.6">
+    <circle cx="449.4" cy="118.5" r="4"/>
+    <circle cx="476.2" cy="118.5" r="4"/>
+    <circle cx="503" cy="118.5" r="4"/>
+    <circle cx="529.8" cy="118.5" r="4"/>
+    <circle cx="556.6" cy="118.5" r="4"/>
+    <circle cx="583.4" cy="118.5" r="4"/>
+    <circle cx="610.2" cy="118.5" r="4"/>
+    <circle cx="637" cy="118.5" r="4"/>
+    <circle cx="663.8" cy="118.5" r="4"/>
+    <circle cx="690.6" cy="118.5" r="4"/>
+    <circle cx="449.4" cy="131.5" r="4"/>
+    <circle cx="476.2" cy="131.5" r="4"/>
+    <circle cx="503" cy="131.5" r="4"/>
+    <circle cx="529.8" cy="131.5" r="4"/>
+    <circle cx="556.6" cy="131.5" r="4"/>
+    <circle cx="583.4" cy="131.5" r="4"/>
+    <circle cx="610.2" cy="131.5" r="4"/>
+    <circle cx="637" cy="131.5" r="4"/>
+    <circle cx="663.8" cy="131.5" r="4"/>
+    <circle cx="690.6" cy="131.5" r="4"/>
+    <circle cx="449.4" cy="144.5" r="4"/>
+    <circle cx="476.2" cy="144.5" r="4"/>
+    <circle cx="503" cy="144.5" r="4"/>
+    <circle cx="529.8" cy="144.5" r="4"/>
+    <circle cx="556.6" cy="144.5" r="4"/>
+    <circle cx="583.4" cy="144.5" r="4"/>
+    <circle cx="610.2" cy="144.5" r="4"/>
+    <circle cx="637" cy="144.5" r="4"/>
+    <circle cx="663.8" cy="144.5" r="4"/>
+    <circle cx="690.6" cy="144.5" r="4"/>
+    <circle cx="449.4" cy="157.5" r="4"/>
+    <circle cx="476.2" cy="157.5" r="4"/>
+    <circle cx="503" cy="157.5" r="4"/>
+    <circle cx="529.8" cy="157.5" r="4"/>
+    <circle cx="556.6" cy="157.5" r="4"/>
+    <circle cx="583.4" cy="157.5" r="4"/>
+    <circle cx="610.2" cy="157.5" r="4"/>
+    <circle cx="637" cy="157.5" r="4"/>
+    <circle cx="663.8" cy="157.5" r="4"/>
+    <circle cx="690.6" cy="157.5" r="4"/>
+    <circle cx="449.4" cy="170.5" r="4"/>
+    <circle cx="476.2" cy="170.5" r="4"/>
+    <circle cx="503" cy="170.5" r="4"/>
+    <circle cx="529.8" cy="170.5" r="4"/>
+    <circle cx="556.6" cy="170.5" r="4"/>
+    <circle cx="583.4" cy="170.5" r="4"/>
+    <circle cx="610.2" cy="170.5" r="4"/>
+    <circle cx="637" cy="170.5" r="4"/>
+    <circle cx="663.8" cy="170.5" r="4"/>
+    <circle cx="690.6" cy="170.5" r="4"/>
+    <circle cx="449.4" cy="183.5" r="4"/>
+    <circle cx="476.2" cy="183.5" r="4"/>
+    <circle cx="503" cy="183.5" r="4"/>
+    <circle cx="529.8" cy="183.5" r="4"/>
+    <circle cx="556.6" cy="183.5" r="4"/>
+    <circle cx="583.4" cy="183.5" r="4"/>
+    <circle cx="610.2" cy="183.5" r="4"/>
+    <circle cx="637" cy="183.5" r="4"/>
+    <circle cx="663.8" cy="183.5" r="4"/>
+    <circle cx="690.6" cy="183.5" r="4"/>
+    <circle cx="449.4" cy="196.5" r="4"/>
+    <circle cx="476.2" cy="196.5" r="4"/>
+    <circle cx="503" cy="196.5" r="4"/>
+    <circle cx="529.8" cy="196.5" r="4"/>
+    <circle cx="556.6" cy="196.5" r="4"/>
+    <circle cx="583.4" cy="196.5" r="4"/>
+    <circle cx="610.2" cy="196.5" r="4"/>
+    <circle cx="637" cy="196.5" r="4"/>
+    <circle cx="663.8" cy="196.5" r="4"/>
+    <circle cx="690.6" cy="196.5" r="4"/>
+    <circle cx="449.4" cy="209.5" r="4"/>
+    <circle cx="476.2" cy="209.5" r="4"/>
+    <circle cx="503" cy="209.5" r="4"/>
+    <circle cx="529.8" cy="209.5" r="4"/>
+    <circle cx="556.6" cy="209.5" r="4"/>
+    <circle cx="583.4" cy="209.5" r="4"/>
+    <circle cx="610.2" cy="209.5" r="4"/>
+    <circle cx="637" cy="209.5" r="4"/>
+    <circle cx="663.8" cy="209.5" r="4"/>
+    <circle cx="690.6" cy="209.5" r="4"/>
+  </g>
+
+
+  <text x="380" y="160" font-size="22" font-weight="700" fill="#57606a" text-anchor="middle">+</text>
+
+  <!-- sum -->
+  <rect x="200" y="248" width="360" height="44" rx="8" fill="#fff8c5" stroke="#bc4c00" stroke-width="1.5"/>
+  <text x="380" y="276" font-size="15" font-weight="700" fill="#bc4c00" text-anchor="middle">한 순간에 2 × 80 = 160건</text>
+
+  <!-- note -->
+  <rect x="24" y="308" width="712" height="84" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.2"/>
+  <text x="40" y="334" font-size="13" fill="#1f2328">답 하나에 8초(자료의 예시 값)면 자료는 "한 시간에 7만 건이 넘는다"고 적었다</text>
+  <text x="40" y="354" font-size="12" fill="#57606a">직접 곱하면 160 × (3600 ÷ 8) = 72,000건</text>
+  <text x="40" y="376" font-size="13" font-weight="700" fill="#bc4c00">최대 인스턴스는 한 순간의 양만 막고, 시간이 흐르며 쌓이는 호출 수는 막지 않는다</text>
+</svg>

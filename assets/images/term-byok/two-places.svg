@@ -1,0 +1,34 @@
+<svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">사용자 키를 둘 곳 — 서비스가 언제 LLM을 부르는가로 고른다</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">39회차 자료의 두 구조</text>
+
+  <!-- left -->
+  <rect x="24" y="68" width="348" height="236" rx="10" fill="#ddf4ff" fill-opacity="0.45" stroke="#0969da" stroke-width="1.5"/>
+  <text x="40" y="96" font-size="15" font-weight="700" fill="#0969da">브라우저에 두고 요청마다 보내기</text>
+  <text x="40" y="126" font-size="13" font-weight="700" fill="#1f2328">키가 있는 곳</text>
+  <text x="40" y="148" font-size="13" fill="#1f2328">사용자 브라우저</text>
+  <text x="40" y="168" font-size="13" fill="#1f2328">서버는 처리하는 동안만 메모리에서 쓴다</text>
+  <text x="40" y="198" font-size="13" font-weight="700" fill="#1f2328">맞는 서비스</text>
+  <text x="40" y="220" font-size="13" fill="#1f2328">화면을 열어 둔 동안만 LLM을 부른다</text>
+  <text x="40" y="250" font-size="13" font-weight="700" fill="#1f2328">대가</text>
+  <text x="40" y="272" font-size="13" fill="#1f2328">기기를 바꾸면 다시 넣는다</text>
+  <text x="40" y="292" font-size="13" fill="#1f2328">사용자가 없을 때 서버가 먼저 못 부른다</text>
+
+  <!-- right -->
+  <rect x="388" y="68" width="348" height="236" rx="10" fill="#dafbe1" fill-opacity="0.45" stroke="#1a7f37" stroke-width="1.5"/>
+  <text x="404" y="96" font-size="15" font-weight="700" fill="#1a7f37">서버에 암호화해 저장하기</text>
+  <text x="404" y="126" font-size="13" font-weight="700" fill="#1f2328">키가 있는 곳</text>
+  <text x="404" y="148" font-size="13" fill="#1f2328">서버 데이터베이스 (암호화된 채로)</text>
+  <text x="404" y="168" font-size="13" fill="#1f2328">암호화에 쓰는 키는 Secret Manager</text>
+  <text x="404" y="198" font-size="13" font-weight="700" fill="#1f2328">맞는 서비스</text>
+  <text x="404" y="220" font-size="13" fill="#1f2328">화면을 닫은 동안에도 서버가 부른다</text>
+  <text x="404" y="250" font-size="13" font-weight="700" fill="#1f2328">대가</text>
+  <text x="404" y="272" font-size="13" fill="#1f2328">로그인·암호화·키 삭제 기능이 필요하다</text>
+  <text x="404" y="292" font-size="13" fill="#1f2328">DB와 암호화 키가 함께 새면 키도 드러난다</text>
+
+  <!-- common -->
+  <rect x="24" y="320" width="712" height="84" rx="10" fill="#fff8c5" fill-opacity="0.6" stroke="#bc4c00" stroke-width="1.5"/>
+  <text x="40" y="346" font-size="14" font-weight="700" fill="#bc4c00">어느 쪽이든 키를 남기지 않을 곳</text>
+  <text x="40" y="370" font-size="13" fill="#1f2328">요청 로그 · 오류 메시지 · "이번 턴" 패널 · 화면 (끝 네 자리만 보여 준다)</text>
+  <text x="40" y="392" font-size="13" fill="#1f2328">거부되면 이유를 알리고, 운영자 키로 몰래 대신 부르지 않는다</text>
+</svg>
