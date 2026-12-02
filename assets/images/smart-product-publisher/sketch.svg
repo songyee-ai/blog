@@ -1,0 +1,65 @@
+<svg viewBox="0 0 760 480" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">설계 — 문제가 있는 건만 등록 직전에 멈춘다</text>
+  <text x="24" y="52" font-size="13" fill="#57606a">노드 이름은 저장소 코드 그대로. 파랑은 몇 번 다시 해도 되는 단계, 초록은 되돌릴 수 없는 등록</text>
+
+  <!-- main line -->
+  <g font-size="13" text-anchor="middle">
+    <rect x="24" y="80" width="120" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="84" y="101" fill="#0969da" font-weight="700">prepare</text><text x="84" y="120" fill="#1f2328">상품 정보 정리</text>
+    <rect x="168" y="80" width="130" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="233" y="101" fill="#0969da" font-weight="700">generate</text><text x="233" y="120" fill="#1f2328">문구 생성</text>
+    <rect x="322" y="80" width="140" height="50" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="392" y="101" fill="#0969da" font-weight="700">validate</text><text x="392" y="120" fill="#1f2328">기준 A~E, S 검사</text>
+    <rect x="560" y="80" width="176" height="50" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+    <text x="648" y="101" fill="#1a7f37" font-weight="700">publish</text><text x="648" y="120" fill="#1f2328">데모 카탈로그 등록</text>
+  </g>
+  <line x1="146" y1="105" x2="164" y2="105" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="300" y1="105" x2="318" y2="105" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="464" y1="105" x2="556" y2="105" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+  <text x="510" y="96" font-size="12" text-anchor="middle" fill="#1a7f37">문제 없음</text>
+
+  <!-- pending path -->
+  <line x1="392" y1="132" x2="392" y2="176" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+  <text x="400" y="160" font-size="12" fill="#bc4c00">걸림</text>
+  <rect x="312" y="180" width="160" height="50" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="392" y="201" font-size="13" text-anchor="middle" font-weight="700" fill="#1f2328">mark_pending</text>
+  <text x="392" y="220" font-size="12" text-anchor="middle" fill="#57606a">DB에 "승인 대기" 기록</text>
+  <line x1="392" y1="232" x2="392" y2="262" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="292" y="266" width="200" height="56" rx="8" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+  <text x="392" y="290" font-size="13" text-anchor="middle" font-weight="700" fill="#bc4c00">human_review</text>
+  <text x="392" y="310" font-size="12" text-anchor="middle" fill="#bc4c00">interrupt()로 멈춤 · 바깥 작업 없음</text>
+
+  <!-- responses -->
+  <g font-size="12" text-anchor="middle">
+    <rect x="560" y="200" width="176" height="34" rx="6" fill="#dafbe1" stroke="#1a7f37"/><text x="648" y="222" fill="#1a7f37">승인 → publish</text>
+    <rect x="560" y="244" width="176" height="34" rx="6" fill="#ffffff" stroke="#0969da"/><text x="648" y="266" fill="#0969da">수정 후 승인 → 다시 검사</text>
+    <rect x="560" y="288" width="176" height="34" rx="6" fill="#ffffff" stroke="#0969da"/><text x="648" y="310" fill="#0969da">다시 판정 → 재생성 → 검사</text>
+    <rect x="560" y="332" width="176" height="34" rx="6" fill="#ffebe9" stroke="#cf222e"/><text x="648" y="354" fill="#cf222e">반려(사유 필수) → 끝</text>
+  </g>
+  <line x1="494" y1="294" x2="556" y2="217" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="494" y1="294" x2="556" y2="261" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="494" y1="294" x2="556" y2="305" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="494" y1="294" x2="556" y2="349" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- notes -->
+  <rect x="24" y="168" width="250" height="154" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="40" y="192" font-size="13" font-weight="700" fill="#1f2328">구조로 지킨 것</text>
+  <g font-size="12" fill="#1f2328">
+    <text x="40" y="216">· 체크포인터는 파일(SqliteSaver)</text>
+    <text x="40" y="238">· 요청 하나 = thread_id 하나</text>
+    <text x="40" y="260">· 가격은 원본 값으로 다시 채움</text>
+    <text x="40" y="282">· 같은 요청은 한 번만 등록</text>
+    <text x="40" y="304">· 다시 판정·수정은 각 2회까지</text>
+  </g>
+
+  <!-- criteria strip -->
+  <rect x="24" y="390" width="712" height="74" rx="8" fill="#fff8c5" stroke="#9a6700"/>
+  <text x="40" y="414" font-size="13" font-weight="700" fill="#1f2328">멈춤 기준 — 하나라도 걸리면 멈춘다</text>
+  <text x="40" y="436" font-size="12" fill="#1f2328">A 핵심 정보 불일치 · B 근거 없는 기능·효능·인증 · C 필수 정보 누락</text>
+  <text x="40" y="455" font-size="12" fill="#1f2328">D 가격 불일치 · E 근거 없는 성능 단정 · S 출력 구조 오류(항상 검사)</text>
+</svg>
