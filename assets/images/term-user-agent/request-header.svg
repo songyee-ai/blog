@@ -1,0 +1,32 @@
+<svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">요청 한 장의 머리글 칸에 들어가는 자기소개 한 줄</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">위키백과 API에 문서를 달라고 보내는 요청 (값은 설명용 예)</text>
+
+  <!-- request sheet -->
+  <rect x="24" y="68" width="420" height="250" rx="10" fill="#f6f8fa" fill-opacity="0.6" stroke="#57606a" stroke-width="1.5"/>
+  <text x="44" y="96" font-size="13" font-weight="700" fill="#57606a">① 무엇을 어디서</text>
+  <text x="44" y="118" font-size="13" fill="#1f2328" font-family="Consolas,monospace">GET /w/api.php?action=query...</text>
+
+  <text x="44" y="150" font-size="13" font-weight="700" fill="#57606a">② 머리글(헤더)</text>
+  <text x="44" y="172" font-size="13" fill="#1f2328" font-family="Consolas,monospace">Host: ko.wikipedia.org</text>
+  <rect x="36" y="182" width="396" height="48" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+  <text x="48" y="202" font-size="13" font-weight="700" fill="#0969da" font-family="Consolas,monospace">User-Agent:</text>
+  <text x="48" y="221" font-size="13" fill="#0969da" font-family="Consolas,monospace">MyDeepResearcher/0.1 (study project)</text>
+  <text x="44" y="252" font-size="13" fill="#1f2328" font-family="Consolas,monospace">Accept: application/json</text>
+
+  <text x="44" y="284" font-size="13" font-weight="700" fill="#57606a">③ 본문(바디)</text>
+  <text x="44" y="304" font-size="13" fill="#57606a">문서를 가져오는 요청이라 비어 있다</text>
+
+  <!-- notes -->
+  <line x1="432" y1="206" x2="470" y2="150" stroke="#0969da" stroke-width="1.5"/>
+  <rect x="470" y="96" width="266" height="96" rx="8" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+  <text x="486" y="120" font-size="14" font-weight="700" fill="#0969da">누구인지 밝힌다</text>
+  <text x="486" y="142" font-size="13" fill="#57606a">도구 이름 / 버전 (연락할 곳)</text>
+  <text x="486" y="162" font-size="13" fill="#57606a">아스키 글자만 쓴다</text>
+  <text x="486" y="181" font-size="13" fill="#57606a">한글을 넣으면 인코딩 오류</text>
+
+  <rect x="470" y="212" width="266" height="80" rx="8" fill="#dafbe1" fill-opacity="0.6" stroke="#1a7f37" stroke-width="1.5"/>
+  <text x="486" y="236" font-size="14" font-weight="700" fill="#1a7f37">얼마나 자주 — 쉬어 간다</text>
+  <text x="486" y="258" font-size="13" fill="#57606a">문서 하나 받고 0.3초 쉬고,</text>
+  <text x="486" y="277" font-size="13" fill="#57606a">다음 문서를 부른다</text>
+</svg>
