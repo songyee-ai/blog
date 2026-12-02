@@ -1,0 +1,45 @@
+<svg viewBox="0 0 760 460" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">권한은 두 방향으로 좁힌다 — 역할의 넓이 × 거는 대상의 넓이</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">38회차 Google Cloud 실습에 나온 권한 세 가지를 놓아 본 그림</text>
+
+  <!-- axis labels -->
+  <text x="112" y="80" font-size="13" font-weight="700" fill="#57606a" text-anchor="middle">대상 →</text>
+  <text x="330" y="80" font-size="13" font-weight="700" fill="#1f2328" text-anchor="middle">프로젝트 전체</text>
+  <text x="590" y="80" font-size="13" font-weight="700" fill="#1f2328" text-anchor="middle">대상 하나 (시크릿 하나 등)</text>
+  <text x="112" y="186" font-size="13" font-weight="700" fill="#1f2328" text-anchor="middle">넓은 역할</text>
+  <text x="112" y="206" font-size="12" fill="#57606a" text-anchor="middle">보고 바꾸는 일</text>
+  <text x="112" y="222" font-size="12" fill="#57606a" text-anchor="middle">거의 전부</text>
+  <text x="112" y="346" font-size="13" font-weight="700" fill="#1f2328" text-anchor="middle">좁은 역할</text>
+  <text x="112" y="366" font-size="12" fill="#57606a" text-anchor="middle">한 가지 일만</text>
+
+  <!-- quadrants -->
+  <rect x="200" y="96" width="260" height="150" rx="10" fill="#fff8c5" fill-opacity="0.55" stroke="#bc4c00" stroke-width="1.5"/>
+  <text x="216" y="122" font-size="14" font-weight="700" fill="#bc4c00">Editor · Owner</text>
+  <text x="216" y="146" font-size="12" fill="#1f2328">오류는 바로 사라지지만</text>
+  <text x="216" y="166" font-size="12" fill="#1f2328">오류와 상관없는 권한까지 열린다</text>
+  <text x="216" y="194" font-size="12" fill="#bc4c00">내 프로젝트의 기본 서비스 계정엔</text>
+  <text x="216" y="212" font-size="12" fill="#bc4c00">Editor가 이미 붙어 있었다</text>
+
+  <rect x="476" y="96" width="260" height="150" rx="10" fill="#f6f8fa" fill-opacity="0.6" stroke="#57606a" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="492" y="122" font-size="14" font-weight="700" fill="#57606a">대상은 좁지만 역할이 넓다</text>
+  <text x="492" y="146" font-size="12" fill="#57606a">한 칸만 좁힌 상태.</text>
+  <text x="492" y="166" font-size="12" fill="#57606a">이번 실습에는 나오지 않았다</text>
+
+  <rect x="200" y="262" width="260" height="150" rx="10" fill="#ddf4ff" fill-opacity="0.55" stroke="#0969da" stroke-width="1.5"/>
+  <text x="216" y="288" font-size="14" font-weight="700" fill="#0969da">roles/run.builder</text>
+  <text x="216" y="312" font-size="12" fill="#1f2328">소스 배포의 빌드에 쓰는 역할 하나</text>
+  <text x="216" y="332" font-size="12" fill="#1f2328">대상은 프로젝트 전체</text>
+  <text x="216" y="360" font-size="12" fill="#0969da">hello 배포 전에 내가 준 권한</text>
+
+  <rect x="476" y="262" width="260" height="150" rx="10" fill="#dafbe1" fill-opacity="0.6" stroke="#1a7f37" stroke-width="1.5"/>
+  <text x="492" y="288" font-size="14" font-weight="700" fill="#1a7f37">secretAccessor</text>
+  <text x="492" y="312" font-size="12" fill="#1f2328">시크릿 값을 읽기만 하는 역할</text>
+  <text x="492" y="332" font-size="12" fill="#1f2328">대상은 llm-api-key 하나</text>
+  <text x="492" y="360" font-size="12" fill="#1a7f37">자료의 다음 단계 (아직 못 함)</text>
+
+  <path d="M418,226 C446,238 458,248 472,258" stroke="#1a7f37" stroke-width="2" fill="none" marker-end="url(#arg)"/>
+  <text x="24" y="444" font-size="12" fill="#57606a">권한 오류가 나면 오류 메시지에 나온 작업에 필요한 역할 하나만, 필요한 대상에만 준다 — 오른쪽 아래로 갈수록 최소 권한에 가깝다</text>
+</svg>

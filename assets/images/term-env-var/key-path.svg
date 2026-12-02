@@ -1,0 +1,65 @@
+<svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+    <marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">키는 어디까지 가나 — .env는 내 컴퓨터에만 남는다</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">38회차 에이전트 서비스(friend-agent) 기준. 위는 로컬, 아래는 서버에 키를 건네는 길</text>
+
+  <!-- row 1: local -->
+  <rect x="24" y="70" width="250" height="128" rx="10" fill="#ddf4ff" fill-opacity="0.5" stroke="#0969da" stroke-width="1.5"/>
+  <text x="40" y="96" font-size="14" font-weight="700" fill="#0969da">내 컴퓨터</text>
+  <text x="40" y="122" font-size="13" fill="#1f2328" font-family="Consolas,monospace">.env</text>
+  <text x="40" y="144" font-size="12" fill="#1f2328" font-family="Consolas,monospace">LLM_PROVIDER=openai</text>
+  <text x="40" y="164" font-size="12" fill="#1f2328" font-family="Consolas,monospace">LLM_API_KEY=••••••••</text>
+  <text x="40" y="186" font-size="12" fill="#57606a">앱이 켜질 때 이 파일을 읽는다</text>
+
+  <rect x="476" y="70" width="260" height="54" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+  <text x="492" y="94" font-size="14" font-weight="700" fill="#1f2328">GitHub 저장소</text>
+  <text x="492" y="114" font-size="12" fill="#57606a">.env 없음</text>
+  <rect x="476" y="144" width="260" height="54" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+  <text x="492" y="168" font-size="14" font-weight="700" fill="#1f2328">Cloud Run (소스 배포)</text>
+  <text x="492" y="188" font-size="12" fill="#57606a">.env 없음 → 키 없이 켜진 앱은 바로 꺼진다</text>
+
+  <g stroke="#bc4c00" stroke-width="1.5" fill="none" stroke-dasharray="5 4">
+    <line x1="274" y1="110" x2="400" y2="97"/>
+    <line x1="274" y1="160" x2="400" y2="171"/>
+  </g>
+  <g stroke="#bc4c00" stroke-width="2.5">
+    <line x1="402" y1="89" x2="416" y2="103"/><line x1="416" y1="89" x2="402" y2="103"/>
+    <line x1="402" y1="164" x2="416" y2="178"/><line x1="416" y1="164" x2="402" y2="178"/>
+  </g>
+  <text x="300" y="86" font-size="12" fill="#bc4c00">.gitignore가 뺀다</text>
+  <text x="290" y="194" font-size="12" fill="#bc4c00">.gcloudignore가 뺀다</text>
+
+  <!-- divider -->
+  <line x1="24" y1="226" x2="736" y2="226" stroke="#57606a" stroke-opacity="0.4" stroke-dasharray="3 4"/>
+  <text x="24" y="252" font-size="14" font-weight="700" fill="#1a7f37">서버에는 따로 건넨다 — Secret Manager에 두고 이름으로 잇기</text>
+
+  <!-- row 2 -->
+  <rect x="24" y="268" width="210" height="96" rx="8" fill="#dafbe1" fill-opacity="0.5" stroke="#1a7f37" stroke-width="1.5"/>
+  <text x="40" y="292" font-size="14" font-weight="700" fill="#1a7f37">Secret Manager</text>
+  <text x="40" y="314" font-size="12" fill="#1f2328" font-family="Consolas,monospace">llm-api-key</text>
+  <text x="40" y="334" font-size="12" fill="#1f2328">버전 1, 2, … (값은 여기 한 곳)</text>
+  <text x="40" y="352" font-size="12" fill="#57606a">값은 콘솔에서 직접 넣는다</text>
+
+  <rect x="276" y="268" width="226" height="96" rx="8" fill="#ffffff" fill-opacity="0.6" stroke="#0969da" stroke-width="1.5"/>
+  <text x="292" y="292" font-size="14" font-weight="700" fill="#0969da">리비전 설정</text>
+  <text x="292" y="314" font-size="12" fill="#1f2328" font-family="Consolas,monospace">LLM_API_KEY =</text>
+  <text x="292" y="334" font-size="12" fill="#1f2328" font-family="Consolas,monospace">  llm-api-key:latest</text>
+  <text x="292" y="352" font-size="12" fill="#57606a">이름만 적힌다. 값은 없다</text>
+
+  <rect x="544" y="268" width="192" height="96" rx="8" fill="#ffffff" fill-opacity="0.6" stroke="#57606a" stroke-width="1.5"/>
+  <text x="560" y="292" font-size="14" font-weight="700" fill="#1f2328">인스턴스</text>
+  <text x="560" y="314" font-size="12" fill="#1f2328">켜질 때 값을 읽어</text>
+  <text x="560" y="334" font-size="12" fill="#1f2328">환경 변수로 넣어 준다</text>
+  <text x="560" y="352" font-size="12" fill="#57606a">앱 코드는 로컬과 같다</text>
+
+  <g stroke="#1a7f37" stroke-width="1.5" fill="none" marker-end="url(#arg)">
+    <line x1="502" y1="316" x2="542" y2="316"/>
+  </g>
+  <path d="M234,316 L274,316" stroke="#57606a" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+  <text x="254" y="390" font-size="12" fill="#57606a" text-anchor="middle">이름으로 가리킴</text>
+  <line x1="254" y1="320" x2="254" y2="376" stroke="#57606a" stroke-opacity="0.5"/>
+  <text x="24" y="408" font-size="12" fill="#57606a">읽기 권한은 시크릿 하나(llm-api-key)에만 준다 — 아래 줄은 자료 기준이고, 나는 아직 하지 못했다</text>
+</svg>
