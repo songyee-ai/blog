@@ -1,0 +1,70 @@
+<svg viewBox="0 0 760 450" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="28" font-size="16" font-weight="700" fill="#1f2328">스위치를 하나씩 끄고, 대조군과 같은 조건에서 견준다</text>
+  <text x="24" y="50" font-size="13" fill="#57606a">모든 줄이 같은 자료 · 같은 모델 · 같은 도구 · 같은 읽기 상한을 쓴다. 줄마다 바뀌는 것은 하나뿐</text>
+
+  <g font-size="13" font-weight="700" fill="#57606a">
+    <text x="24" y="86">조건</text>
+    <text x="170" y="86">켜진 장치</text>
+    <text x="512" y="86">공통 읽기 상한을 얼마나 썼나</text>
+  </g>
+
+  <g font-size="14" font-weight="700" fill="#1f2328">
+    <text x="24" y="122">기본형</text>
+    <text x="24" y="170">역할 끔</text>
+    <text x="24" y="218">시작 자료 끔</text>
+    <text x="24" y="266">구역 공유 끔</text>
+    <text x="24" y="314">재조사 끔</text>
+    <text x="24" y="372" fill="#bc4c00">단일 대조군</text>
+  </g>
+
+  <g fill="#ddf4ff" stroke="#0969da" stroke-width="1.4">
+    <rect x="170" y="104" width="76" height="26" rx="13"/><rect x="252" y="104" width="76" height="26" rx="13"/><rect x="334" y="104" width="76" height="26" rx="13"/><rect x="416" y="104" width="76" height="26" rx="13"/>
+    <rect x="252" y="152" width="76" height="26" rx="13"/><rect x="334" y="152" width="76" height="26" rx="13"/><rect x="416" y="152" width="76" height="26" rx="13"/>
+    <rect x="170" y="200" width="76" height="26" rx="13"/><rect x="334" y="200" width="76" height="26" rx="13"/><rect x="416" y="200" width="76" height="26" rx="13"/>
+    <rect x="170" y="248" width="76" height="26" rx="13"/><rect x="252" y="248" width="76" height="26" rx="13"/><rect x="416" y="248" width="76" height="26" rx="13"/>
+    <rect x="170" y="296" width="76" height="26" rx="13"/><rect x="252" y="296" width="76" height="26" rx="13"/><rect x="334" y="296" width="76" height="26" rx="13"/>
+  </g>
+  <g fill="none" stroke="#8c959f" stroke-width="1.4" stroke-dasharray="4 3">
+    <rect x="170" y="152" width="76" height="26" rx="13"/>
+    <rect x="252" y="200" width="76" height="26" rx="13"/>
+    <rect x="334" y="248" width="76" height="26" rx="13"/>
+    <rect x="416" y="296" width="76" height="26" rx="13"/>
+  </g>
+  <g font-size="12" text-anchor="middle" fill="#0969da">
+    <text x="208" y="122">역할</text><text x="290" y="122">시작 자료</text><text x="372" y="122">구역 공유</text><text x="454" y="122">재조사</text>
+    <text x="290" y="170">시작 자료</text><text x="372" y="170">구역 공유</text><text x="454" y="170">재조사</text>
+    <text x="208" y="218">역할</text><text x="372" y="218">구역 공유</text><text x="454" y="218">재조사</text>
+    <text x="208" y="266">역할</text><text x="290" y="266">시작 자료</text><text x="454" y="266">재조사</text>
+    <text x="208" y="314">역할</text><text x="290" y="314">시작 자료</text><text x="372" y="314">구역 공유</text>
+  </g>
+  <g font-size="12" text-anchor="middle" fill="#8c959f">
+    <text x="208" y="170">끔</text><text x="290" y="218">끔</text><text x="372" y="266">끔</text><text x="454" y="314">끔</text>
+  </g>
+
+  <rect x="170" y="350" width="322" height="34" rx="10" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.4"/>
+  <text x="331" y="372" font-size="13" text-anchor="middle" fill="#1f2328">에이전트 하나가 질문 전체를 맡는다</text>
+
+  <g fill="#ffffff" stroke="#57606a" stroke-width="1">
+    <rect x="512" y="108" width="220" height="18" rx="4"/>
+    <rect x="512" y="156" width="220" height="18" rx="4"/>
+    <rect x="512" y="204" width="220" height="18" rx="4"/>
+    <rect x="512" y="252" width="220" height="18" rx="4"/>
+    <rect x="512" y="300" width="220" height="18" rx="4"/>
+    <rect x="512" y="344" width="220" height="18" rx="4"/>
+    <rect x="512" y="370" width="220" height="18" rx="4"/>
+  </g>
+  <g fill="#0969da" fill-opacity="0.75">
+    <rect x="512" y="108" width="80" height="18" rx="4"/>
+    <rect x="512" y="156" width="96" height="18" rx="4"/>
+    <rect x="512" y="204" width="150" height="18" rx="4"/>
+    <rect x="512" y="252" width="140" height="18" rx="4"/>
+    <rect x="512" y="300" width="64" height="18" rx="4"/>
+  </g>
+  <rect x="512" y="344" width="220" height="18" rx="4" fill="#1a7f37" fill-opacity="0.8"/>
+  <rect x="512" y="370" width="54" height="18" rx="4" fill="#cf222e" fill-opacity="0.75"/>
+  <g font-size="12" font-weight="700">
+    <text x="512" y="408" fill="#1a7f37">위: 상한을 다 씀 → 견줄 수 있다</text>
+    <text x="512" y="426" fill="#cf222e">아래: 일찍 멈춤 → 이겼다고 못 한다</text>
+  </g>
+  <text x="24" y="426" font-size="12" fill="#57606a">막대 길이는 모양을 보이려는 예시다 (실측값 아님)</text>
+</svg>
