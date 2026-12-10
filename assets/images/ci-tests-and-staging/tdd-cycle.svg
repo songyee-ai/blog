@@ -1,0 +1,44 @@
+<svg xml:space="preserve" viewBox="0 0 760 352" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">TDD의 한 바퀴 — 실패를 먼저 보고, 통과시키고, 정리한다</text>
+  <text x="24" y="52" font-size="13" fill="#57606a">자료의 배송비 예: 3만 원 이상이면 무료, 아니면 3,000원. 한 바퀴를 몇 분 단위로 짧게 돈다</text>
+
+  <!-- RED -->
+  <rect x="24" y="78" width="214" height="176" rx="10" fill="#ffebe9" fill-opacity="0.6" stroke="#cf222e" stroke-width="2"/>
+  <text x="40" y="108" font-size="15" font-weight="700" fill="#cf222e">1. RED</text>
+  <text x="40" y="132" font-size="13" fill="#1f2328">실패하는 테스트를</text>
+  <text x="40" y="152" font-size="13" fill="#1f2328">코드보다 먼저 쓴다</text>
+  <text x="40" y="188" font-size="12" fill="#57606a" font-family="Consolas,'D2Coding',monospace">assert shipping_fee(30_000)</text>
+  <text x="40" y="206" font-size="12" fill="#57606a" font-family="Consolas,'D2Coding',monospace">  == 0</text>
+  <text x="40" y="236" font-size="13" font-weight="700" fill="#cf222e">결과: 실패</text>
+
+  <!-- GREEN -->
+  <rect x="273" y="78" width="214" height="176" rx="10" fill="#dafbe1" fill-opacity="0.5" stroke="#1a7f37" stroke-width="2"/>
+  <text x="289" y="108" font-size="15" font-weight="700" fill="#1a7f37">2. GREEN</text>
+  <text x="289" y="132" font-size="13" fill="#1f2328">통과할 만큼만</text>
+  <text x="289" y="152" font-size="13" fill="#1f2328">코드를 쓴다</text>
+  <text x="289" y="188" font-size="12" fill="#57606a" font-family="Consolas,'D2Coding',monospace">if total &gt;= 30_000:</text>
+  <text x="289" y="206" font-size="12" fill="#57606a" font-family="Consolas,'D2Coding',monospace">    return 0</text>
+  <text x="289" y="236" font-size="13" font-weight="700" fill="#1a7f37">결과: 통과</text>
+
+  <!-- REFACTOR -->
+  <rect x="522" y="78" width="214" height="176" rx="10" fill="#ddf4ff" fill-opacity="0.45" stroke="#0969da" stroke-width="2"/>
+  <text x="538" y="108" font-size="15" font-weight="700" fill="#0969da">3. REFACTOR</text>
+  <text x="538" y="132" font-size="13" fill="#1f2328">통과를 지키면서</text>
+  <text x="538" y="152" font-size="13" fill="#1f2328">코드를 정리한다</text>
+  <text x="538" y="188" font-size="13" fill="#57606a">30_000에 이름 붙이기</text>
+  <text x="538" y="206" font-size="12" fill="#57606a" font-family="Consolas,'D2Coding',monospace">FREE_SHIPPING_THRESHOLD</text>
+  <text x="538" y="236" font-size="13" font-weight="700" fill="#0969da">결과: 여전히 통과</text>
+
+  <line x1="238" y1="166" x2="271" y2="166" stroke="#57606a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="487" y1="166" x2="520" y2="166" stroke="#57606a" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- loop back -->
+  <path d="M629,254 L629,290 L131,290 L131,256" fill="none" stroke="#57606a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="250" y="312" font-size="13" fill="#57606a">다음 요구 사항을 다시 실패하는 테스트로</text>
+  <text x="24" y="340" font-size="13" fill="#57606a">한 바퀴가 끝나면 그 기능을 지키는 테스트가 하나 남는다. 나중에 누가 조건을 잘못 바꾸면 이 테스트가 먼저 실패한다.</text>
+</svg>
