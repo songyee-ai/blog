@@ -1,0 +1,54 @@
+<svg viewBox="0 0 760 440" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#0969da">이미지 이름은 네 칸과 태그, 마지막 칸(태그)만 새 이미지가 올라올 때 옮겨 간다</text>
+
+  <!-- name strip -->
+  <rect x="24" y="48" width="196" height="52" rx="6" fill="#ddf4ff" fill-opacity="0.5" stroke="#0969da"/>
+  <text x="122" y="71" font-size="13" text-anchor="middle" fill="#0969da" font-weight="700">리전 주소</text>
+  <text x="122" y="90" font-size="12" text-anchor="middle" fill="#57606a">us-central1-docker.pkg.dev</text>
+  <rect x="228" y="48" width="118" height="52" rx="6" fill="#ddf4ff" fill-opacity="0.5" stroke="#0969da"/>
+  <text x="287" y="71" font-size="13" text-anchor="middle" fill="#0969da" font-weight="700">프로젝트 ID</text>
+  <text x="287" y="90" font-size="12" text-anchor="middle" fill="#57606a">&lt;프로젝트 ID&gt;</text>
+  <rect x="354" y="48" width="118" height="52" rx="6" fill="#ddf4ff" fill-opacity="0.5" stroke="#0969da"/>
+  <text x="413" y="71" font-size="13" text-anchor="middle" fill="#0969da" font-weight="700">저장소 이름</text>
+  <text x="413" y="90" font-size="12" text-anchor="middle" fill="#57606a">friend-agent</text>
+  <rect x="480" y="48" width="118" height="52" rx="6" fill="#ddf4ff" fill-opacity="0.5" stroke="#0969da"/>
+  <text x="539" y="71" font-size="13" text-anchor="middle" fill="#0969da" font-weight="700">이미지 이름</text>
+  <text x="539" y="90" font-size="12" text-anchor="middle" fill="#57606a">friend-agent</text>
+  <rect x="606" y="48" width="130" height="52" rx="6" fill="#fff1e5" fill-opacity="0.7" stroke="#bc4c00" stroke-width="2"/>
+  <text x="671" y="71" font-size="13" text-anchor="middle" fill="#bc4c00" font-weight="700">: 태그</text>
+  <text x="671" y="90" font-size="12" text-anchor="middle" fill="#57606a">133f7e7314d2…</text>
+  <text x="24" y="122" font-size="13" fill="#57606a">슬래시(/)로 나뉜 네 칸이 보관 위치, 콜론(:) 뒤가 태그. 태그 대신 @sha256:… 을 쓰면 다이제스트로 가리킨다</text>
+
+  <!-- left: tag moves -->
+  <rect x="24" y="140" width="346" height="220" rx="10" fill="#fff1e5" fill-opacity="0.5" stroke="#bc4c00"/>
+  <text x="44" y="168" font-size="15" font-weight="700" fill="#bc4c00">태그: 다른 이미지로 옮겨 갈 수 있다</text>
+  <rect x="44" y="214" width="136" height="56" rx="6" fill="none" stroke="#bc4c00" stroke-dasharray="5 4"/>
+  <text x="112" y="237" font-size="13" text-anchor="middle" fill="#57606a">어제 이미지</text>
+  <text x="112" y="257" font-size="12" text-anchor="middle" fill="#57606a">이제 태그 없음</text>
+  <rect x="214" y="214" width="136" height="56" rx="6" fill="#fff1e5" fill-opacity="0.8" stroke="#bc4c00" stroke-width="2"/>
+  <text x="282" y="237" font-size="13" text-anchor="middle" fill="#bc4c00" font-weight="700">오늘 이미지</text>
+  <text x="282" y="257" font-size="12" text-anchor="middle" fill="#bc4c00">:latest</text>
+  <path d="M120 210 C 160 186, 240 186, 270 208" fill="none" stroke="#bc4c00" stroke-width="2"/>
+  <path d="M270 208 l-11 -1 l6 -9 z" fill="#bc4c00"/>
+  <text x="196" y="190" font-size="12" text-anchor="middle" fill="#bc4c00">새로 올리면 옮겨 감</text>
+  <text x="44" y="300" font-size="13" fill="#1f2328">같은 :latest 가 어제와 오늘 다른 내용을</text>
+  <text x="44" y="320" font-size="13" fill="#1f2328">가리킬 수 있다. 다시 실행(Re-run)하면</text>
+  <text x="44" y="340" font-size="13" fill="#1f2328">커밋 SHA 태그도 새 이미지로 옮겨 간다</text>
+
+  <!-- right: digest fixed -->
+  <rect x="390" y="140" width="346" height="220" rx="10" fill="#dafbe1" fill-opacity="0.5" stroke="#1a7f37"/>
+  <text x="410" y="168" font-size="15" font-weight="700" fill="#1a7f37">다이제스트: 내용에서 나온 지문</text>
+  <rect x="406" y="214" width="156" height="56" rx="6" fill="#dafbe1" fill-opacity="0.8" stroke="#1a7f37"/>
+  <text x="484" y="237" font-size="12" text-anchor="middle" fill="#1a7f37" font-weight="700">133f7e7314d2 이미지</text>
+  <text x="484" y="257" font-size="12" text-anchor="middle" fill="#1a7f37">@sha256:01af1dd74b23</text>
+  <rect x="570" y="214" width="156" height="56" rx="6" fill="#dafbe1" fill-opacity="0.8" stroke="#1a7f37"/>
+  <text x="648" y="237" font-size="12" text-anchor="middle" fill="#1a7f37" font-weight="700">ee2227d1a3d8 이미지</text>
+  <text x="648" y="257" font-size="12" text-anchor="middle" fill="#1a7f37">@sha256:b1782bce69c7</text>
+  <text x="410" y="300" font-size="13" fill="#1f2328">이미지 내용으로 계산하니 이미지마다</text>
+  <text x="410" y="320" font-size="13" fill="#1f2328">값이 하나로 정해진다. 다른 이미지에</text>
+  <text x="410" y="340" font-size="13" fill="#1f2328">옮겨 붙일 수 없다</text>
+
+  <!-- bottom -->
+  <rect x="24" y="378" width="712" height="46" rx="8" fill="#ddf4ff" fill-opacity="0.5" stroke="#0969da"/>
+  <text x="40" y="406" font-size="14" fill="#1f2328"><tspan font-weight="700" fill="#0969da">찾아갈 때</tspan>는 커밋 SHA 태그,  <tspan font-weight="700" fill="#1a7f37">실제로 무엇이 도는지 확인할 때</tspan>는 다이제스트</text>
+</svg>

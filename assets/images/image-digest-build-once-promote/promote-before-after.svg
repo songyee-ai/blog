@@ -1,0 +1,66 @@
+<svg viewBox="0 0 760 430" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#0969da">두 번 굽기와 한 번 굽기: 내 기록의 다이제스트로 비교</text>
+
+  <!-- BEFORE -->
+  <rect x="24" y="46" width="712" height="168" rx="10" fill="#fff1e5" fill-opacity="0.45" stroke="#bc4c00"/>
+  <text x="44" y="72" font-size="15" font-weight="700" fill="#bc4c00">바꾸기 전: 브랜치마다 따로 빌드</text>
+
+  <rect x="44" y="88" width="190" height="48" rx="6" fill="#ffffff" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="139" y="108" font-size="13" text-anchor="middle" fill="#1f2328">staging 커밋</text>
+  <text x="139" y="126" font-size="12" text-anchor="middle" fill="#57606a">133f7e7314d2</text>
+  <rect x="44" y="148" width="190" height="48" rx="6" fill="#ffffff" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="139" y="168" font-size="13" text-anchor="middle" fill="#1f2328">main 머지 커밋</text>
+  <text x="139" y="186" font-size="12" text-anchor="middle" fill="#57606a">382a7d58349f</text>
+
+  <rect x="290" y="88" width="190" height="48" rx="6" fill="#fff1e5" fill-opacity="0.8" stroke="#bc4c00"/>
+  <text x="385" y="108" font-size="13" text-anchor="middle" fill="#bc4c00" font-weight="700">빌드 ①</text>
+  <text x="385" y="126" font-size="12" text-anchor="middle" fill="#bc4c00">@sha256:01af1dd74b23</text>
+  <rect x="290" y="148" width="190" height="48" rx="6" fill="#fff1e5" fill-opacity="0.8" stroke="#bc4c00"/>
+  <text x="385" y="168" font-size="13" text-anchor="middle" fill="#bc4c00" font-weight="700">빌드 ②</text>
+  <text x="385" y="186" font-size="12" text-anchor="middle" fill="#bc4c00">@sha256:c03235fb1550</text>
+
+  <rect x="536" y="88" width="180" height="48" rx="6" fill="#ffffff" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="626" y="117" font-size="13" text-anchor="middle" fill="#1f2328">staging</text>
+  <rect x="536" y="148" width="180" height="48" rx="6" fill="#ffffff" fill-opacity="0.6" stroke="#cf222e" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="626" y="168" font-size="13" text-anchor="middle" fill="#cf222e" font-weight="700">production</text>
+  <text x="626" y="186" font-size="12" text-anchor="middle" fill="#cf222e">확인한 것과 다른 이미지</text>
+
+  <g stroke="#57606a" stroke-width="2" fill="#57606a">
+    <line x1="234" y1="112" x2="282" y2="112"/><path d="M288 112 l-8 -5 v10 z" stroke="none"/>
+    <line x1="234" y1="172" x2="282" y2="172"/><path d="M288 172 l-8 -5 v10 z" stroke="none"/>
+    <line x1="480" y1="112" x2="528" y2="112"/><path d="M534 112 l-8 -5 v10 z" stroke="none"/>
+    <line x1="480" y1="172" x2="528" y2="172"/><path d="M534 172 l-8 -5 v10 z" stroke="none"/>
+  </g>
+
+  <!-- AFTER -->
+  <rect x="24" y="230" width="712" height="182" rx="10" fill="#dafbe1" fill-opacity="0.45" stroke="#1a7f37"/>
+  <text x="44" y="256" font-size="15" font-weight="700" fill="#1a7f37">승격 워크플로 뒤: staging에서 한 번만 빌드</text>
+
+  <rect x="44" y="274" width="190" height="48" rx="6" fill="#ffffff" fill-opacity="0.6" stroke="#1a7f37"/>
+  <text x="139" y="294" font-size="13" text-anchor="middle" fill="#1f2328">staging 커밋</text>
+  <text x="139" y="312" font-size="12" text-anchor="middle" fill="#57606a">ee2227d1a3d8</text>
+  <rect x="44" y="334" width="190" height="48" rx="6" fill="none" stroke="#57606a" stroke-dasharray="5 4"/>
+  <text x="139" y="354" font-size="13" text-anchor="middle" fill="#57606a">main 머지 커밋</text>
+  <text x="139" y="372" font-size="12" text-anchor="middle" fill="#57606a">999ca854cbf7, 빌드 건너뜀</text>
+
+  <rect x="290" y="274" width="190" height="108" rx="6" fill="#dafbe1" fill-opacity="0.8" stroke="#1a7f37" stroke-width="2"/>
+  <text x="385" y="312" font-size="13" text-anchor="middle" fill="#1a7f37" font-weight="700">빌드 한 번</text>
+  <text x="385" y="332" font-size="12" text-anchor="middle" fill="#1a7f37">@sha256:b1782bce69c7</text>
+  <text x="385" y="352" font-size="12" text-anchor="middle" fill="#57606a">Artifact Registry에 보관</text>
+
+  <rect x="536" y="274" width="180" height="48" rx="6" fill="#ffffff" fill-opacity="0.6" stroke="#1a7f37"/>
+  <text x="626" y="294" font-size="13" text-anchor="middle" fill="#1f2328">staging</text>
+  <text x="626" y="312" font-size="12" text-anchor="middle" fill="#1a7f37">b1782bce69c7</text>
+  <rect x="536" y="334" width="180" height="48" rx="6" fill="#ffffff" fill-opacity="0.6" stroke="#1a7f37" stroke-width="2"/>
+  <text x="626" y="354" font-size="13" text-anchor="middle" fill="#1f2328" font-weight="700">production</text>
+  <text x="626" y="372" font-size="12" text-anchor="middle" fill="#1a7f37">b1782bce69c7 (같다)</text>
+
+  <g stroke="#57606a" stroke-width="2" fill="#57606a">
+    <line x1="234" y1="298" x2="282" y2="298"/><path d="M288 298 l-8 -5 v10 z" stroke="none"/>
+    <line x1="480" y1="298" x2="528" y2="298"/><path d="M534 298 l-8 -5 v10 z" stroke="none"/>
+  </g>
+  <g stroke="#1a7f37" stroke-width="2" fill="#1a7f37">
+    <line x1="480" y1="358" x2="528" y2="358"/><path d="M534 358 l-8 -5 v10 z" stroke="none"/>
+  </g>
+  <text x="507" y="400" font-size="12" text-anchor="middle" fill="#1a7f37">다이제스트로 승격</text>
+</svg>

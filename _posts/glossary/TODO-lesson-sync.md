@@ -63,6 +63,9 @@
 | 40 | 2026-12-02 | `github-actions-auto-deploy` (작업물 글 없음) |
 | 41 | 2026-12-03 | `ci-tests-and-staging` (작업물 글 없음) |
 | 42 | 2026-12-04 | `dockerfile-runtime-environment` (작업물 글 없음) |
+| 43 | 2026-12-07 | `image-digest-build-once-promote` (작업물 글 없음, 실습 기록은 리뷰 2절) |
+| 44 | 2026-12-08 | `zero-downtime-bluegreen-nginx` (작업물 글 없음) |
+| 45 | 2026-12-09 | `cloud-run-zero-downtime-deploy` (작업물 글 없음) |
 
 ## 참고 — 원본 정리 노트
 
