@@ -1,0 +1,60 @@
+<svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+  </defs>
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">머지 한 번으로 무중단: 직접 해 보기가 끝났을 때의 흐름</text>
+
+  <!-- group labels -->
+  <text x="164" y="64" font-size="14" font-weight="700" fill="#bc4c00" text-anchor="middle">사람이 하는 일</text>
+  <line x1="24" y1="72" x2="304" y2="72" stroke="#bc4c00"/>
+  <text x="520" y="64" font-size="14" font-weight="700" fill="#0969da" text-anchor="middle">워크플로가 하는 일</text>
+  <line x1="304" y1="72" x2="736" y2="72" stroke="#0969da"/>
+
+  <!-- boxes: w=128 gap=18 -->
+  <rect x="24" y="90" width="128" height="72" rx="8" fill="#fff1e5" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="88" y="122" font-size="14" font-weight="700" fill="#1f2328" text-anchor="middle">① PR 머지</text>
+  <text x="88" y="144" font-size="13" fill="#57606a" text-anchor="middle">main에</text>
+
+  <rect x="170" y="90" width="128" height="72" rx="8" fill="#fff1e5" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="234" y="122" font-size="14" font-weight="700" fill="#1f2328" text-anchor="middle">② 배포 승인</text>
+  <text x="234" y="144" font-size="13" fill="#57606a" text-anchor="middle">production</text>
+
+  <rect x="316" y="90" width="128" height="72" rx="8" fill="#ddf4ff" fill-opacity="0.45" stroke="#0969da"/>
+  <text x="380" y="122" font-size="14" font-weight="700" fill="#1f2328" text-anchor="middle">③ 0% 배포</text>
+  <text x="380" y="144" font-size="13" fill="#57606a" text-anchor="middle">새 리비전 + 태그</text>
+
+  <rect x="462" y="90" width="128" height="72" rx="8" fill="#ddf4ff" fill-opacity="0.45" stroke="#0969da"/>
+  <text x="526" y="116" font-size="14" font-weight="700" fill="#1f2328" text-anchor="middle">④ 스모크 테스트</text>
+  <text x="526" y="136" font-size="13" fill="#57606a" text-anchor="middle">태그 URL로</text>
+  <text x="526" y="154" font-size="13" fill="#57606a" text-anchor="middle">상태·커밋 확인</text>
+
+  <rect x="608" y="90" width="128" height="72" rx="8" fill="#dafbe1" fill-opacity="0.45" stroke="#1a7f37"/>
+  <text x="672" y="122" font-size="14" font-weight="700" fill="#1f2328" text-anchor="middle">⑤ 전환</text>
+  <text x="672" y="144" font-size="13" fill="#57606a" text-anchor="middle">새 리비전 100%</text>
+
+  <line x1="152" y1="126" x2="168" y2="126" stroke="#57606a" stroke-width="2" marker-end="url(#ak)"/>
+  <line x1="298" y1="126" x2="314" y2="126" stroke="#57606a" stroke-width="2" marker-end="url(#ak)"/>
+  <line x1="444" y1="126" x2="460" y2="126" stroke="#57606a" stroke-width="2" marker-end="url(#ak)"/>
+  <line x1="590" y1="126" x2="606" y2="126" stroke="#57606a" stroke-width="2" marker-end="url(#ak)"/>
+
+  <!-- failure branch -->
+  <line x1="526" y1="162" x2="526" y2="206" stroke="#cf222e" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="536" y="190" font-size="13" fill="#cf222e">실패하면</text>
+  <rect x="400" y="210" width="336" height="76" rx="8" fill="#ffebe9" fill-opacity="0.6" stroke="#cf222e"/>
+  <text x="416" y="236" font-size="14" font-weight="700" fill="#cf222e">여기서 멈춘다</text>
+  <text x="416" y="258" font-size="13" fill="#1f2328">⑤ 전환은 건너뛰고 워크플로는 실패로 끝난다</text>
+  <text x="416" y="278" font-size="13" fill="#1f2328">서비스 주소는 계속 옛 리비전이 답한다</text>
+
+  <!-- proof note -->
+  <rect x="24" y="210" width="358" height="76" rx="8" fill="none" stroke="#57606a" stroke-dasharray="5 4"/>
+  <text x="40" y="236" font-size="14" font-weight="700" fill="#1f2328">무중단 증명</text>
+  <text x="40" y="258" font-size="13" fill="#1f2328">승인 직전에 요청 확인 스크립트를 켜 두고</text>
+  <text x="40" y="278" font-size="13" fill="#1f2328">전환이 끝날 때까지 실패 0건인지 센다</text>
+
+  <!-- rollback -->
+  <rect x="24" y="306" width="712" height="88" rx="8" fill="#fff8c5" fill-opacity="0.6" stroke="#9a6700"/>
+  <text x="40" y="334" font-size="14" font-weight="700" fill="#1f2328">원클릭 롤백 (따로 된 워크플로)</text>
+  <text x="40" y="356" font-size="13" fill="#1f2328">Actions 탭 → Run workflow 버튼 → 옛 리비전에 트래픽 100% → /version 출력</text>
+  <text x="40" y="378" font-size="13" fill="#57606a">정할 것: 옛 리비전 이름을 입력받을지 찾을지, 옮기기 전 /health 확인, production 승인 여부</text>
+</svg>

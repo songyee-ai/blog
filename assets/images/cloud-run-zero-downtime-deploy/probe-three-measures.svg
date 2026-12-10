@@ -1,0 +1,51 @@
+<svg viewBox="0 0 760 440" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">측정 세 번: 누가 답했고, 언제 실패했나</text>
+  <text x="24" y="52" font-size="13" fill="#57606a">자료가 말한 기대 결과를 그린 개념도다. 막대 길이는 대략의 시간 흐름이고 내 측정값이 아니다</text>
+
+  <!-- legend -->
+  <rect x="24" y="72" width="16" height="12" rx="2" fill="#0969da" fill-opacity="0.35" stroke="#0969da"/>
+  <text x="46" y="83" font-size="13" fill="#1f2328">옛 리비전이 답함</text>
+  <rect x="180" y="72" width="16" height="12" rx="2" fill="#1a7f37" fill-opacity="0.35" stroke="#1a7f37"/>
+  <text x="202" y="83" font-size="13" fill="#1f2328">새 리비전이 답함</text>
+  <rect x="336" y="72" width="16" height="12" rx="2" fill="#cf222e" fill-opacity="0.35" stroke="#cf222e"/>
+  <text x="358" y="83" font-size="13" fill="#1f2328">503 실패 (사용자가 오류를 봄)</text>
+
+  <!-- markers -->
+  <line x1="290" y1="108" x2="290" y2="152" stroke="#57606a" stroke-dasharray="4 4"/>
+  <line x1="290" y1="198" x2="290" y2="242" stroke="#57606a" stroke-dasharray="4 4"/>
+  <line x1="290" y1="288" x2="290" y2="332" stroke="#57606a" stroke-dasharray="4 4"/>
+  <line x1="290" y1="376" x2="290" y2="390" stroke="#57606a" stroke-dasharray="4 4"/>
+  <line x1="470" y1="198" x2="470" y2="242" stroke="#57606a" stroke-dasharray="4 4"/>
+  <line x1="470" y1="288" x2="470" y2="332" stroke="#57606a" stroke-dasharray="4 4"/>
+  <line x1="470" y1="376" x2="470" y2="390" stroke="#57606a" stroke-dasharray="4 4"/>
+  <text x="290" y="404" font-size="13" fill="#57606a" text-anchor="middle">포트 열림</text>
+  <text x="470" y="404" font-size="13" fill="#57606a" text-anchor="middle">앱 준비 끝 (측정2·3 기준)</text>
+  <text x="200" y="404" font-size="13" fill="#57606a" text-anchor="middle">배포 시작</text>
+  <text x="380" y="426" font-size="13" fill="#57606a" text-anchor="middle">← 30초 →</text>
+
+  <!-- row 1 -->
+  <text x="24" y="132" font-size="14" font-weight="700" fill="#1f2328">측정1</text>
+  <text x="24" y="152" font-size="13" fill="#57606a">기본 배포</text>
+  <rect x="200" y="116" width="90" height="30" rx="4" fill="#0969da" fill-opacity="0.35" stroke="#0969da"/>
+  <rect x="290" y="116" width="446" height="30" rx="4" fill="#1a7f37" fill-opacity="0.35" stroke="#1a7f37"/>
+  <text x="200" y="168" font-size="13" fill="#1f2328">포트가 열리자 넘어가고, 앱도 바로 준비돼 있다 → 실패 0건이거나 아주 적다</text>
+
+  <!-- row 2 -->
+  <text x="24" y="222" font-size="14" font-weight="700" fill="#cf222e">측정2</text>
+  <text x="24" y="242" font-size="13" fill="#57606a">시작 지연 30초</text>
+  <text x="24" y="260" font-size="13" fill="#57606a">+ 기본 프로브</text>
+  <rect x="200" y="206" width="90" height="30" rx="4" fill="#0969da" fill-opacity="0.35" stroke="#0969da"/>
+  <rect x="290" y="206" width="180" height="30" rx="4" fill="#cf222e" fill-opacity="0.35" stroke="#cf222e"/>
+  <text x="380" y="226" font-size="13" font-weight="700" fill="#cf222e" text-anchor="middle">503</text>
+  <rect x="470" y="206" width="266" height="30" rx="4" fill="#1a7f37" fill-opacity="0.35" stroke="#1a7f37"/>
+  <text x="200" y="258" font-size="13" fill="#1f2328">포트만 보고 넘어가서 30초 가까이 실패. 그래도 배포 명령은 성공으로 끝난다</text>
+
+  <!-- row 3 -->
+  <text x="24" y="312" font-size="14" font-weight="700" fill="#1a7f37">측정3</text>
+  <text x="24" y="332" font-size="13" fill="#57606a">시작 지연 30초</text>
+  <text x="24" y="350" font-size="13" fill="#57606a">+ /health 프로브</text>
+  <rect x="200" y="296" width="270" height="30" rx="4" fill="#0969da" fill-opacity="0.35" stroke="#0969da"/>
+  <rect x="470" y="296" width="266" height="30" rx="4" fill="#1a7f37" fill-opacity="0.35" stroke="#1a7f37"/>
+  <text x="200" y="348" font-size="13" fill="#1f2328">준비될 때까지 옛 리비전이 계속 답한다 → 실패 0건,</text>
+  <text x="200" y="366" font-size="13" fill="#1f2328">대신 배포 명령이 30초쯤 늦게 끝난다</text>
+</svg>
