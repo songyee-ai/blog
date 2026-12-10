@@ -1,0 +1,63 @@
+<svg viewBox="0 0 760 450" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0969da"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1a7f37"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">컨테이너 세 개, 갈 곳은 upstream 한 줄이 정한다</text>
+  <text x="24" y="52" font-size="13" fill="#57606a">자료의 로컬 블루그린 구성. 바깥에서 들어오는 문은 Nginx 하나뿐이다</text>
+
+  <!-- my computer -->
+  <rect x="24" y="150" width="150" height="104" rx="10" fill="#f6f8fa" fill-opacity="0.6" stroke="#57606a"/>
+  <text x="40" y="176" font-size="14" font-weight="700" fill="#1f2328">내 컴퓨터</text>
+  <text x="40" y="200" font-size="13" fill="#1f2328">브라우저,</text>
+  <text x="40" y="218" font-size="13" fill="#1f2328">요청 확인 스크립트</text>
+  <text x="40" y="240" font-size="13" fill="#57606a">localhost:8080</text>
+
+  <!-- network -->
+  <rect x="200" y="70" width="536" height="268" rx="12" fill="none" stroke="#57606a" stroke-dasharray="6 4"/>
+  <text x="216" y="94" font-size="13" fill="#57606a">Docker 네트워크 bg-lab (서로 이름으로 찾는다)</text>
+
+  <line x1="174" y1="202" x2="226" y2="202" stroke="#57606a" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- nginx -->
+  <rect x="228" y="120" width="226" height="168" rx="10" fill="#fff1e5" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="244" y="146" font-size="15" font-weight="700" fill="#bc4c00">bg-nginx</text>
+  <text x="244" y="168" font-size="13" fill="#57606a">-p 8080:80 (포트는 여기만)</text>
+  <rect x="244" y="182" width="194" height="90" rx="6" fill="#ffffff" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="256" y="204" font-size="13" font-family="Consolas,monospace" fill="#1f2328">upstream active_app {</text>
+  <text x="268" y="226" font-size="13" font-family="Consolas,monospace" fill="#1f2328">zone ... 64k;</text>
+  <text x="268" y="248" font-size="13" font-family="Consolas,monospace" font-weight="700" fill="#bc4c00">server blue:8080;</text>
+  <text x="256" y="266" font-size="13" font-family="Consolas,monospace" fill="#1f2328">}</text>
+
+  <!-- blue -->
+  <rect x="530" y="108" width="190" height="88" rx="10" fill="#ddf4ff" fill-opacity="0.5" stroke="#0969da" stroke-width="2"/>
+  <text x="546" y="134" font-size="15" font-weight="700" fill="#0969da">blue</text>
+  <text x="546" y="156" font-size="13" fill="#1f2328">BANNER=BLUE</text>
+  <text x="546" y="176" font-size="13" fill="#1f2328">K_REVISION=blue</text>
+
+  <!-- green -->
+  <rect x="530" y="222" width="190" height="88" rx="10" fill="#dafbe1" fill-opacity="0.5" stroke="#1a7f37" stroke-width="2"/>
+  <text x="546" y="248" font-size="15" font-weight="700" fill="#1a7f37">green</text>
+  <text x="546" y="270" font-size="13" fill="#1f2328">BANNER=GREEN</text>
+  <text x="546" y="290" font-size="13" fill="#1f2328">K_REVISION=green</text>
+
+  <line x1="454" y1="180" x2="526" y2="156" stroke="#0969da" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <text x="466" y="160" font-size="13" font-weight="700" fill="#0969da">지금</text>
+  <line x1="454" y1="232" x2="526" y2="260" stroke="#1a7f37" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrG)"/>
+  <text x="466" y="292" font-size="13" fill="#1a7f37">reload 뒤</text>
+
+  <text x="546" y="328" font-size="13" fill="#57606a">둘 다 같은 이미지, 포트 안 엶</text>
+
+  <!-- bottom note -->
+  <rect x="24" y="356" width="712" height="80" rx="8" fill="#fff8c5" fill-opacity="0.7" stroke="#9a6700"/>
+  <text x="40" y="380" font-size="14" font-weight="700" fill="#9a6700">전환: server blue:8080; 을 server green:8080; 으로 고친다</text>
+  <text x="40" y="402" font-size="13" fill="#1f2328">그다음 nginx -t 로 문법을 검사하고, 통과하면 nginx -s reload</text>
+  <text x="40" y="424" font-size="13" fill="#1f2328">blue는 끄지 않고 둔다. 롤백은 같은 줄을 blue로 되돌리고 다시 reload하면 끝</text>
+</svg>

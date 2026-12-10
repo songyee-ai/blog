@@ -1,0 +1,46 @@
+<svg viewBox="0 0 760 440" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">멈춘 green 차례가 된 요청 하나, 연결 대기 시간에 따라</text>
+  <text x="24" y="52" font-size="13" fill="#57606a">요청 확인 스크립트는 2초 안에 답이 없으면 실패로 센다 (자료 설명을 시간 막대로 옮긴 것)</text>
+
+  <!-- axis -->
+  <line x1="220" y1="84" x2="700" y2="84" stroke="#57606a"/>
+  <line x1="220" y1="78" x2="220" y2="90" stroke="#57606a"/>
+  <line x1="380" y1="78" x2="380" y2="90" stroke="#57606a"/>
+  <line x1="540" y1="78" x2="540" y2="90" stroke="#57606a"/>
+  <line x1="700" y1="78" x2="700" y2="90" stroke="#57606a"/>
+  <text x="214" y="72" font-size="13" fill="#57606a">0초</text>
+  <text x="374" y="72" font-size="13" fill="#57606a">1초</text>
+  <text x="534" y="72" font-size="13" fill="#57606a">2초</text>
+  <text x="694" y="72" font-size="13" fill="#57606a">3초</text>
+  <line x1="540" y1="92" x2="540" y2="174" stroke="#cf222e" stroke-dasharray="4 4"/>
+  <line x1="540" y1="242" x2="540" y2="292" stroke="#cf222e" stroke-dasharray="4 4"/>
+  <text x="548" y="108" font-size="13" fill="#cf222e">스크립트가 포기하는 선</text>
+
+  <!-- row A -->
+  <text x="24" y="146" font-size="14" font-weight="700" fill="#bc4c00">기본값</text>
+  <text x="24" y="166" font-size="13" fill="#57606a">proxy_connect_timeout</text>
+  <text x="24" y="184" font-size="13" fill="#57606a">60초</text>
+  <rect x="220" y="134" width="320" height="34" rx="6" fill="#eaeef2" fill-opacity="0.8" stroke="#57606a" stroke-dasharray="5 3"/>
+  <text x="234" y="156" font-size="13" fill="#1f2328">green에 연결되길 계속 기다린다</text>
+  <rect x="540" y="134" width="150" height="34" rx="6" fill="#ffebe9" fill-opacity="0.8" stroke="#cf222e"/>
+  <text x="552" y="156" font-size="13" font-weight="700" fill="#cf222e">실패 (ReadTimeout)</text>
+  <text x="220" y="192" font-size="13" fill="#1f2328">스크립트가 먼저 끊은 것이라, Nginx는 green을 실패로 세지 않는다</text>
+  <text x="220" y="212" font-size="13" fill="#1f2328">자료: 멈춘 뒤 30~45초쯤 Host is unreachable 이 나야 green이 빠진다</text>
+
+  <!-- row B -->
+  <text x="24" y="262" font-size="14" font-weight="700" fill="#1a7f37">1초로 줄임</text>
+  <text x="24" y="282" font-size="13" fill="#57606a">proxy_connect_timeout</text>
+  <text x="24" y="300" font-size="13" fill="#57606a">1s</text>
+  <rect x="220" y="250" width="160" height="34" rx="6" fill="#eaeef2" fill-opacity="0.8" stroke="#57606a" stroke-dasharray="5 3"/>
+  <text x="232" y="272" font-size="13" fill="#1f2328">green 기다림</text>
+  <rect x="380" y="250" width="130" height="34" rx="6" fill="#ddf4ff" fill-opacity="0.8" stroke="#0969da"/>
+  <text x="392" y="272" font-size="13" font-weight="700" fill="#0969da">blue가 응답</text>
+  <text x="220" y="308" font-size="13" fill="#1f2328">1초 안에 연결이 안 되면 실패로 보고 blue로 다시 보낸다. 2초 안에 성공</text>
+
+  <!-- bottom note -->
+  <rect x="24" y="334" width="712" height="92" rx="8" fill="#fff8c5" fill-opacity="0.7" stroke="#9a6700"/>
+  <text x="40" y="358" font-size="14" font-weight="700" fill="#9a6700">1초로 줄여도 남는 값</text>
+  <text x="40" y="380" font-size="13" fill="#1f2328">green 차례였던 요청은 약 1초 늦게 답을 받는다. 빠진 green도 10초(fail_timeout)가 지나면</text>
+  <text x="40" y="400" font-size="13" fill="#1f2328">실제 요청 하나로 다시 찔러 보므로, 그 요청이 또 1초 늦는다. 너무 짧게 잡으면</text>
+  <text x="40" y="420" font-size="13" fill="#1f2328">잠깐 느렸을 뿐인 멀쩡한 서버까지 고장 난 것으로 볼 수 있다</text>
+</svg>
