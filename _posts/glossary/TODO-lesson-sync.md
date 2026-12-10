@@ -60,6 +60,9 @@
 | 37 | 2026-11-27 | `delivery-channel-and-fallback` (작업물 글 없음) |
 | 38 | 2026-11-30 | `first-deploy-cloud-run` (작업물 글 없음) |
 | 39 | 2026-12-01 | `run-ai-service-limits-logs` (작업물 글 없음) |
+| 40 | 2026-12-02 | `github-actions-auto-deploy` (작업물 글 없음) |
+| 41 | 2026-12-03 | `ci-tests-and-staging` (작업물 글 없음) |
+| 42 | 2026-12-04 | `dockerfile-runtime-environment` (작업물 글 없음) |
 
 ## 참고 — 원본 정리 노트
 

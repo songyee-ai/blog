@@ -1,0 +1,54 @@
+<svg viewBox="0 0 760 500" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">키 파일 없이 배포 권한을 빌리는 순서</text>
+  <text x="24" y="52" font-size="13" fill="#57606a">배포할 때마다 이 순서가 처음부터 다시 돈다. 오래 남는 키는 어디에도 저장하지 않는다</text>
+
+  <!-- step 1: runner gets OIDC token -->
+  <rect x="24" y="72" width="480" height="70" rx="8" fill="#dafbe1" fill-opacity="0.45" stroke="#1a7f37"/>
+  <text x="40" y="98" font-size="14" font-weight="700" fill="#1a7f37">1. 러너가 GitHub에서 OIDC 토큰을 받는다</text>
+  <text x="40" y="122" font-size="13" fill="#1f2328">GitHub이 '어느 저장소의 어느 워크플로'인지 적고 서명한 출입증</text>
+
+  <line x1="264" y1="142" x2="264" y2="166" stroke="#57606a" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- step 2: provider check -->
+  <rect x="24" y="168" width="480" height="84" rx="8" fill="#ddf4ff" fill-opacity="0.45" stroke="#0969da"/>
+  <text x="40" y="194" font-size="14" font-weight="700" fill="#0969da">2. 공급자 friend-agent-repo에 내민다</text>
+  <text x="40" y="218" font-size="13" fill="#1f2328">통과하면 Google Cloud 안에서 쓰는 연동 토큰으로 바꿔 준다</text>
+  <text x="40" y="238" font-size="13" fill="#57606a">공급자는 풀 github 안에 있는 규칙이다</text>
+
+  <rect x="524" y="168" width="212" height="84" rx="8" fill="#fff1e5" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="540" y="194" font-size="14" font-weight="700" fill="#bc4c00">검사 ① 들어와도 되나</text>
+  <text x="540" y="216" font-size="13" fill="#1f2328">GitHub이 서명했나</text>
+  <text x="540" y="236" font-size="13" fill="#1f2328">저장소가 내 저장소인가</text>
+
+  <line x1="264" y1="252" x2="264" y2="276" stroke="#57606a" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- step 3: impersonate -->
+  <rect x="24" y="278" width="480" height="84" rx="8" fill="#ddf4ff" fill-opacity="0.45" stroke="#0969da"/>
+  <text x="40" y="304" font-size="14" font-weight="700" fill="#0969da">3. github-deployer로 행동하겠다고 요청한다</text>
+  <text x="40" y="328" font-size="13" fill="#1f2328">통과하면 1시간 동안 쓰는 액세스 토큰을 받는다</text>
+  <text x="40" y="348" font-size="13" fill="#57606a">다른 계정의 권한을 잠시 빌리는 것을 '가장'이라고 한다</text>
+
+  <rect x="524" y="278" width="212" height="84" rx="8" fill="#fff1e5" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="540" y="304" font-size="14" font-weight="700" fill="#bc4c00">검사 ② 이 계정을 쓰나</text>
+  <text x="540" y="326" font-size="13" fill="#1f2328">내 저장소에서 온 신원에게</text>
+  <text x="540" y="346" font-size="13" fill="#1f2328">권한 연결이 있나</text>
+
+  <line x1="264" y1="362" x2="264" y2="386" stroke="#57606a" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- step 4: deploy -->
+  <rect x="24" y="388" width="480" height="70" rx="8" fill="#dafbe1" fill-opacity="0.45" stroke="#1a7f37"/>
+  <text x="40" y="414" font-size="14" font-weight="700" fill="#1a7f37">4. Cloud Run에 배포한다</text>
+  <text x="40" y="438" font-size="13" fill="#1f2328">github-deployer에 준 역할만큼만 할 수 있다</text>
+
+  <!-- rejected branch -->
+  <rect x="524" y="388" width="212" height="70" rx="8" fill="#f6f8fa" stroke="#8c959f" stroke-dasharray="5 4"/>
+  <text x="540" y="414" font-size="13" font-weight="700" fill="#cf222e">다른 저장소의 토큰은</text>
+  <text x="540" y="436" font-size="13" fill="#1f2328">검사 ①에서 거절된다</text>
+
+  <text x="24" y="486" font-size="13" fill="#57606a">내 저장소 이름이 검사 ①(공급자 조건)과 검사 ②(권한 연결) 두 곳에 들어가고, 대소문자까지 같아야 한다</text>
+</svg>

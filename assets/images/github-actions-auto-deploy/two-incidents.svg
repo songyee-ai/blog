@@ -1,0 +1,46 @@
+<svg viewBox="0 0 760 470" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">잘못된 변경 두 개: 어디에서 걸리고, 어디까지 나가나</text>
+  <text x="24" y="52" font-size="13" fill="#57606a">자료의 사고 실습 두 개를 나란히 놓았다. 내 실행 기록은 아니다</text>
+
+  <!-- column headers -->
+  <rect x="200" y="68" width="260" height="58" rx="8" fill="#ddf4ff" fill-opacity="0.45" stroke="#0969da"/>
+  <text x="216" y="92" font-size="14" font-weight="700" fill="#0969da">A. 키 환경 변수 이름 바꾸기</text>
+  <text x="216" y="114" font-size="13" fill="#57606a">앱이 아예 켜지지 않는 변경</text>
+  <rect x="476" y="68" width="260" height="58" rx="8" fill="#fff1e5" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="492" y="92" font-size="14" font-weight="700" fill="#bc4c00">B. 약속 시각에서 시간대 빼기</text>
+  <text x="492" y="114" font-size="13" fill="#57606a">켜지기는 하지만 틀린 변경</text>
+
+  <!-- rows -->
+  <g font-size="13">
+    <text x="24" y="160" font-weight="700" fill="#57606a">자료의 로컬 환경</text>
+    <text x="216" y="160" fill="#1f2328">.env 이름도 바꾸면 잘 돈다</text>
+    <text x="492" y="160" fill="#1f2328">08:00으로 제대로 저장된다</text>
+    <line x1="24" y1="176" x2="736" y2="176" stroke="#d0d7de"/>
+
+    <text x="24" y="204" font-weight="700" fill="#57606a">Actions 실행</text>
+    <text x="216" y="204" fill="#cf222e">배포 단계에서 빨간 X</text>
+    <text x="492" y="204" fill="#1a7f37">초록 체크</text>
+    <line x1="24" y1="220" x2="736" y2="220" stroke="#d0d7de"/>
+
+    <text x="24" y="248" font-weight="700" fill="#57606a">새 리비전</text>
+    <text x="216" y="248" fill="#1f2328">스타트업 프로브 통과 못 함</text>
+    <text x="216" y="268" fill="#1f2328">트래픽 0%, 이전 리비전이 100%</text>
+    <text x="492" y="248" fill="#1f2328">검사를 통과해 트래픽 100%</text>
+    <line x1="24" y1="284" x2="736" y2="284" stroke="#d0d7de"/>
+
+    <text x="24" y="312" font-weight="700" fill="#57606a">사용자 화면</text>
+    <text x="216" y="312" fill="#1f2328">아무 일 없다는 듯 답한다</text>
+    <text x="492" y="312" fill="#1f2328">'아침 8시' 약속이 17:00으로</text>
+    <text x="492" y="332" fill="#1f2328">저장된다 (9시간 늦은 알림)</text>
+    <line x1="24" y1="348" x2="736" y2="348" stroke="#d0d7de"/>
+
+    <text x="24" y="376" font-weight="700" fill="#57606a">남은 문제</text>
+    <text x="216" y="376" fill="#1f2328">main에 켜지지 않는 코드가 있어</text>
+    <text x="216" y="396" fill="#1f2328">다음 배포도 똑같이 실패한다</text>
+    <text x="492" y="376" fill="#1f2328">틀린 동작이 이미 사용자에게</text>
+    <text x="492" y="396" fill="#1f2328">나가 있다</text>
+  </g>
+
+  <rect x="24" y="414" width="712" height="42" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="40" y="440" font-size="13" fill="#1f2328">되돌리는 법은 둘 다 같다: 머지된 PR의 Revert로 반대 변경 PR을 만들어 머지한다</text>
+</svg>
