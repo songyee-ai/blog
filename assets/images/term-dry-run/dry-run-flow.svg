@@ -1,0 +1,36 @@
+<svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#57606a">정리 정책: 스티커부터 붙여 보고, 목록이 맞으면 그때 지운다</text>
+
+  <g font-size="13">
+    <rect x="24" y="56" width="216" height="170" rx="10" fill="#ddf4ff" fill-opacity="0.5" stroke="#0969da" stroke-width="1.5"/>
+    <text x="40" y="84" font-size="15" font-weight="700" fill="#0969da">1. --dry-run 으로 걸기</text>
+    <text x="40" y="116" fill="#57606a">지우기 규칙 + 남기기 규칙</text>
+    <text x="40" y="138" fill="#57606a">을 함께 담은 정책 파일</text>
+    <text x="40" y="176" fill="#0969da">이미지는 하나도</text>
+    <text x="40" y="196" fill="#0969da">지워지지 않는다</text>
+
+    <line x1="242" y1="141" x2="270" y2="141" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
+
+    <rect x="272" y="56" width="216" height="170" rx="10" fill="#fff1e5" fill-opacity="0.5" stroke="#bc4c00" stroke-width="1.5"/>
+    <text x="288" y="84" font-size="15" font-weight="700" fill="#bc4c00">2. 하루쯤 뒤 기록 읽기</text>
+    <text x="288" y="116" fill="#57606a">감사 로그에 지워질 이미지의</text>
+    <text x="288" y="138" fill="#57606a">다이제스트가 찍힌다</text>
+    <text x="288" y="176" fill="#bc4c00">지금 production 이미지,</text>
+    <text x="288" y="196" fill="#bc4c00">바로 전 이미지는 목록에 없나?</text>
+
+    <line x1="490" y1="141" x2="518" y2="141" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
+
+    <rect x="520" y="56" width="216" height="170" rx="10" fill="#dafbe1" fill-opacity="0.5" stroke="#1a7f37" stroke-width="1.5"/>
+    <text x="536" y="84" font-size="15" font-weight="700" fill="#1a7f37">3. --no-dry-run 적용</text>
+    <text x="536" y="116" fill="#57606a">목록이 예상과 같을 때만</text>
+    <text x="536" y="138" fill="#57606a">같은 명령을 바꿔 다시 실행</text>
+    <text x="536" y="176" fill="#1a7f37">이때부터 실제로</text>
+    <text x="536" y="196" fill="#1a7f37">지워진다</text>
+
+    <path d="M380,228 L380,280 L132,280 L132,232" fill="none" stroke="#bc4c00" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#a)"/>
+    <text x="256" y="304" text-anchor="middle" fill="#bc4c00">목록에 남겨야 할 이미지가 있으면 남기는 개수를 늘려 다시 건다</text>
+  </g>
+</svg>

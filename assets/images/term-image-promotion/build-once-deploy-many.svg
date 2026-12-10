@@ -1,0 +1,52 @@
+<svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+  </defs>
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#57606a">환경마다 다시 만들기 vs 한 번 만들어 승격하기</text>
+
+  <!-- top row -->
+  <text x="24" y="66" font-size="14" font-weight="700" fill="#bc4c00">전: 브랜치마다 이미지를 새로 만든다</text>
+  <g font-size="13">
+    <rect x="24" y="80" width="150" height="52" rx="8" fill="#fff1e5" fill-opacity="0.5" stroke="#bc4c00"/>
+    <text x="99" y="102" text-anchor="middle" fill="#bc4c00">staging 머지</text>
+    <text x="99" y="121" text-anchor="middle" fill="#57606a">이미지 만들기</text>
+    <rect x="24" y="146" width="150" height="52" rx="8" fill="#fff1e5" fill-opacity="0.5" stroke="#bc4c00"/>
+    <text x="99" y="168" text-anchor="middle" fill="#bc4c00">main 머지</text>
+    <text x="99" y="187" text-anchor="middle" fill="#57606a">이미지 또 만들기</text>
+    <line x1="176" y1="106" x2="284" y2="106" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
+    <line x1="176" y1="172" x2="284" y2="172" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
+    <rect x="290" y="80" width="200" height="52" rx="8" fill="none" stroke="#57606a"/>
+    <text x="390" y="102" text-anchor="middle" fill="#57606a">staging 서비스</text>
+    <text x="390" y="121" text-anchor="middle" fill="#bc4c00">다이제스트 A</text>
+    <rect x="290" y="146" width="200" height="52" rx="8" fill="none" stroke="#57606a"/>
+    <text x="390" y="168" text-anchor="middle" fill="#57606a">production 서비스</text>
+    <text x="390" y="187" text-anchor="middle" fill="#bc4c00">다이제스트 B</text>
+    <text x="510" y="132" fill="#bc4c00">A ≠ B</text>
+    <text x="510" y="152" fill="#57606a">staging에서 본 이미지와</text>
+    <text x="510" y="171" fill="#57606a">사용자가 받는 이미지가 다르다</text>
+  </g>
+
+  <line x1="24" y1="220" x2="736" y2="220" stroke="#57606a" stroke-opacity="0.4" stroke-dasharray="4 4"/>
+
+  <!-- bottom row -->
+  <text x="24" y="254" font-size="14" font-weight="700" fill="#1a7f37">후: staging에서만 만들고, production은 그대로 받는다</text>
+  <g font-size="13">
+    <rect x="24" y="268" width="150" height="52" rx="8" fill="#dafbe1" fill-opacity="0.5" stroke="#1a7f37"/>
+    <text x="99" y="290" text-anchor="middle" fill="#1a7f37">staging 머지</text>
+    <text x="99" y="309" text-anchor="middle" fill="#57606a">이미지 만들기</text>
+    <rect x="24" y="356" width="150" height="52" rx="8" fill="#dafbe1" fill-opacity="0.5" stroke="#1a7f37"/>
+    <text x="99" y="378" text-anchor="middle" fill="#1a7f37">main 머지</text>
+    <text x="99" y="397" text-anchor="middle" fill="#57606a">만들지 않음</text>
+    <line x1="176" y1="294" x2="284" y2="294" stroke="#57606a" stroke-width="1.5" marker-end="url(#a)"/>
+    <rect x="290" y="268" width="200" height="52" rx="8" fill="none" stroke="#57606a"/>
+    <text x="390" y="290" text-anchor="middle" fill="#57606a">staging 서비스</text>
+    <text x="390" y="309" text-anchor="middle" fill="#1a7f37">다이제스트 A</text>
+    <rect x="290" y="356" width="200" height="52" rx="8" fill="none" stroke="#57606a"/>
+    <text x="390" y="378" text-anchor="middle" fill="#57606a">production 서비스</text>
+    <text x="390" y="397" text-anchor="middle" fill="#1a7f37">다이제스트 A</text>
+    <path d="M390,322 L390,353" stroke="#1a7f37" stroke-width="2" marker-end="url(#a)"/>
+    <text x="510" y="330" fill="#1a7f37">@sha256 주소 그대로 승격</text>
+    <text x="510" y="352" fill="#57606a">staging에서 본 이미지가</text>
+    <text x="510" y="371" fill="#57606a">곧 사용자가 받는 이미지</text>
+  </g>
+</svg>
