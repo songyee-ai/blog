@@ -1,0 +1,53 @@
+<svg viewBox="0 0 760 450" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">이미지 하나, 컨테이너 여럿: 바깥 포트로 골라 들어간다</text>
+  <text x="24" y="52" font-size="13" fill="#57606a">자료의 포트 실습(web-a, web-b, web-c)을 옮겨 그렸다</text>
+
+  <!-- image -->
+  <rect x="24" y="96" width="190" height="150" rx="10" fill="#ddf4ff" fill-opacity="0.45" stroke="#0969da" stroke-width="2"/>
+  <text x="40" y="124" font-size="15" font-weight="700" fill="#0969da">이미지</text>
+  <text x="40" y="148" font-size="13" fill="#1f2328">python:3.13-</text>
+  <text x="40" y="166" font-size="13" fill="#1f2328">slim-bookworm</text>
+  <text x="40" y="196" font-size="13" fill="#57606a">한 번 만들면</text>
+  <text x="40" y="214" font-size="13" fill="#57606a">안이 바뀌지 않는 틀</text>
+
+  <!-- arrows image -> containers -->
+  <line x1="214" y1="150" x2="300" y2="112" stroke="#57606a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="214" y1="190" x2="300" y2="226" stroke="#57606a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="226" y="178" font-size="13" fill="#57606a">run</text>
+
+  <!-- containers -->
+  <rect x="304" y="76" width="200" height="74" rx="8" fill="#dafbe1" fill-opacity="0.6" stroke="#1a7f37"/>
+  <text x="320" y="102" font-size="14" font-weight="700" fill="#1a7f37">컨테이너 web-a</text>
+  <text x="320" y="126" font-size="13" fill="#1f2328">안쪽 포트 8000에서 대기</text>
+  <text x="320" y="143" font-size="12" fill="#57606a">자기 메모리·파일·네트워크</text>
+
+  <rect x="304" y="190" width="200" height="74" rx="8" fill="#dafbe1" fill-opacity="0.6" stroke="#1a7f37"/>
+  <text x="320" y="216" font-size="14" font-weight="700" fill="#1a7f37">컨테이너 web-b</text>
+  <text x="320" y="240" font-size="13" fill="#1f2328">안쪽 포트 8000에서 대기</text>
+  <text x="320" y="257" font-size="12" fill="#57606a">web-a와 번호가 같아도 괜찮다</text>
+
+  <!-- host ports -->
+  <rect x="592" y="88" width="144" height="50" rx="8" fill="#fff1e5" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="604" y="118" font-size="14" font-weight="700" fill="#bc4c00">localhost:9000</text>
+  <rect x="592" y="202" width="144" height="50" rx="8" fill="#fff1e5" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="604" y="232" font-size="14" font-weight="700" fill="#bc4c00">localhost:9001</text>
+  <line x1="592" y1="113" x2="508" y2="113" stroke="#bc4c00" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="592" y1="227" x2="508" y2="227" stroke="#bc4c00" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="511" y="103" font-size="12" fill="#bc4c00">-p 9000:8000</text>
+  <text x="511" y="217" font-size="12" fill="#bc4c00">-p 9001:8000</text>
+
+  <!-- web-c fail -->
+  <rect x="304" y="290" width="432" height="44" rx="8" fill="none" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="320" y="317" font-size="13" fill="#cf222e">web-c를 -p 9000:8000으로 또 띄우면 port is already allocated</text>
+
+  <!-- cloud run mapping -->
+  <rect x="24" y="356" width="712" height="78" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+  <text x="40" y="382" font-size="14" font-weight="700" fill="#1f2328">Cloud Run 말로 바꾸면</text>
+  <text x="40" y="404" font-size="13" fill="#1f2328">리비전 = 이미지 + 설정(환경 변수, 요청 타임아웃 등),  인스턴스 = 그 리비전으로 실행 중인 컨테이너</text>
+  <text x="40" y="424" font-size="13" fill="#1f2328">포트 잇기는 Cloud Run이 대신 해 주고, 안쪽 포트 번호는 PORT 환경 변수(기본 8080)로 알려 준다</text>
+</svg>

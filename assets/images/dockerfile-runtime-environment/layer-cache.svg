@@ -1,0 +1,44 @@
+<svg viewBox="0 0 760 452" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">README.md 한 줄만 고치고 다시 빌드하면</text>
+  <text x="24" y="52" font-size="13" fill="#57606a">위에서부터 내려오다 처음 바뀐 줄부터 아래만 새로 만든다 (자료의 레이어 캐시 확인 순서)</text>
+
+  <text x="36" y="86" font-size="13" font-weight="700" fill="#57606a">Dockerfile 줄</text>
+  <text x="474" y="86" font-size="13" font-weight="700" fill="#57606a">다시 빌드할 때</text>
+
+  <!-- cached rows -->
+  <rect x="24" y="96" width="712" height="40" rx="6" fill="#dafbe1" fill-opacity="0.6" stroke="#1a7f37"/>
+  <text x="36" y="121" font-size="14" fill="#1f2328">FROM python:3.13-slim-bookworm</text>
+  <text x="474" y="121" font-size="14" font-weight="700" fill="#1a7f37">CACHED</text>
+  <text x="560" y="121" font-size="13" fill="#57606a">시작 바탕</text>
+
+  <rect x="24" y="142" width="712" height="40" rx="6" fill="#dafbe1" fill-opacity="0.6" stroke="#1a7f37"/>
+  <text x="36" y="167" font-size="14" fill="#1f2328">RUN apt-get install tesseract-ocr ...</text>
+  <text x="474" y="167" font-size="14" font-weight="700" fill="#1a7f37">CACHED</text>
+  <text x="560" y="167" font-size="13" fill="#57606a">오래 걸리는 설치</text>
+
+  <rect x="24" y="188" width="712" height="40" rx="6" fill="#dafbe1" fill-opacity="0.6" stroke="#1a7f37"/>
+  <text x="36" y="213" font-size="14" fill="#1f2328">WORKDIR /app</text>
+  <text x="474" y="213" font-size="14" font-weight="700" fill="#1a7f37">CACHED</text>
+
+  <rect x="24" y="234" width="712" height="40" rx="6" fill="#dafbe1" fill-opacity="0.6" stroke="#1a7f37"/>
+  <text x="36" y="259" font-size="14" fill="#1f2328">COPY requirements.txt . → RUN pip install</text>
+  <text x="474" y="259" font-size="14" font-weight="700" fill="#1a7f37">CACHED</text>
+  <text x="560" y="259" font-size="13" fill="#57606a">목록이 그대로라서</text>
+
+  <!-- change line -->
+  <line x1="24" y1="290" x2="736" y2="290" stroke="#cf222e" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="560" y="303" font-size="12" fill="#cf222e">여기서 처음 바뀌었다</text>
+
+  <!-- rebuilt rows -->
+  <rect x="24" y="314" width="712" height="40" rx="6" fill="#fff1e5" fill-opacity="0.7" stroke="#bc4c00"/>
+  <text x="36" y="339" font-size="14" fill="#1f2328">COPY . .</text>
+  <text x="474" y="339" font-size="14" font-weight="700" fill="#bc4c00">다시 만든다</text>
+  <text x="560" y="339" font-size="13" fill="#57606a">README.md가 바뀜</text>
+
+  <rect x="24" y="362" width="712" height="40" rx="6" fill="#fff1e5" fill-opacity="0.7" stroke="#bc4c00"/>
+  <text x="36" y="387" font-size="14" fill="#1f2328">RUN useradd → USER appuser → CMD</text>
+  <text x="474" y="387" font-size="14" font-weight="700" fill="#bc4c00">다시 만든다</text>
+  <text x="560" y="387" font-size="13" fill="#57606a">위가 바뀌었으니 아래도</text>
+
+  <text x="24" y="432" font-size="13" fill="#57606a">코드 전체를 맨 위에서 먼저 복사했다면, 코드 한 줄만 고쳐도 설치 단계를 매번 다시 했을 것이다</text>
+</svg>

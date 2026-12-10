@@ -1,0 +1,37 @@
+<svg viewBox="0 0 760 430" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">같은 코드, 다른 실행 환경: 무엇이 들어 있고 무엇이 빠졌나</text>
+  <text x="24" y="52" font-size="13" fill="#57606a">빌드팩은 저장소에 적힌 파일만 보고 이미지를 꾸린다</text>
+
+  <!-- left: local -->
+  <rect x="24" y="72" width="340" height="276" rx="10" fill="#ddf4ff" fill-opacity="0.45" stroke="#0969da"/>
+  <text x="44" y="102" font-size="15" font-weight="700" fill="#0969da">내 컴퓨터 (로컬 환경)</text>
+
+  <rect x="44" y="118" width="300" height="44" rx="6" fill="#ffffff" fill-opacity="0.6" stroke="#0969da"/>
+  <text x="60" y="145" font-size="14" fill="#1f2328">앱 코드 (app/ocr.py 포함)</text>
+  <rect x="44" y="170" width="300" height="44" rx="6" fill="#ffffff" fill-opacity="0.6" stroke="#0969da"/>
+  <text x="60" y="197" font-size="14" fill="#1f2328">라이브러리 (pytesseract 등)</text>
+  <rect x="44" y="222" width="300" height="44" rx="6" fill="#ffffff" fill-opacity="0.6" stroke="#0969da"/>
+  <text x="60" y="249" font-size="14" fill="#1f2328">Python</text>
+  <rect x="44" y="274" width="300" height="58" rx="6" fill="#dafbe1" fill-opacity="0.7" stroke="#1a7f37" stroke-width="2"/>
+  <text x="60" y="298" font-size="14" font-weight="700" fill="#1a7f37">tesseract + 한국어 데이터</text>
+  <text x="60" y="320" font-size="13" fill="#57606a">손으로 설치했다 (기록은 여기에만)</text>
+
+  <!-- right: buildpacks image -->
+  <rect x="396" y="72" width="340" height="276" rx="10" fill="#fff1e5" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="416" y="102" font-size="15" font-weight="700" fill="#bc4c00">빌드팩이 만든 staging 이미지</text>
+
+  <rect x="416" y="118" width="300" height="44" rx="6" fill="#ffffff" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="432" y="145" font-size="14" fill="#1f2328">앱 코드 (저장소에서 그대로)</text>
+  <rect x="416" y="170" width="300" height="44" rx="6" fill="#ffffff" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="432" y="197" font-size="14" fill="#1f2328">라이브러리 ← requirements.txt</text>
+  <rect x="416" y="222" width="300" height="44" rx="6" fill="#ffffff" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="432" y="249" font-size="14" fill="#1f2328">Python ← .python-version</text>
+  <rect x="416" y="274" width="300" height="58" rx="6" fill="none" stroke="#cf222e" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="432" y="298" font-size="14" font-weight="700" fill="#cf222e">tesseract 없음</text>
+  <text x="432" y="320" font-size="13" fill="#57606a">저장소 어디에도 적혀 있지 않았다</text>
+
+  <!-- bottom note -->
+  <rect x="24" y="364" width="712" height="50" rx="8" fill="#fff8c5" fill-opacity="0.7" stroke="#9a6700"/>
+  <text x="40" y="386" font-size="14" font-weight="700" fill="#9a6700">그래서 사진 요청이 오는 순간에만 실패한다</text>
+  <text x="40" y="404" font-size="13" fill="#1f2328">앱은 정상으로 켜지고 배포도 성공, 로그에는 tesseract를 찾지 못했다는 오류와 POST /api/ocr 500</text>
+</svg>
