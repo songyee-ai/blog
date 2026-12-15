@@ -66,6 +66,9 @@
 | 43 | 2026-12-07 | `image-digest-build-once-promote` (작업물 글 없음, 실습 기록은 리뷰 2절) |
 | 44 | 2026-12-08 | `zero-downtime-bluegreen-nginx` (작업물 글 없음) |
 | 45 | 2026-12-09 | `cloud-run-zero-downtime-deploy` (작업물 글 없음) |
+| 46 | 2026-12-11 | `langfuse-trace-agent-problems` (작업물 글 없음, 실습 기록은 리뷰 2절) |
+| 47 | 2026-12-14 | `langfuse-eval-dataset-ab-test` (작업물 글 없음) |
+| 48 | 2026-12-15 | `credit-ledger-toss-payment` (작업물 글 없음, 실습 기록은 리뷰 2절) |
 
 ## 참고 — 원본 정리 노트
 

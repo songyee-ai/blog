@@ -1,0 +1,41 @@
+<svg viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">가장 느린 트레이스 '내일 부산 미세먼지 어때?'의 시간 막대</text>
+  <text x="24" y="52" font-size="13" fill="#57606a">가로축은 트레이스가 시작된 뒤의 초. 막대 길이는 기록된 값 비율대로 그렸다</text>
+
+  <line x1="150" y1="66" x2="150" y2="300" stroke="#8c959f"/>
+
+  <text x="24" y="91" font-size="13" fill="#57606a">빈 구간</text>
+  <rect x="150" y="74" width="140" height="26" rx="4" fill="#8c959f" fill-opacity="0.15" stroke="#8c959f" stroke-dasharray="4 3"/>
+  <text x="220" y="92" font-size="13" fill="#1f2328" text-anchor="middle">3.10초</text>
+
+  <text x="24" y="129" font-size="13" fill="#0969da">choose-tools</text>
+  <rect x="290" y="112" width="112" height="26" rx="4" fill="#0969da" fill-opacity="0.25" stroke="#0969da"/>
+  <text x="346" y="130" font-size="13" fill="#1f2328" text-anchor="middle">2.48초</text>
+
+  <text x="24" y="167" font-size="13" fill="#1a7f37">도구: 날씨</text>
+  <rect x="402" y="150" width="59" height="26" rx="4" fill="#1a7f37" fill-opacity="0.25" stroke="#1a7f37"/>
+  <text x="431" y="168" font-size="13" fill="#1f2328" text-anchor="middle">1.30초</text>
+
+  <text x="24" y="205" font-size="13" fill="#1a7f37">도구: 미세먼지</text>
+  <rect x="461" y="188" width="59" height="26" rx="4" fill="#1a7f37" fill-opacity="0.25" stroke="#1a7f37"/>
+  <text x="490" y="206" font-size="13" fill="#1f2328" text-anchor="middle">1.30초</text>
+
+  <text x="24" y="243" font-size="13" fill="#0969da">reply</text>
+  <rect x="520" y="226" width="35" height="26" rx="4" fill="#0969da" fill-opacity="0.45" stroke="#0969da"/>
+  <rect x="555" y="226" width="60" height="26" rx="4" fill="#0969da" fill-opacity="0.12" stroke="#0969da"/>
+  <text x="585" y="243" font-size="12" fill="#57606a" text-anchor="middle">나머지 답</text>
+  <text x="372" y="244" font-size="13" fill="#1f2328">첫 글자까지 0.77초</text>
+
+  <text x="24" y="281" font-size="13" fill="#0969da">memory-update</text>
+  <rect x="615" y="264" width="105" height="26" rx="4" fill="#0969da" fill-opacity="0.25" stroke="#0969da"/>
+  <text x="667" y="282" font-size="13" fill="#1f2328" text-anchor="middle">2.33초</text>
+
+  <line x1="555" y1="66" x2="555" y2="340" stroke="#bc4c00" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="560" y="78" font-size="13" fill="#bc4c00">첫 글자가 화면에</text>
+
+  <!-- brackets -->
+  <path d="M150,316 L150,326 L555,326 L555,316" fill="none" stroke="#bc4c00" stroke-width="2"/>
+  <text x="352" y="346" font-size="14" font-weight="700" fill="#bc4c00" text-anchor="middle">사용자가 기다린 시간 8.95초</text>
+  <path d="M150,358 L150,368 L720,368 L720,358" fill="none" stroke="#57606a" stroke-width="2"/>
+  <text x="435" y="388" font-size="14" fill="#57606a" text-anchor="middle">트레이스 전체(Latency) 12.61초, memory-update는 답이 나온 뒤라 기다리지 않는다</text>
+</svg>

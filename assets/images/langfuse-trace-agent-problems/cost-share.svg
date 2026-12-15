@@ -1,0 +1,41 @@
+<svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">메시지 하나 = 모델 호출 세 번, 가장 큰 몫은 choose-tools</text>
+
+  <rect x="150" y="48" width="14" height="14" rx="3" fill="#0969da"/><text x="170" y="60" font-size="13" fill="#1f2328">choose-tools</text>
+  <rect x="280" y="48" width="14" height="14" rx="3" fill="#1a7f37"/><text x="300" y="60" font-size="13" fill="#1f2328">reply</text>
+  <rect x="360" y="48" width="14" height="14" rx="3" fill="#bc4c00"/><text x="380" y="60" font-size="13" fill="#1f2328">memory-update</text>
+
+  <text x="24" y="98" font-size="13" fill="#1f2328">가장 비싼 (부산)</text>
+  <rect x="150" y="80" width="204.6" height="28" rx="4" fill="#0969da" fill-opacity="0.85"/>
+  <text x="252" y="99" font-size="13" fill="#ffffff" text-anchor="middle">$0.000193</text>
+  <rect x="356.6" y="80" width="133.6" height="28" rx="4" fill="#1a7f37" fill-opacity="0.85"/>
+  <text x="423" y="99" font-size="13" fill="#ffffff" text-anchor="middle">$0.000126</text>
+  <rect x="492.2" y="80" width="104.9" height="28" rx="4" fill="#bc4c00" fill-opacity="0.85"/>
+  <text x="545" y="99" font-size="13" fill="#ffffff" text-anchor="middle">$0.000099</text>
+  <text x="607" y="99" font-size="13" font-weight="700" fill="#1f2328">합계 $0.000417</text>
+
+  <text x="24" y="146" font-size="13" fill="#1f2328">가장 싼 (점심)</text>
+  <rect x="150" y="128" width="166.4" height="28" rx="4" fill="#0969da" fill-opacity="0.85"/>
+  <text x="233" y="147" font-size="13" fill="#ffffff" text-anchor="middle">$0.000157</text>
+  <rect x="318.4" y="128" width="95.4" height="28" rx="4" fill="#1a7f37" fill-opacity="0.85"/>
+  <text x="366" y="147" font-size="13" fill="#ffffff" text-anchor="middle">$0.000090</text>
+  <rect x="415.8" y="128" width="91.2" height="28" rx="4" fill="#bc4c00" fill-opacity="0.85"/>
+  <text x="461" y="147" font-size="13" fill="#ffffff" text-anchor="middle">$0.000086</text>
+  <text x="517" y="147" font-size="13" font-weight="700" fill="#1f2328">합계 $0.000332</text>
+
+  <line x1="24" y1="176" x2="736" y2="176" stroke="#8c959f" stroke-dasharray="4 4"/>
+
+  <text x="24" y="210" font-size="13" fill="#1f2328">7턴 비용 비중</text>
+  <rect x="150" y="192" width="199" height="28" rx="4" fill="#0969da" fill-opacity="0.85"/>
+  <text x="249" y="211" font-size="13" fill="#ffffff" text-anchor="middle">약 45%</text>
+  <rect x="351" y="192" width="137" height="28" rx="4" fill="#1a7f37" fill-opacity="0.85"/>
+  <text x="419" y="211" font-size="13" fill="#ffffff" text-anchor="middle">약 31%</text>
+  <rect x="490" y="192" width="106" height="28" rx="4" fill="#bc4c00" fill-opacity="0.85"/>
+  <text x="543" y="211" font-size="13" fill="#ffffff" text-anchor="middle">약 24%</text>
+
+  <rect x="24" y="244" width="712" height="100" rx="8" fill="#ddf4ff" fill-opacity="0.35" stroke="#0969da"/>
+  <text x="40" y="270" font-size="13" fill="#1f2328">자료는 비싼 트레이스와 싼 트레이스의 차이가 reply 입력에서 가장 큰 경우가 많다고 했다</text>
+  <text x="40" y="292" font-size="13" fill="#1f2328">내 기록: 두 트레이스의 차이도 reply 입력(+231토큰)에서 가장 컸다</text>
+  <text x="40" y="314" font-size="13" fill="#1f2328">다만 비용에서 가장 큰 몫은 choose-tools. 도구 설명이 든 라우터 지시문이 매번 약 900토큰이다</text>
+  <text x="40" y="334" font-size="12" fill="#57606a">7턴 총비용 약 $0.00266, 메시지 한 건 평균 약 $0.00038 (메시지 7개로 낸 추정치)</text>
+</svg>
