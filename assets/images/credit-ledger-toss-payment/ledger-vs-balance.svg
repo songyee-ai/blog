@@ -1,0 +1,49 @@
+<svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">잔액 칸 하나 vs 원장: 같은 사용자의 크레딧 99개</text>
+
+  <!-- left panel -->
+  <rect x="24" y="52" width="256" height="340" rx="10" fill="#fff1e5" fill-opacity="0.45" stroke="#bc4c00"/>
+  <text x="152" y="82" font-size="15" font-weight="700" fill="#bc4c00" text-anchor="middle">잔액 칸 하나를 고쳐 쓰기</text>
+  <rect x="72" y="100" width="160" height="150" rx="8" fill="none" stroke="#8c959f"/>
+  <text x="152" y="124" font-size="13" fill="#57606a" text-anchor="middle">credits 칸</text>
+  <text x="152" y="152" font-size="15" fill="#8c959f" text-anchor="middle">30</text>
+  <line x1="138" y1="147" x2="166" y2="147" stroke="#8c959f" stroke-width="2"/>
+  <text x="152" y="178" font-size="15" fill="#8c959f" text-anchor="middle">0</text>
+  <line x1="142" y1="173" x2="162" y2="173" stroke="#8c959f" stroke-width="2"/>
+  <text x="152" y="204" font-size="15" fill="#8c959f" text-anchor="middle">100</text>
+  <line x1="134" y1="199" x2="170" y2="199" stroke="#8c959f" stroke-width="2"/>
+  <text x="152" y="236" font-size="20" font-weight="700" fill="#bc4c00" text-anchor="middle">99</text>
+  <text x="152" y="282" font-size="13" fill="#57606a" text-anchor="middle">지금 숫자만 남는다</text>
+  <text x="152" y="304" font-size="13" fill="#57606a" text-anchor="middle">왜 99가 됐는지는 모른다</text>
+  <text x="152" y="336" font-size="13" fill="#57606a" text-anchor="middle">두 요청이 같은 값을 읽고</text>
+  <text x="152" y="356" font-size="13" fill="#57606a" text-anchor="middle">고치면 한쪽 변경이 사라진다</text>
+
+  <!-- right panel -->
+  <rect x="304" y="52" width="432" height="340" rx="10" fill="#ddf4ff" fill-opacity="0.35" stroke="#0969da"/>
+  <text x="520" y="82" font-size="15" font-weight="700" fill="#0969da" text-anchor="middle">원장 credit_ledger에 한 줄씩 쌓기</text>
+
+  <text x="330" y="114" font-size="13" font-weight="700" fill="#57606a">이유</text>
+  <text x="478" y="114" font-size="13" font-weight="700" fill="#57606a" text-anchor="end">변화</text>
+  <text x="510" y="114" font-size="13" font-weight="700" fill="#57606a">참조 (유일)</text>
+  <line x1="322" y1="124" x2="718" y2="124" stroke="#8c959f"/>
+
+  <text x="330" y="150" font-size="14" fill="#1f2328">signup</text>
+  <text x="478" y="150" font-size="14" font-weight="700" fill="#1a7f37" text-anchor="end">+30</text>
+  <text x="510" y="150" font-size="13" fill="#57606a">signup:사용자ID</text>
+  <text x="330" y="180" font-size="14" fill="#1f2328">test-adjust</text>
+  <text x="478" y="180" font-size="14" font-weight="700" fill="#cf222e" text-anchor="end">−30</text>
+  <text x="510" y="180" font-size="13" fill="#57606a">시험용 조정 줄</text>
+  <text x="330" y="210" font-size="14" fill="#1f2328">purchase</text>
+  <text x="478" y="210" font-size="14" font-weight="700" fill="#1a7f37" text-anchor="end">+100</text>
+  <text x="510" y="210" font-size="13" fill="#57606a">order:ord_…</text>
+  <text x="330" y="240" font-size="14" fill="#1f2328">message</text>
+  <text x="478" y="240" font-size="14" font-weight="700" fill="#cf222e" text-anchor="end">−1</text>
+  <text x="510" y="240" font-size="13" fill="#57606a">message:무작위</text>
+  <line x1="322" y1="254" x2="718" y2="254" stroke="#8c959f"/>
+  <text x="330" y="280" font-size="14" font-weight="700" fill="#0969da">잔액 = 합계</text>
+  <text x="478" y="280" font-size="16" font-weight="700" fill="#0969da" text-anchor="end">99</text>
+
+  <rect x="322" y="304" width="396" height="68" rx="8" fill="#ffebe9" fill-opacity="0.6" stroke="#cf222e" stroke-dasharray="5 4"/>
+  <text x="338" y="331" font-size="13" fill="#cf222e">같은 order:ord_… 로 +100 줄을 또 넣으려 하면</text>
+  <text x="338" y="355" font-size="13" fill="#cf222e">참조가 유일해서 데이터베이스가 거절한다</text>
+</svg>

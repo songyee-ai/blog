@@ -1,0 +1,69 @@
+<svg viewBox="0 0 760 530" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+  </defs>
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">크레딧 100개 사기: 서버가 맞춰 본 뒤에만 승인한다</text>
+
+  <!-- lane headers -->
+  <rect x="50" y="48" width="120" height="36" rx="8" fill="#fff1e5" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="110" y="71" font-size="14" font-weight="700" fill="#bc4c00" text-anchor="middle">브라우저</text>
+  <rect x="240" y="48" width="120" height="36" rx="8" fill="#ddf4ff" fill-opacity="0.5" stroke="#0969da"/>
+  <text x="300" y="71" font-size="14" font-weight="700" fill="#0969da" text-anchor="middle">우리 서버</text>
+  <rect x="410" y="48" width="120" height="36" rx="8" fill="#ddf4ff" fill-opacity="0.5" stroke="#0969da"/>
+  <text x="470" y="71" font-size="14" font-weight="700" fill="#0969da" text-anchor="middle">데이터베이스</text>
+  <rect x="590" y="48" width="120" height="36" rx="8" fill="#dafbe1" fill-opacity="0.5" stroke="#1a7f37"/>
+  <text x="650" y="71" font-size="14" font-weight="700" fill="#1a7f37" text-anchor="middle">토스페이먼츠</text>
+
+  <!-- lifelines -->
+  <line x1="110" y1="84" x2="110" y2="480" stroke="#8c959f" stroke-dasharray="4 4"/>
+  <line x1="300" y1="84" x2="300" y2="480" stroke="#8c959f" stroke-dasharray="4 4"/>
+  <line x1="470" y1="84" x2="470" y2="480" stroke="#8c959f" stroke-dasharray="4 4"/>
+  <line x1="650" y1="84" x2="650" y2="480" stroke="#8c959f" stroke-dasharray="4 4"/>
+
+  <!-- 1 -->
+  <text x="205" y="114" font-size="13" fill="#1f2328" text-anchor="middle">① 상품 ID만 보냄</text>
+  <line x1="110" y1="122" x2="298" y2="122" stroke="#57606a" stroke-width="1.6" marker-end="url(#ak)"/>
+  <!-- 2 -->
+  <text x="385" y="144" font-size="13" fill="#1f2328" text-anchor="middle">② 주문 저장 1,000원·대기</text>
+  <line x1="300" y1="152" x2="468" y2="152" stroke="#57606a" stroke-width="1.6" marker-end="url(#ak)"/>
+  <!-- 3 -->
+  <text x="380" y="176" font-size="13" fill="#1f2328" text-anchor="middle">③ 결제창에서 인증 (아직 돈은 그대로)</text>
+  <line x1="110" y1="184" x2="648" y2="184" stroke="#57606a" stroke-width="1.6" marker-end="url(#ak)"/>
+  <!-- 4 -->
+  <text x="380" y="208" font-size="13" fill="#1f2328" text-anchor="middle">④ successUrl로 돌아옴 (paymentKey, orderId, amount)</text>
+  <line x1="650" y1="216" x2="112" y2="216" stroke="#57606a" stroke-width="1.6" marker-end="url(#ak)"/>
+  <!-- 5 -->
+  <text x="205" y="240" font-size="13" fill="#1f2328" text-anchor="middle">⑤ 세 값을 넘김</text>
+  <line x1="110" y1="248" x2="298" y2="248" stroke="#57606a" stroke-width="1.6" marker-end="url(#ak)"/>
+
+  <!-- check box -->
+  <rect x="220" y="262" width="160" height="88" rx="8" fill="#ddf4ff" fill-opacity="0.9" stroke="#0969da" stroke-width="1.6"/>
+  <text x="300" y="284" font-size="13" font-weight="700" fill="#0969da" text-anchor="middle">서버의 세 검사</text>
+  <text x="300" y="304" font-size="13" fill="#1f2328" text-anchor="middle">내 주문인가</text>
+  <text x="300" y="322" font-size="13" fill="#1f2328" text-anchor="middle">저장 금액과 같은가</text>
+  <text x="300" y="340" font-size="13" fill="#1f2328" text-anchor="middle">아직 대기인가</text>
+
+  <!-- red branch -->
+  <rect x="20" y="270" width="176" height="72" rx="8" fill="#ffebe9" fill-opacity="0.9" stroke="#cf222e"/>
+  <text x="108" y="292" font-size="13" font-weight="700" fill="#cf222e" text-anchor="middle">하나라도 다르면</text>
+  <text x="108" y="312" font-size="13" fill="#cf222e" text-anchor="middle">승인 API를 안 부름</text>
+  <text x="108" y="331" font-size="13" fill="#cf222e" text-anchor="middle">주문 대기, 원장 그대로</text>
+  <line x1="220" y1="306" x2="199" y2="306" stroke="#cf222e" stroke-width="1.6" marker-end="url(#ar)"/>
+
+  <!-- 6 -->
+  <text x="475" y="372" font-size="13" fill="#1f2328" text-anchor="middle">⑥ 모두 맞으면 승인 API (시크릿 키, 멱등키)</text>
+  <line x1="300" y1="380" x2="648" y2="380" stroke="#0969da" stroke-width="2" marker-end="url(#ab)"/>
+  <!-- 7 -->
+  <text x="475" y="402" font-size="13" fill="#1f2328" text-anchor="middle">⑦ 승인 완료 (여기서 돈이 빠짐)</text>
+  <line x1="650" y1="410" x2="302" y2="410" stroke="#57606a" stroke-width="1.6" marker-end="url(#ak)"/>
+  <!-- 8 -->
+  <text x="385" y="432" font-size="13" fill="#1f2328" text-anchor="middle">⑧ 주문 완료 + 원장 +100</text>
+  <line x1="300" y1="440" x2="468" y2="440" stroke="#57606a" stroke-width="1.6" marker-end="url(#ak)"/>
+  <!-- 9 -->
+  <text x="205" y="462" font-size="13" fill="#1f2328" text-anchor="middle">⑨ 충전 결과, 남은 크레딧</text>
+  <line x1="300" y1="470" x2="112" y2="470" stroke="#57606a" stroke-width="1.6" marker-end="url(#ak)"/>
+
+  <text x="24" y="512" font-size="13" fill="#57606a">⑧은 complete_order 한 함수가 한 트랜잭션으로 한다. 크레딧을 늘리는 곳은 여기 한 곳뿐이다.</text>
+</svg>
