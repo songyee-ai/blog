@@ -1,0 +1,51 @@
+<svg viewBox="0 0 760 520" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker></defs>
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">프롬프트 버전은 쌓이기만 하고, 배포와 롤백은 라벨만 옮긴다</text>
+  <rect x="24" y="66" width="712" height="126" rx="10" fill="#f6f8fa" fill-opacity="0.4" stroke="#8c959f"/>
+  <text x="44" y="112" font-size="15" font-weight="700" fill="#1a7f37">실험 중</text>
+  <text x="44" y="136" font-size="13" fill="#57606a">v2가 서비스 중, v3는 시험</text>
+  <rect x="244" y="120" width="112" height="40" rx="6" fill="#f6f8fa" fill-opacity="0.6" stroke="#8c959f"/>
+  <text x="300" y="145" font-size="14" font-weight="400" fill="#1f2328" text-anchor="middle">버전 1</text>
+  <rect x="404" y="120" width="112" height="40" rx="6" fill="#ddf4ff" fill-opacity="0.6" stroke="#0969da"/>
+  <text x="460" y="145" font-size="14" font-weight="700" fill="#1f2328" text-anchor="middle">버전 2</text>
+  <rect x="564" y="120" width="112" height="40" rx="6" fill="#f6f8fa" fill-opacity="0.6" stroke="#8c959f"/>
+  <text x="620" y="145" font-size="14" font-weight="400" fill="#1f2328" text-anchor="middle">버전 3</text>
+  <rect x="407.0" y="84" width="106.0" height="24" rx="12" fill="#0969da" fill-opacity="0.9" stroke="#0969da"/>
+  <text x="460" y="101" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">production</text>
+  <rect x="579.9" y="164" width="80.19999999999999" height="24" rx="12" fill="#1a7f37" fill-opacity="0.9" stroke="#1a7f37"/>
+  <text x="620" y="181" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">staging</text>
+  <rect x="24" y="204" width="712" height="126" rx="10" fill="#f6f8fa" fill-opacity="0.4" stroke="#8c959f"/>
+  <text x="44" y="250" font-size="15" font-weight="700" fill="#0969da">배포</text>
+  <text x="44" y="274" font-size="13" fill="#57606a">실험을 통과한 v3로 옮김</text>
+  <rect x="244" y="258" width="112" height="40" rx="6" fill="#f6f8fa" fill-opacity="0.6" stroke="#8c959f"/>
+  <text x="300" y="283" font-size="14" font-weight="400" fill="#1f2328" text-anchor="middle">버전 1</text>
+  <rect x="404" y="258" width="112" height="40" rx="6" fill="#f6f8fa" fill-opacity="0.6" stroke="#8c959f"/>
+  <text x="460" y="283" font-size="14" font-weight="400" fill="#1f2328" text-anchor="middle">버전 2</text>
+  <rect x="564" y="258" width="112" height="40" rx="6" fill="#ddf4ff" fill-opacity="0.6" stroke="#0969da"/>
+  <text x="620" y="283" font-size="14" font-weight="700" fill="#1f2328" text-anchor="middle">버전 3</text>
+  <rect x="567.0" y="222" width="106.0" height="24" rx="12" fill="#0969da" fill-opacity="0.9" stroke="#0969da"/>
+  <text x="620" y="239" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">production</text>
+  <rect x="579.9" y="302" width="80.19999999999999" height="24" rx="12" fill="#1a7f37" fill-opacity="0.9" stroke="#1a7f37"/>
+  <text x="620" y="319" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">staging</text>
+  <rect x="407.0" y="222" width="106.0" height="24" rx="12" fill="none" fill-opacity="0" stroke="#8c959f" stroke-dasharray="4 3"/>
+  <text x="460" y="239" font-size="13" font-weight="700" fill="#8c959f" text-anchor="middle">production</text>
+  <line x1="514" y1="234" x2="562" y2="234" stroke="#0969da" stroke-width="2" marker-end="url(#ab)"/>
+  <rect x="24" y="342" width="712" height="126" rx="10" fill="#f6f8fa" fill-opacity="0.4" stroke="#8c959f"/>
+  <text x="44" y="388" font-size="15" font-weight="700" fill="#0969da">롤백</text>
+  <text x="44" y="412" font-size="13" fill="#57606a">문제가 보여 v2로 되돌림</text>
+  <rect x="244" y="396" width="112" height="40" rx="6" fill="#f6f8fa" fill-opacity="0.6" stroke="#8c959f"/>
+  <text x="300" y="421" font-size="14" font-weight="400" fill="#1f2328" text-anchor="middle">버전 1</text>
+  <rect x="404" y="396" width="112" height="40" rx="6" fill="#ddf4ff" fill-opacity="0.6" stroke="#0969da"/>
+  <text x="460" y="421" font-size="14" font-weight="700" fill="#1f2328" text-anchor="middle">버전 2</text>
+  <rect x="564" y="396" width="112" height="40" rx="6" fill="#f6f8fa" fill-opacity="0.6" stroke="#8c959f"/>
+  <text x="620" y="421" font-size="14" font-weight="400" fill="#1f2328" text-anchor="middle">버전 3</text>
+  <rect x="407.0" y="360" width="106.0" height="24" rx="12" fill="#0969da" fill-opacity="0.9" stroke="#0969da"/>
+  <text x="460" y="377" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">production</text>
+  <rect x="579.9" y="440" width="80.19999999999999" height="24" rx="12" fill="#1a7f37" fill-opacity="0.9" stroke="#1a7f37"/>
+  <text x="620" y="457" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">staging</text>
+  <rect x="567.0" y="360" width="106.0" height="24" rx="12" fill="none" fill-opacity="0" stroke="#8c959f" stroke-dasharray="4 3"/>
+  <text x="620" y="377" font-size="13" font-weight="700" fill="#8c959f" text-anchor="middle">production</text>
+  <line x1="566" y1="372" x2="518" y2="372" stroke="#0969da" stroke-width="2" marker-end="url(#ab)"/>
+  <text x="24" y="490" font-size="13" fill="#1f2328">· 저장한 버전은 고칠 수 없다. 내용을 바꾸면 새 번호가 생긴다.</text>
+  <text x="24" y="512" font-size="13" fill="#1f2328">· 서비스는 번호가 아니라 라벨로 가져온다. 라벨을 옮기면 코드를 다시 배포하지 않아도 바뀐다.</text>
+</svg>

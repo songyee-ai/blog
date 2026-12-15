@@ -1,0 +1,43 @@
+<svg viewBox="0 0 760 408" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+  <defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker></defs>
+  <text x="24" y="30" font-size="16" font-weight="700" fill="#1f2328">그룹마다 피드백 약 900건: 기간은 트래픽이 정한다</text>
+  <text x="24" y="54" font-size="13" fill="#57606a">조건: 피드백 비율 10%, 별로예요 20% → 15%를 가리고 싶다, 사용자를 반반으로 나눔</text>
+  <text x="86.0" y="84" font-size="13" font-weight="700" fill="#57606a" text-anchor="middle">하루 메시지</text>
+  <text x="232.0" y="84" font-size="13" font-weight="700" fill="#57606a" text-anchor="middle">하루 피드백</text>
+  <text x="378.0" y="84" font-size="13" font-weight="700" fill="#57606a" text-anchor="middle">그룹마다 하루</text>
+  <text x="524.0" y="84" font-size="13" font-weight="700" fill="#57606a" text-anchor="middle">그룹마다 필요한 수</text>
+  <text x="670.0" y="84" font-size="13" font-weight="700" fill="#57606a" text-anchor="middle">걸리는 기간</text>
+  <text x="24" y="126" font-size="13" font-weight="700" fill="#bc4c00">자료의 처음 값</text>
+  <rect x="24" y="136" width="124" height="48" rx="8" fill="#f6f8fa" fill-opacity="0.6" stroke="#8c959f"/>
+  <text x="86.0" y="166" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">50건</text>
+  <line x1="150" y1="160" x2="166" y2="160" stroke="#57606a" stroke-width="1.5" marker-end="url(#ag)"/>
+  <rect x="170" y="136" width="124" height="48" rx="8" fill="#f6f8fa" fill-opacity="0.6" stroke="#8c959f"/>
+  <text x="232.0" y="166" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">5건</text>
+  <line x1="296" y1="160" x2="312" y2="160" stroke="#57606a" stroke-width="1.5" marker-end="url(#ag)"/>
+  <rect x="316" y="136" width="124" height="48" rx="8" fill="#f6f8fa" fill-opacity="0.6" stroke="#8c959f"/>
+  <text x="378.0" y="166" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">2.5건</text>
+  <line x1="442" y1="160" x2="458" y2="160" stroke="#57606a" stroke-width="1.5" marker-end="url(#ag)"/>
+  <rect x="462" y="136" width="124" height="48" rx="8" fill="#f6f8fa" fill-opacity="0.6" stroke="#8c959f"/>
+  <text x="524.0" y="166" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">약 900건</text>
+  <line x1="588" y1="160" x2="604" y2="160" stroke="#57606a" stroke-width="1.5" marker-end="url(#ag)"/>
+  <rect x="608" y="136" width="124" height="48" rx="8" fill="#fff1e5" fill-opacity="0.6" stroke="#bc4c00"/>
+  <text x="670.0" y="166" font-size="15" font-weight="700" fill="#bc4c00" text-anchor="middle">약 1년</text>
+  <text x="24" y="222" font-size="13" font-weight="700" fill="#1a7f37">하루 1,000건이면</text>
+  <rect x="24" y="232" width="124" height="48" rx="8" fill="#f6f8fa" fill-opacity="0.6" stroke="#8c959f"/>
+  <text x="86.0" y="262" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">1,000건</text>
+  <line x1="150" y1="256" x2="166" y2="256" stroke="#57606a" stroke-width="1.5" marker-end="url(#ag)"/>
+  <rect x="170" y="232" width="124" height="48" rx="8" fill="#f6f8fa" fill-opacity="0.6" stroke="#8c959f"/>
+  <text x="232.0" y="262" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">100건</text>
+  <line x1="296" y1="256" x2="312" y2="256" stroke="#57606a" stroke-width="1.5" marker-end="url(#ag)"/>
+  <rect x="316" y="232" width="124" height="48" rx="8" fill="#f6f8fa" fill-opacity="0.6" stroke="#8c959f"/>
+  <text x="378.0" y="262" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">50건</text>
+  <line x1="442" y1="256" x2="458" y2="256" stroke="#57606a" stroke-width="1.5" marker-end="url(#ag)"/>
+  <rect x="462" y="232" width="124" height="48" rx="8" fill="#f6f8fa" fill-opacity="0.6" stroke="#8c959f"/>
+  <text x="524.0" y="262" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">약 900건</text>
+  <line x1="588" y1="256" x2="604" y2="256" stroke="#57606a" stroke-width="1.5" marker-end="url(#ag)"/>
+  <rect x="608" y="232" width="124" height="48" rx="8" fill="#dafbe1" fill-opacity="0.6" stroke="#1a7f37"/>
+  <text x="670.0" y="262" font-size="15" font-weight="700" fill="#1a7f37" text-anchor="middle">약 18일</text>
+  <rect x="24" y="324" width="712" height="64" rx="8" fill="#ddf4ff" fill-opacity="0.5" stroke="#0969da"/>
+  <text x="40" y="350" font-size="13" fill="#1f2328">자료: 필요한 수는 가리려는 차이의 제곱에 반비례한다. 반으로 줄이면(5%p → 2.5%p) 약 네 배.</text>
+  <text x="40" y="372" font-size="13" fill="#57606a">아랫줄과 '네 배'는 자료의 값에 같은 셈을 적용해 내가 계산한 것이다.</text>
+</svg>
