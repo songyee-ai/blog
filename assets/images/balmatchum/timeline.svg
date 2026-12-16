@@ -1,0 +1,49 @@
+<svg viewBox="0 0 760 538" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a929c"/></marker></defs>
+<line x1="140" y1="37" x2="140" y2="501" stroke="#c9ced5" stroke-width="2"/>
+<text x="120" y="42" text-anchor="end" font-size="14" font-weight="700" fill="#23613a">11월 5일</text>
+<circle cx="140" cy="37" r="7" fill="#3f8f5a"/>
+<rect x="165" y="12" width="575" height="48" rx="12" fill="#e9f5ec" stroke="#3f8f5a" stroke-width="1.5"/>
+<text x="183" y="42" text-anchor="start" font-size="15" font-weight="700" fill="#23613a">둥근 공원</text>
+<text x="335" y="42" text-anchor="start" font-size="13" fill="#23613a">강아지나 고양이와 걷기, 벤치에 앉기</text>
+<text x="120" y="100" text-anchor="end" font-size="14" font-weight="700" fill="#23613a">11월 6일</text>
+<circle cx="140" cy="95" r="7" fill="#3f8f5a"/>
+<rect x="165" y="70" width="575" height="48" rx="12" fill="#e9f5ec" stroke="#3f8f5a" stroke-width="1.5"/>
+<text x="183" y="100" text-anchor="start" font-size="15" font-weight="700" fill="#23613a">넓은 숲 공원</text>
+<text x="335" y="100" text-anchor="start" font-size="13" fill="#23613a">이어지는 길, 호수, 노을 조명, 새소리, 숲속 카페</text>
+<text x="120" y="158" text-anchor="end" font-size="14" font-weight="700" fill="#3d444d">12월 2일</text>
+<circle cx="140" cy="153" r="7" fill="#8a929c"/>
+<rect x="165" y="128" width="575" height="48" rx="12" fill="#f3f4f6" stroke="#8a929c" stroke-width="1.5"/>
+<text x="183" y="158" text-anchor="start" font-size="15" font-weight="700" fill="#3d444d">어색한 곳 고치기</text>
+<text x="335" y="158" text-anchor="start" font-size="13" fill="#3d444d">팔, 길 이음새, 멈추던 다리, 끊기던 새소리</text>
+<text x="120" y="216" text-anchor="end" font-size="14" font-weight="700" fill="#8a4b10">12월 3~4일</text>
+<circle cx="140" cy="211" r="7" fill="#c9792b"/>
+<rect x="165" y="186" width="575" height="48" rx="12" fill="#fdf0e2" stroke="#c9792b" stroke-width="1.5"/>
+<text x="183" y="216" text-anchor="start" font-size="15" font-weight="700" fill="#8a4b10">캐릭터 교체</text>
+<text x="335" y="216" text-anchor="start" font-size="13" fill="#8a4b10">동물 12종과 산책자를 뼈대 모델로, 사진 찍기</text>
+<text x="120" y="274" text-anchor="end" font-size="14" font-weight="700" fill="#8a4b10">12월 4~11일</text>
+<circle cx="140" cy="269" r="7" fill="#c9792b"/>
+<rect x="165" y="244" width="575" height="48" rx="12" fill="#fdf0e2" stroke="#c9792b" stroke-width="1.5"/>
+<text x="183" y="274" text-anchor="start" font-size="15" font-weight="700" fill="#8a4b10">머물 거리와 공개</text>
+<text x="335" y="274" text-anchor="start" font-size="13" fill="#8a4b10">피크닉, 운동장, 추억 장면, 공개 체험판</text>
+<text x="120" y="332" text-anchor="end" font-size="14" font-weight="700" fill="#3d444d">12월 12일</text>
+<circle cx="140" cy="327" r="7" fill="#8a929c"/>
+<rect x="165" y="302" width="575" height="48" rx="12" fill="#f3f4f6" stroke="#8a929c" stroke-width="1.5"/>
+<text x="183" y="332" text-anchor="start" font-size="15" font-weight="700" fill="#3d444d">의견 받기와 다듬기</text>
+<text x="335" y="332" text-anchor="start" font-size="13" fill="#3d444d">의견 보내기, 산책자 얼굴 새로 만들기</text>
+<text x="120" y="390" text-anchor="end" font-size="14" font-weight="700" fill="#23613a">12월 14~15일</text>
+<circle cx="140" cy="385" r="7" fill="#3f8f5a"/>
+<rect x="165" y="360" width="575" height="48" rx="12" fill="#e9f5ec" stroke="#3f8f5a" stroke-width="1.5"/>
+<text x="183" y="390" text-anchor="start" font-size="15" font-weight="700" fill="#23613a">호수 넓히기</text>
+<text x="335" y="390" text-anchor="start" font-size="13" fill="#23613a">오리배, 구름다리, 숲섬, 오리 가족</text>
+<text x="120" y="448" text-anchor="end" font-size="14" font-weight="700" fill="#1d4e80">12월 16일</text>
+<circle cx="140" cy="443" r="7" fill="#3b76b5"/>
+<rect x="165" y="418" width="575" height="48" rx="12" fill="#e8f1fb" stroke="#3b76b5" stroke-width="1.5"/>
+<text x="183" y="448" text-anchor="start" font-size="15" font-weight="700" fill="#1d4e80">아이폰으로</text>
+<text x="335" y="448" text-anchor="start" font-size="13" fill="#1d4e80">웹뷰 앱, 진동, 사진 저장, 휴대폰 화면 정리</text>
+<text x="120" y="506" text-anchor="end" font-size="14" font-weight="700" fill="#3d444d">작업 중</text>
+<circle cx="140" cy="501" r="7" fill="#8a929c"/>
+<rect x="165" y="476" width="575" height="48" rx="12" fill="#f3f4f6" stroke="#8a929c" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="183" y="506" text-anchor="start" font-size="15" font-weight="700" fill="#3d444d">살아 있는 풍경</text>
+<text x="335" y="506" text-anchor="start" font-size="13" fill="#3d444d">바람, 다람쥐, 나비, 반딧불이</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a929c"/></marker></defs>
+<text x="20" y="28" text-anchor="start" font-size="15" font-weight="700" fill="#c9792b">앱(Expo) — 껍데기와 기기 기능만</text>
+<text x="420" y="28" text-anchor="start" font-size="15" font-weight="700" fill="#3b76b5">공원(웹) — 앱 때문에 고치지 않는다</text>
+<rect x="20" y="44" width="320" height="60" rx="12" fill="#fdf0e2" stroke="#c9792b" stroke-width="1.5"/>
+<text x="180.0" y="68" text-anchor="middle" font-size="15" font-weight="700" fill="#8a4b10">웹뷰</text>
+<text x="180.0" y="90" text-anchor="middle" font-size="13" fill="#8a4b10">공개 주소를 화면 가득 연다</text>
+<line x1="344" y1="74" x2="416" y2="74" stroke="#8a929c" stroke-width="2" marker-end="url(#a)"/>
+<text x="380" y="64" text-anchor="middle" font-size="12" fill="#6b7480">열기</text>
+<rect x="420" y="44" width="320" height="60" rx="12" fill="#e8f1fb" stroke="#3b76b5" stroke-width="1.5"/>
+<text x="580.0" y="68" text-anchor="middle" font-size="15" font-weight="700" fill="#1d4e80">발맞춤 3D 공원</text>
+<text x="580.0" y="90" text-anchor="middle" font-size="13" fill="#1d4e80">GitHub Pages의 공개 주소</text>
+<rect x="420" y="144" width="320" height="60" rx="12" fill="#e8f1fb" stroke="#3b76b5" stroke-width="1.5"/>
+<text x="580.0" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#1d4e80">친구 머리 위에 &#x27;!&#x27;가 보임</text>
+<text x="580.0" y="190" text-anchor="middle" font-size="13" fill="#1d4e80">숨김이 풀리는 순간을 지켜본다</text>
+<line x1="416" y1="174" x2="344" y2="174" stroke="#8a929c" stroke-width="2" marker-end="url(#a)"/>
+<text x="380" y="164" text-anchor="middle" font-size="12" fill="#6b7480">쪽지</text>
+<rect x="20" y="144" width="320" height="60" rx="12" fill="#fdf0e2" stroke="#c9792b" stroke-width="1.5"/>
+<text x="180.0" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#8a4b10">짧은 진동</text>
+<text x="180.0" y="190" text-anchor="middle" font-size="13" fill="#8a4b10">expo-haptics</text>
+<rect x="420" y="234" width="320" height="60" rx="12" fill="#e8f1fb" stroke="#3b76b5" stroke-width="1.5"/>
+<text x="580.0" y="258" text-anchor="middle" font-size="15" font-weight="700" fill="#1d4e80">사진첩에서 &quot;기기에 저장&quot;</text>
+<text x="580.0" y="280" text-anchor="middle" font-size="13" fill="#1d4e80">사진을 글자(base64)로 바꿔 보낸다</text>
+<line x1="416" y1="264" x2="344" y2="264" stroke="#8a929c" stroke-width="2" marker-end="url(#a)"/>
+<text x="380" y="254" text-anchor="middle" font-size="12" fill="#6b7480">쪽지</text>
+<rect x="20" y="234" width="320" height="60" rx="12" fill="#fdf0e2" stroke="#c9792b" stroke-width="1.5"/>
+<text x="180.0" y="258" text-anchor="middle" font-size="15" font-weight="700" fill="#8a4b10">권한 묻기 → 사진 앱에 저장</text>
+<text x="180.0" y="280" text-anchor="middle" font-size="13" fill="#8a4b10">expo-media-library, 추가만 허용</text>
+<rect x="20" y="324" width="720" height="56" rx="12" fill="#e9f5ec" stroke="#3f8f5a" stroke-width="1.5"/>
+<text x="380.0" y="357" text-anchor="middle" font-size="13" fill="#23613a">공원을 고치면 앱은 그대로 두고도 새 공원이 열린다. 앱 껍데기를 고칠 때만 앱을 고친다</text>
+</svg>
