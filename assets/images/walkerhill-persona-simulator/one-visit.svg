@@ -1,0 +1,38 @@
+<svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a929c"/></marker></defs>
+<text x="20" y="28" text-anchor="start" font-size="14" font-weight="700" fill="#3f8f5a">초록색 = 규칙(코드)이 하는 일</text>
+<text x="255" y="28" text-anchor="start" font-size="14" font-weight="700" fill="#c9792b">주황색 = AI가 하는 일</text>
+<rect x="20" y="46" width="162" height="126" rx="12" fill="#e9f5ec" stroke="#3f8f5a" stroke-width="1.5"/>
+<text x="101.0" y="81" text-anchor="middle" font-size="15" font-weight="700" fill="#23613a">① 후보 거르기</text>
+<text x="101.0" y="103" text-anchor="middle" font-size="13" fill="#23613a">문 닫은 곳,</text>
+<text x="101.0" y="125" text-anchor="middle" font-size="13" fill="#23613a">안 파는 메뉴,</text>
+<text x="101.0" y="147" text-anchor="middle" font-size="13" fill="#23613a">예산 넘는 곳을 뺌</text>
+<line x1="184" y1="109" x2="202" y2="109" stroke="#8a929c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="206" y="46" width="162" height="126" rx="12" fill="#fdf0e2" stroke="#c9792b" stroke-width="1.5"/>
+<text x="287.0" y="81" text-anchor="middle" font-size="15" font-weight="700" fill="#8a4b10">② 고르기</text>
+<text x="287.0" y="103" text-anchor="middle" font-size="13" fill="#8a4b10">후보마다 점수와</text>
+<text x="287.0" y="125" text-anchor="middle" font-size="13" fill="#8a4b10">고를 메뉴,</text>
+<text x="287.0" y="147" text-anchor="middle" font-size="13" fill="#8a4b10">이유를 적음</text>
+<line x1="370" y1="109" x2="388" y2="109" stroke="#8a929c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="392" y="46" width="162" height="126" rx="12" fill="#e9f5ec" stroke="#3f8f5a" stroke-width="1.5"/>
+<text x="473.0" y="81" text-anchor="middle" font-size="15" font-weight="700" fill="#23613a">③ 답 검사</text>
+<text x="473.0" y="103" text-anchor="middle" font-size="13" fill="#23613a">있는 메뉴인지,</text>
+<text x="473.0" y="125" text-anchor="middle" font-size="13" fill="#23613a">가격과 인원이</text>
+<text x="473.0" y="147" text-anchor="middle" font-size="13" fill="#23613a">맞는지 확인</text>
+<line x1="556" y1="109" x2="574" y2="109" stroke="#8a929c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="578" y="46" width="162" height="126" rx="12" fill="#e9f5ec" stroke="#3f8f5a" stroke-width="1.5"/>
+<text x="659.0" y="81" text-anchor="middle" font-size="15" font-weight="700" fill="#23613a">④ 기록과 계산</text>
+<text x="659.0" y="103" text-anchor="middle" font-size="13" fill="#23613a">어디서·무엇을·</text>
+<text x="659.0" y="125" text-anchor="middle" font-size="13" fill="#23613a">얼마에·왜를</text>
+<text x="659.0" y="147" text-anchor="middle" font-size="13" fill="#23613a">한 줄로 남김</text>
+<rect x="20" y="200" width="350" height="60" rx="12" fill="#f3f4f6" stroke="#8a929c" stroke-width="1.5"/>
+<text x="195.0" y="224" text-anchor="middle" font-size="15" font-weight="700" fill="#3d444d">변경 전</text>
+<text x="195.0" y="246" text-anchor="middle" font-size="13" fill="#3d444d">같은 손님, 같은 조건으로 먼저 실행</text>
+<rect x="390" y="200" width="350" height="60" rx="12" fill="#f3f4f6" stroke="#8a929c" stroke-width="1.5"/>
+<text x="565.0" y="224" text-anchor="middle" font-size="15" font-weight="700" fill="#3d444d">변경 후</text>
+<text x="565.0" y="246" text-anchor="middle" font-size="13" fill="#3d444d">가격·메뉴·프로모션만 바꿔 다시 실행</text>
+<line x1="195" y1="264" x2="330" y2="292" stroke="#8a929c" stroke-width="2" marker-end="url(#a)"/>
+<line x1="565" y1="264" x2="430" y2="292" stroke="#8a929c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="200" y="294" width="360" height="52" rx="12" fill="#e9f5ec" stroke="#3f8f5a" stroke-width="1.5"/>
+<text x="380.0" y="325" text-anchor="middle" font-size="15" font-weight="700" fill="#23613a">누가 · 왜 · 어디로 옮겼는지 차이만 본다</text>
+</svg>
