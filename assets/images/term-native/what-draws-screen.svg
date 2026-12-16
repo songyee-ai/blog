@@ -1,0 +1,21 @@
+<svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a929c"/></marker></defs>
+<text x="130" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#3f8f5a">네이티브 화면</text>
+<rect x="20" y="50" width="220" height="120" rx="12" fill="#e9f5ec" stroke="#3f8f5a" stroke-width="1.5"/>
+<text x="130.0" y="93" text-anchor="middle" font-size="15" font-weight="700" fill="#23613a">방에 달린 스위치</text>
+<text x="130.0" y="115" text-anchor="middle" font-size="13" fill="#23613a">운영체제가 준 부품</text>
+<text x="130.0" y="137" text-anchor="middle" font-size="13" fill="#23613a">누르면 방의 불이 켜짐</text>
+<text x="380" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#3b76b5">웹 화면(웹뷰)</text>
+<rect x="270" y="50" width="220" height="120" rx="12" fill="#e8f1fb" stroke="#3b76b5" stroke-width="1.5"/>
+<text x="380.0" y="93" text-anchor="middle" font-size="15" font-weight="700" fill="#1d4e80">벽에 건 텔레비전</text>
+<text x="380.0" y="115" text-anchor="middle" font-size="13" fill="#1d4e80">브라우저가 그린 그림</text>
+<text x="380.0" y="137" text-anchor="middle" font-size="13" fill="#1d4e80">방의 불은 못 켬</text>
+<text x="630" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#c9792b">자체 엔진(Flutter)</text>
+<rect x="520" y="50" width="220" height="120" rx="12" fill="#fdf0e2" stroke="#c9792b" stroke-width="1.5"/>
+<text x="630.0" y="93" text-anchor="middle" font-size="15" font-weight="700" fill="#8a4b10">직접 그린 벽화</text>
+<text x="630.0" y="115" text-anchor="middle" font-size="13" fill="#8a4b10">앱이 스스로 그림</text>
+<text x="630.0" y="137" text-anchor="middle" font-size="13" fill="#8a4b10">플랫폼 부품을 안 씀</text>
+<rect x="20" y="204" width="720" height="72" rx="12" fill="#f3f4f6" stroke="#8a929c" stroke-width="1.5"/>
+<text x="380.0" y="234" text-anchor="middle" font-size="15" font-weight="700" fill="#3d444d">React Native는 어느 쪽?</text>
+<text x="380.0" y="256" text-anchor="middle" font-size="13" fill="#3d444d">코드는 JavaScript로 쓰지만 화면은 맨 왼쪽, 네이티브 부품으로 그린다</text>
+</svg>

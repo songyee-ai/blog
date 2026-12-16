@@ -1,0 +1,32 @@
+<svg viewBox="0 0 760 310" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a929c"/></marker></defs>
+<rect x="20" y="30" width="110" height="64" rx="12" fill="#f3f4f6" stroke="#8a929c" stroke-width="1.5"/>
+<text x="75.0" y="67" text-anchor="middle" font-size="15" font-weight="700" fill="#3d444d">1 코드 받기</text>
+<line x1="131" y1="62" x2="141" y2="62" stroke="#8a929c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="142" y="30" width="110" height="64" rx="12" fill="#f3f4f6" stroke="#8a929c" stroke-width="1.5"/>
+<text x="197.0" y="67" text-anchor="middle" font-size="15" font-weight="700" fill="#3d444d">2 패키지 설치</text>
+<line x1="253" y1="62" x2="263" y2="62" stroke="#8a929c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="264" y="30" width="110" height="64" rx="12" fill="#e8f1fb" stroke="#3b76b5" stroke-width="1.5"/>
+<text x="319.0" y="67" text-anchor="middle" font-size="15" font-weight="700" fill="#1d4e80">3 번들 묶기</text>
+<line x1="375" y1="62" x2="385" y2="62" stroke="#8a929c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="386" y="30" width="110" height="64" rx="12" fill="#fdf0e2" stroke="#c9792b" stroke-width="1.5"/>
+<text x="441.0" y="67" text-anchor="middle" font-size="15" font-weight="700" fill="#8a4b10">4 컴파일</text>
+<line x1="497" y1="62" x2="507" y2="62" stroke="#8a929c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="508" y="30" width="110" height="64" rx="12" fill="#fdf0e2" stroke="#c9792b" stroke-width="1.5"/>
+<text x="563.0" y="67" text-anchor="middle" font-size="15" font-weight="700" fill="#8a4b10">5 서명</text>
+<line x1="619" y1="62" x2="629" y2="62" stroke="#8a929c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="630" y="30" width="110" height="64" rx="12" fill="#e9f5ec" stroke="#3f8f5a" stroke-width="1.5"/>
+<text x="685.0" y="67" text-anchor="middle" font-size="15" font-weight="700" fill="#23613a">앱 파일</text>
+<text x="319" y="122" text-anchor="middle" font-size="12" fill="#3b76b5">내 컴퓨터에서 가능</text>
+<text x="502" y="122" text-anchor="middle" font-size="12" fill="#c9792b">플랫폼 회사의 도구 필요</text>
+<rect x="20" y="160" width="350" height="120" rx="12" fill="#fdf0e2" stroke="#c9792b" stroke-width="1.5"/>
+<text x="195.0" y="192" text-anchor="middle" font-size="15" font-weight="700" fill="#8a4b10">다시 빌드한다</text>
+<text x="195.0" y="214" text-anchor="middle" font-size="13" fill="#8a4b10">앱 파일 안에 들어가는 것</text>
+<text x="195.0" y="236" text-anchor="middle" font-size="13" fill="#8a4b10">화면 코드 · 아이콘 · 권한 설정</text>
+<text x="195.0" y="258" text-anchor="middle" font-size="13" fill="#8a4b10">네이티브 라이브러리</text>
+<rect x="390" y="160" width="350" height="120" rx="12" fill="#e9f5ec" stroke="#3f8f5a" stroke-width="1.5"/>
+<text x="565.0" y="192" text-anchor="middle" font-size="15" font-weight="700" fill="#23613a">다시 빌드하지 않는다</text>
+<text x="565.0" y="214" text-anchor="middle" font-size="13" fill="#23613a">앱 파일 바깥에 있는 것</text>
+<text x="565.0" y="236" text-anchor="middle" font-size="13" fill="#23613a">백엔드 코드 · 데이터베이스</text>
+<text x="565.0" y="258" text-anchor="middle" font-size="13" fill="#23613a">서버의 프롬프트</text>
+</svg>
