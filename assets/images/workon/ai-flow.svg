@@ -1,0 +1,24 @@
+<svg viewBox="0 0 760 250" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a929c"/></marker></defs>
+<rect x="20" y="40" width="162" height="110" rx="12" fill="#e8f1fb" stroke="#3b76b5" stroke-width="1.5"/>
+<text x="101.0" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#1d4e80">권한 확인</text>
+<text x="101.0" y="100" text-anchor="middle" font-size="13" fill="#1d4e80">요청한 사람이</text>
+<text x="101.0" y="122" text-anchor="middle" font-size="13" fill="#1d4e80">볼 수 있는 글만</text>
+<line x1="184" y1="95" x2="202" y2="95" stroke="#8a929c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="206" y="40" width="162" height="110" rx="12" fill="#fdf0e2" stroke="#c9792b" stroke-width="1.5"/>
+<text x="287.0" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#8a4b10">AI가 정리</text>
+<text x="287.0" y="100" text-anchor="middle" font-size="13" fill="#8a4b10">할 일과 근거 번호,</text>
+<text x="287.0" y="122" text-anchor="middle" font-size="13" fill="#8a4b10">기한 문구를 제안</text>
+<line x1="370" y1="95" x2="388" y2="95" stroke="#8a929c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="392" y="40" width="162" height="110" rx="12" fill="#e8f1fb" stroke="#3b76b5" stroke-width="1.5"/>
+<text x="473.0" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#1d4e80">규칙이 검사</text>
+<text x="473.0" y="100" text-anchor="middle" font-size="13" fill="#1d4e80">근거가 없으면 버림</text>
+<text x="473.0" y="122" text-anchor="middle" font-size="13" fill="#1d4e80">문구가 없으면 &quot;미정&quot;</text>
+<line x1="556" y1="95" x2="574" y2="95" stroke="#8a929c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="578" y="40" width="162" height="110" rx="12" fill="#e9f5ec" stroke="#3f8f5a" stroke-width="1.5"/>
+<text x="659.0" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#23613a">사람이 승인</text>
+<text x="659.0" y="100" text-anchor="middle" font-size="13" fill="#23613a">저장을 눌러야</text>
+<text x="659.0" y="122" text-anchor="middle" font-size="13" fill="#23613a">목록에 남음</text>
+<rect x="20" y="180" width="720" height="50" rx="12" fill="#f3f4f6" stroke="#8a929c" stroke-width="1.5"/>
+<text x="380.0" y="210" text-anchor="middle" font-size="13" fill="#3d444d">AI가 실패해도 채팅은 그대로 쓸 수 있다. 요청은 20초에서 끊고, 사람마다 횟수를 제한한다</text>
+</svg>
